@@ -1,0 +1,13 @@
+INSIDE  thermocouple-hose-braid in blankets/standoff-stud: 1 times, worst 253 mm3
+INSIDE  drain-line-bellows in lines/post-foot: 1 times, worst 142 mm3
+FLOATS  ring-wire: 14
+FLOATS  pressure-line: 12
+FLOATS  seal-drain-line: 5
+FLOATS  thermocouple-hose-braid: 3
+FLOATS  thermocouple-wire: 2
+FLOATS  heat-shield-plate-1: 1
+FLOATS  heat-shield-plate-2: 1
+FLOATS  heat-shield-plate-3: 1
+FLOATS  outlet-liner: 1
+FLOATS  seal-vent-pipe: 1
+turbine: 3659 pieces (1778 looked at), 2 kinds of clash, 41 floating

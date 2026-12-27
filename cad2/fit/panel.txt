@@ -1,0 +1,46 @@
+INSIDE  valve-foot-plate in mounts/strut-foot: 1 times, worst 228,904 mm3
+INSIDE  valve-side-plate in mounts/strut-foot: 1 times, worst 19,642 mm3
+INSIDE  valve-cross-tube in mounts/strut-eye-end: 1 times, worst 11,139 mm3
+INSIDE  valve-foot-plate in mounts/foot-weld: 1 times, worst 10,262 mm3
+INSIDE  valve-foot-weld in mounts/strut-foot: 1 times, worst 6,325 mm3
+INSIDE  valve-side-plate in mounts/strut-eye-end: 1 times, worst 5,554 mm3
+INSIDE  valve-side-plate in mounts/strut-tube: 1 times, worst 5,535 mm3
+INSIDE  frame-rail in wiring/plug-shell: 2 times, worst 3,298 mm3
+INSIDE  valve-plate-weld in mounts/strut-foot: 2 times, worst 3,211 mm3
+INSIDE  frame-rail in wiring/receptacle-flange: 2 times, worst 2,966 mm3
+INSIDE  valve-side-plate-lip in mounts/strut-eye-end: 2 times, worst 2,526 mm3
+INSIDE  frame-rail in wiring/plug-boot: 2 times, worst 1,992 mm3
+INSIDE  valve-side-plate in mounts/foot-pin: 1 times, worst 1,654 mm3
+INSIDE  valve-cross-tube in mounts/strut-tube: 1 times, worst 1,616 mm3
+INSIDE  valve-side-plate in mounts/strut-band: 1 times, worst 1,584 mm3
+INSIDE  valve-foot-plate in mounts/foot-bolt: 6 times, worst 1,164 mm3
+INSIDE  frame-rail in wiring/receptacle-shell: 2 times, worst 1,128 mm3
+INSIDE  valve-side-plate-lip in mounts/spherical-race: 1 times, worst 1,060 mm3
+INSIDE  valve-side-plate-lip in mounts/foot-pin: 1 times, worst 1,000 mm3
+INSIDE  valve-side-plate in mounts/spherical-race: 1 times, worst 702 mm3
+INSIDE  valve-foot-plate in wiring/standoff-bracket: 1 times, worst 655 mm3
+INSIDE  valve-cross-tube in mounts/strut-foot: 1 times, worst 638 mm3
+INSIDE  line-end-cap in wiring/clamp-cushion: 2 times, worst 611 mm3
+INSIDE  valve-foot-weld in wiring/standoff-bracket: 1 times, worst 576 mm3
+INSIDE  coupling-fitting-union in wiring/clamp-cushion: 2 times, worst 570 mm3
+INSIDE  valve-side-plate-lip in mounts/strut-tube: 2 times, worst 563 mm3
+INSIDE  valve-cross-tube in mounts/strut-weld: 1 times, worst 498 mm3
+INSIDE  coupling-fitting-nut in wiring/loom-wire: 23 times, worst 492 mm3
+INSIDE  frame-rail in wiring/standoff-bracket: 1 times, worst 484 mm3
+INSIDE  coupling-fitting-nut in wiring/clamp-cushion: 1 times, worst 468 mm3
+INSIDE  coupling-tube in wiring/clamp-cushion: 1 times, worst 429 mm3
+INSIDE  line-end-cap in wiring/loom-wire: 28 times, worst 389 mm3
+INSIDE  valve-side-plate-lip in mounts/ear-bush: 1 times, worst 377 mm3
+INSIDE  inlet-nut-washer in ducts/inlet-elbow: 20 times, worst 348 mm3
+INSIDE  coupling-tube in wiring/loom-wire: 12 times, worst 347 mm3
+INSIDE  frame-rail in wiring/loom-wire: 1 times, worst 346 mm3
+INSIDE  inlet-nut in ducts/inlet-elbow: 20 times, worst 328 mm3
+INSIDE  valve-side-plate-lip in mounts/strut-foot: 1 times, worst 279 mm3
+INSIDE  frame-rail in wiring/plug-ring: 2 times, worst 235 mm3
+INSIDE  coupling-fitting-union in wiring/loom-wire: 21 times, worst 232 mm3
+FLOATS  coupling-fitting-union: 2
+FLOATS  flange-clamp: 2
+FLOATS  clevis-bolt: 2
+FLOATS  strut-clevis: 1
+FLOATS  rod-end: 1
+panel: 4345 pieces (1698 looked at), 56 kinds of clash, 8 floating

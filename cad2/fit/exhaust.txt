@@ -1,0 +1,14 @@
+INSIDE  hanger-bracket in chamber/flat-strap-segment: 18 times, worst 2,783 mm3
+INSIDE  drain-boss in nozzle/joint-nut: 1 times, worst 1,227 mm3
+INSIDE  neck-tie-bracket in chamber/hat-band-segment: 4 times, worst 1,189 mm3
+INSIDE  hanger-bracket in chamber/hat-band-segment: 6 times, worst 1,162 mm3
+INSIDE  seal-strip in chamber/strap-lug: 2 times, worst 598 mm3
+INSIDE  drain-boss in nozzle/joint-bolt: 1 times, worst 575 mm3
+INSIDE  drain-cap in nozzle/joint-bolt: 1 times, worst 280 mm3
+INSIDE  drain-washer in nozzle/joint-nut: 1 times, worst 241 mm3
+INSIDE  drain-cap in nozzle/joint-washer: 1 times, worst 203 mm3
+INSIDE  drain-washer in nozzle/joint-bolt: 1 times, worst 111 mm3
+FLOATS  slot-bell-lip: 10
+FLOATS  tap-tube: 8
+FLOATS  hanger-barrel: 2
+exhaust: 2866 pieces (2038 looked at), 10 kinds of clash, 20 floating

@@ -1,0 +1,2457 @@
+{
+ "cold": [
+  {
+   "name": "Apollo 4",
+   "cold": "11.7 to 24.5",
+   "warm": false,
+   "leap": 24.9,
+   "curve": [
+    [
+     0.2,
+     5.7
+    ],
+    [
+     4.0,
+     5.8
+    ],
+    [
+     5.1,
+     5.0
+    ],
+    [
+     6.5,
+     3.9
+    ],
+    [
+     7.4,
+     2.8
+    ],
+    [
+     9.1,
+     2.3
+    ],
+    [
+     10.5,
+     3.4
+    ],
+    [
+     11.4,
+     4.3
+    ],
+    [
+     11.7,
+     3.2
+    ],
+    [
+     11.7,
+     2.1
+    ],
+    [
+     11.7,
+     0.9
+    ],
+    [
+     12.3,
+     0.2
+    ],
+    [
+     13.6,
+     0.1
+    ],
+    [
+     16.7,
+     0.2
+    ],
+    [
+     20.1,
+     0.4
+    ],
+    [
+     21.0,
+     0.4
+    ],
+    [
+     23.0,
+     0.4
+    ],
+    [
+     23.9,
+     -0.0
+    ],
+    [
+     24.5,
+     0.6
+    ],
+    [
+     24.7,
+     3.0
+    ],
+    [
+     24.9,
+     5.0
+    ],
+    [
+     25.2,
+     8.2
+    ],
+    [
+     25.5,
+     10.1
+    ],
+    [
+     26.1,
+     10.7
+    ],
+    [
+     27.0,
+     10.3
+    ],
+    [
+     27.9,
+     10.8
+    ],
+    [
+     29.0,
+     11.0
+    ],
+    [
+     30.4,
+     10.7
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 6",
+   "cold": "13.6 to 17.8",
+   "warm": false,
+   "leap": 22.4,
+   "curve": [
+    [
+     0.2,
+     5.7
+    ],
+    [
+     2.0,
+     5.6
+    ],
+    [
+     4.0,
+     5.7
+    ],
+    [
+     5.1,
+     5.0
+    ],
+    [
+     6.5,
+     3.9
+    ],
+    [
+     7.4,
+     2.8
+    ],
+    [
+     7.6,
+     1.1
+    ],
+    [
+     8.7,
+     1.0
+    ],
+    [
+     9.8,
+     1.1
+    ],
+    [
+     10.2,
+     2.3
+    ],
+    [
+     10.7,
+     3.9
+    ],
+    [
+     11.8,
+     4.6
+    ],
+    [
+     12.5,
+     4.1
+    ],
+    [
+     13.1,
+     2.6
+    ],
+    [
+     13.7,
+     0.7
+    ],
+    [
+     14.9,
+     -0.2
+    ],
+    [
+     15.8,
+     0.1
+    ],
+    [
+     16.5,
+     0.8
+    ],
+    [
+     17.6,
+     0.9
+    ],
+    [
+     18.8,
+     1.4
+    ],
+    [
+     19.5,
+     2.6
+    ],
+    [
+     20.0,
+     2.8
+    ],
+    [
+     20.8,
+     2.2
+    ],
+    [
+     21.7,
+     2.2
+    ],
+    [
+     22.2,
+     3.4
+    ],
+    [
+     22.4,
+     5.0
+    ],
+    [
+     22.6,
+     9.6
+    ],
+    [
+     23.1,
+     14.6
+    ],
+    [
+     23.6,
+     15.9
+    ],
+    [
+     24.6,
+     15.6
+    ],
+    [
+     25.5,
+     15.3
+    ],
+    [
+     26.4,
+     14.2
+    ],
+    [
+     27.3,
+     13.0
+    ],
+    [
+     28.1,
+     12.3
+    ],
+    [
+     29.9,
+     11.8
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 8",
+   "cold": "5.6 to 9.9",
+   "warm": false,
+   "leap": 11.2,
+   "curve": [
+    [
+     0.2,
+     5.7
+    ],
+    [
+     1.5,
+     6.0
+    ],
+    [
+     2.5,
+     6.7
+    ],
+    [
+     3.1,
+     7.7
+    ],
+    [
+     3.9,
+     8.4
+    ],
+    [
+     4.5,
+     7.0
+    ],
+    [
+     4.7,
+     3.9
+    ],
+    [
+     5.1,
+     2.1
+    ],
+    [
+     5.7,
+     0.8
+    ],
+    [
+     6.6,
+     0.1
+    ],
+    [
+     8.2,
+     -0.1
+    ],
+    [
+     9.1,
+     -0.5
+    ],
+    [
+     9.8,
+     0.6
+    ],
+    [
+     10.5,
+     3.2
+    ],
+    [
+     11.2,
+     5.0
+    ],
+    [
+     12.6,
+     6.5
+    ],
+    [
+     13.2,
+     8.4
+    ],
+    [
+     14.0,
+     11.0
+    ],
+    [
+     14.6,
+     13.9
+    ],
+    [
+     15.1,
+     15.9
+    ],
+    [
+     15.5,
+     14.8
+    ],
+    [
+     16.0,
+     13.2
+    ],
+    [
+     16.5,
+     13.0
+    ],
+    [
+     17.4,
+     13.5
+    ],
+    [
+     18.3,
+     14.8
+    ],
+    [
+     19.3,
+     17.3
+    ],
+    [
+     20.0,
+     19.4
+    ],
+    [
+     20.6,
+     20.5
+    ],
+    [
+     21.4,
+     20.6
+    ],
+    [
+     22.0,
+     19.1
+    ],
+    [
+     22.9,
+     17.6
+    ],
+    [
+     23.5,
+     16.6
+    ],
+    [
+     24.4,
+     17.1
+    ],
+    [
+     25.3,
+     16.4
+    ],
+    [
+     26.2,
+     16.8
+    ],
+    [
+     27.1,
+     17.1
+    ],
+    [
+     28.0,
+     16.6
+    ],
+    [
+     29.1,
+     15.3
+    ],
+    [
+     29.9,
+     13.5
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 9",
+   "cold": "4.8 to 9.9 and 13.8 to 15",
+   "warm": false,
+   "leap": 23.5,
+   "curve": [
+    [
+     0.3,
+     6.8
+    ],
+    [
+     1.1,
+     7.0
+    ],
+    [
+     2.0,
+     5.0
+    ],
+    [
+     2.1,
+     3.8
+    ],
+    [
+     2.6,
+     3.1
+    ],
+    [
+     4.2,
+     2.6
+    ],
+    [
+     4.5,
+     1.7
+    ],
+    [
+     4.8,
+     0.9
+    ],
+    [
+     5.7,
+     0.9
+    ],
+    [
+     6.6,
+     0.7
+    ],
+    [
+     8.4,
+     0.6
+    ],
+    [
+     9.8,
+     0.7
+    ],
+    [
+     10.1,
+     1.5
+    ],
+    [
+     10.7,
+     2.1
+    ],
+    [
+     13.2,
+     2.2
+    ],
+    [
+     13.6,
+     1.3
+    ],
+    [
+     14.3,
+     0.3
+    ],
+    [
+     14.8,
+     0.2
+    ],
+    [
+     15.2,
+     1.5
+    ],
+    [
+     15.4,
+     2.9
+    ],
+    [
+     15.9,
+     3.1
+    ],
+    [
+     16.5,
+     1.7
+    ],
+    [
+     18.8,
+     2.2
+    ],
+    [
+     20.6,
+     1.9
+    ],
+    [
+     22.4,
+     2.0
+    ],
+    [
+     23.1,
+     2.6
+    ],
+    [
+     23.4,
+     4.0
+    ],
+    [
+     23.5,
+     5.0
+    ],
+    [
+     23.6,
+     8.4
+    ],
+    [
+     23.8,
+     11.6
+    ],
+    [
+     24.2,
+     13.2
+    ],
+    [
+     24.5,
+     11.1
+    ],
+    [
+     24.6,
+     9.5
+    ],
+    [
+     24.9,
+     7.2
+    ],
+    [
+     25.2,
+     5.5
+    ],
+    [
+     25.6,
+     6.8
+    ],
+    [
+     26.1,
+     10.2
+    ],
+    [
+     26.6,
+     12.5
+    ],
+    [
+     27.5,
+     13.2
+    ],
+    [
+     28.4,
+     13.3
+    ],
+    [
+     29.3,
+     12.9
+    ],
+    [
+     30.2,
+     12.3
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 10",
+   "cold": "11.4 to 12.6 and 18.7 to 19.4",
+   "warm": false,
+   "leap": 19.8,
+   "curve": [
+    [
+     0.3,
+     6.8
+    ],
+    [
+     1.1,
+     7.2
+    ],
+    [
+     1.5,
+     6.1
+    ],
+    [
+     2.0,
+     5.0
+    ],
+    [
+     2.9,
+     5.0
+    ],
+    [
+     3.5,
+     5.9
+    ],
+    [
+     4.4,
+     6.1
+    ],
+    [
+     5.9,
+     6.0
+    ],
+    [
+     6.2,
+     4.3
+    ],
+    [
+     6.5,
+     3.6
+    ],
+    [
+     7.1,
+     4.5
+    ],
+    [
+     8.5,
+     4.7
+    ],
+    [
+     9.6,
+     3.8
+    ],
+    [
+     10.2,
+     4.3
+    ],
+    [
+     10.7,
+     2.4
+    ],
+    [
+     11.1,
+     1.1
+    ],
+    [
+     11.8,
+     0.8
+    ],
+    [
+     12.5,
+     0.5
+    ],
+    [
+     12.8,
+     2.4
+    ],
+    [
+     13.2,
+     5.0
+    ],
+    [
+     13.9,
+     7.9
+    ],
+    [
+     14.6,
+     10.7
+    ],
+    [
+     15.2,
+     11.0
+    ],
+    [
+     15.7,
+     10.7
+    ],
+    [
+     16.0,
+     7.2
+    ],
+    [
+     16.2,
+     3.8
+    ],
+    [
+     16.7,
+     1.3
+    ],
+    [
+     17.4,
+     1.8
+    ],
+    [
+     18.5,
+     1.8
+    ],
+    [
+     18.8,
+     0.6
+    ],
+    [
+     19.3,
+     0.1
+    ],
+    [
+     19.6,
+     2.4
+    ],
+    [
+     19.8,
+     5.0
+    ],
+    [
+     20.1,
+     15.2
+    ],
+    [
+     20.3,
+     20.8
+    ],
+    [
+     20.9,
+     24.4
+    ],
+    [
+     21.5,
+     22.4
+    ],
+    [
+     22.1,
+     19.7
+    ],
+    [
+     22.5,
+     16.6
+    ],
+    [
+     23.0,
+     15.7
+    ],
+    [
+     24.0,
+     16.1
+    ],
+    [
+     24.8,
+     15.4
+    ],
+    [
+     25.5,
+     16.8
+    ],
+    [
+     26.2,
+     18.3
+    ],
+    [
+     27.0,
+     18.8
+    ],
+    [
+     27.8,
+     17.9
+    ],
+    [
+     28.6,
+     15.7
+    ],
+    [
+     30.0,
+     14.2
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 11",
+   "cold": "15.5 to 17.2",
+   "warm": true,
+   "leap": 18.4,
+   "curve": [
+    [
+     0.5,
+     6.4
+    ],
+    [
+     3.9,
+     7.3
+    ],
+    [
+     4.4,
+     8.2
+    ],
+    [
+     5.4,
+     8.1
+    ],
+    [
+     6.2,
+     6.6
+    ],
+    [
+     7.1,
+     7.1
+    ],
+    [
+     8.4,
+     6.1
+    ],
+    [
+     8.8,
+     5.2
+    ],
+    [
+     9.6,
+     6.1
+    ],
+    [
+     10.2,
+     7.3
+    ],
+    [
+     11.1,
+     6.6
+    ],
+    [
+     12.1,
+     5.9
+    ],
+    [
+     13.1,
+     5.8
+    ],
+    [
+     14.3,
+     5.4
+    ],
+    [
+     14.9,
+     4.7
+    ],
+    [
+     15.3,
+     2.0
+    ],
+    [
+     15.8,
+     1.3
+    ],
+    [
+     16.5,
+     1.3
+    ],
+    [
+     17.2,
+     1.6
+    ],
+    [
+     18.0,
+     2.1
+    ],
+    [
+     18.4,
+     5.0
+    ],
+    [
+     18.7,
+     8.6
+    ],
+    [
+     18.9,
+     13.4
+    ],
+    [
+     19.1,
+     17.6
+    ],
+    [
+     19.7,
+     19.0
+    ],
+    [
+     19.9,
+     21.9
+    ],
+    [
+     20.3,
+     23.6
+    ],
+    [
+     21.1,
+     24.4
+    ],
+    [
+     21.8,
+     21.0
+    ],
+    [
+     22.5,
+     18.9
+    ],
+    [
+     23.7,
+     18.0
+    ],
+    [
+     25.2,
+     17.7
+    ],
+    [
+     26.1,
+     16.8
+    ],
+    [
+     27.1,
+     15.6
+    ],
+    [
+     28.1,
+     14.5
+    ],
+    [
+     29.5,
+     14.6
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 12",
+   "cold": "15.2 to 17.4",
+   "warm": false,
+   "leap": 18.2,
+   "curve": [
+    [
+     0.5,
+     6.4
+    ],
+    [
+     2.9,
+     6.3
+    ],
+    [
+     4.2,
+     7.1
+    ],
+    [
+     4.9,
+     8.1
+    ],
+    [
+     5.7,
+     8.0
+    ],
+    [
+     6.2,
+     6.4
+    ],
+    [
+     7.4,
+     5.5
+    ],
+    [
+     8.6,
+     4.7
+    ],
+    [
+     10.3,
+     4.0
+    ],
+    [
+     11.8,
+     3.8
+    ],
+    [
+     12.6,
+     4.7
+    ],
+    [
+     13.2,
+     7.3
+    ],
+    [
+     13.7,
+     8.7
+    ],
+    [
+     14.1,
+     7.3
+    ],
+    [
+     14.4,
+     5.7
+    ],
+    [
+     14.8,
+     4.7
+    ],
+    [
+     15.1,
+     1.5
+    ],
+    [
+     15.3,
+     0.3
+    ],
+    [
+     15.8,
+     1.0
+    ],
+    [
+     16.6,
+     0.7
+    ],
+    [
+     17.2,
+     0.1
+    ],
+    [
+     17.6,
+     1.5
+    ],
+    [
+     18.0,
+     3.0
+    ],
+    [
+     18.2,
+     5.0
+    ],
+    [
+     18.3,
+     14.6
+    ],
+    [
+     18.5,
+     25.6
+    ],
+    [
+     19.1,
+     29.3
+    ],
+    [
+     19.9,
+     29.7
+    ],
+    [
+     20.6,
+     28.0
+    ],
+    [
+     21.3,
+     24.4
+    ],
+    [
+     21.8,
+     21.4
+    ],
+    [
+     22.5,
+     19.0
+    ],
+    [
+     23.5,
+     18.6
+    ],
+    [
+     24.7,
+     19.4
+    ],
+    [
+     25.7,
+     20.0
+    ],
+    [
+     26.4,
+     18.0
+    ],
+    [
+     28.1,
+     16.1
+    ],
+    [
+     29.5,
+     14.8
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 13",
+   "cold": "8.4 to 11.2",
+   "warm": false,
+   "leap": 20.5,
+   "curve": [
+    [
+     0.3,
+     4.8
+    ],
+    [
+     0.7,
+     3.5
+    ],
+    [
+     1.4,
+     2.6
+    ],
+    [
+     2.1,
+     3.0
+    ],
+    [
+     2.4,
+     2.5
+    ],
+    [
+     3.4,
+     1.7
+    ],
+    [
+     4.5,
+     1.8
+    ],
+    [
+     5.8,
+     1.2
+    ],
+    [
+     8.4,
+     1.0
+    ],
+    [
+     9.9,
+     0.8
+    ],
+    [
+     10.9,
+     0.5
+    ],
+    [
+     11.3,
+     1.2
+    ],
+    [
+     12.3,
+     4.3
+    ],
+    [
+     13.1,
+     5.8
+    ],
+    [
+     13.6,
+     6.6
+    ],
+    [
+     14.1,
+     5.8
+    ],
+    [
+     14.6,
+     4.3
+    ],
+    [
+     15.2,
+     2.0
+    ],
+    [
+     15.5,
+     1.7
+    ],
+    [
+     16.8,
+     2.2
+    ],
+    [
+     17.9,
+     2.6
+    ],
+    [
+     18.9,
+     3.3
+    ],
+    [
+     19.4,
+     2.7
+    ],
+    [
+     19.9,
+     1.9
+    ],
+    [
+     20.3,
+     3.3
+    ],
+    [
+     20.6,
+     5.0
+    ],
+    [
+     20.9,
+     10.9
+    ],
+    [
+     21.2,
+     16.1
+    ],
+    [
+     21.5,
+     17.9
+    ],
+    [
+     22.2,
+     16.8
+    ],
+    [
+     23.4,
+     16.1
+    ],
+    [
+     24.5,
+     15.3
+    ],
+    [
+     26.3,
+     15.8
+    ],
+    [
+     27.3,
+     15.4
+    ],
+    [
+     28.3,
+     13.9
+    ],
+    [
+     29.6,
+     13.0
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 14",
+   "cold": "5 to 12",
+   "warm": false,
+   "leap": 12.5,
+   "curve": [
+    [
+     0.5,
+     6.8
+    ],
+    [
+     1.4,
+     5.8
+    ],
+    [
+     1.8,
+     3.6
+    ],
+    [
+     3.0,
+     2.9
+    ],
+    [
+     3.6,
+     1.8
+    ],
+    [
+     5.0,
+     1.0
+    ],
+    [
+     6.3,
+     0.2
+    ],
+    [
+     8.1,
+     -0.2
+    ],
+    [
+     8.8,
+     -0.7
+    ],
+    [
+     10.4,
+     -1.1
+    ],
+    [
+     11.4,
+     -1.2
+    ],
+    [
+     11.8,
+     -0.1
+    ],
+    [
+     12.1,
+     1.6
+    ],
+    [
+     12.4,
+     3.9
+    ],
+    [
+     12.5,
+     5.0
+    ],
+    [
+     12.9,
+     8.2
+    ],
+    [
+     13.2,
+     9.9
+    ],
+    [
+     14.3,
+     12.0
+    ],
+    [
+     15.3,
+     13.2
+    ],
+    [
+     16.5,
+     14.3
+    ],
+    [
+     17.2,
+     15.3
+    ],
+    [
+     17.9,
+     17.4
+    ],
+    [
+     18.4,
+     20.1
+    ],
+    [
+     18.9,
+     23.6
+    ],
+    [
+     19.7,
+     25.0
+    ],
+    [
+     20.3,
+     24.1
+    ],
+    [
+     21.1,
+     21.7
+    ],
+    [
+     21.8,
+     19.6
+    ],
+    [
+     22.5,
+     17.7
+    ],
+    [
+     23.2,
+     16.0
+    ],
+    [
+     24.2,
+     15.5
+    ],
+    [
+     25.3,
+     16.9
+    ],
+    [
+     26.1,
+     16.2
+    ],
+    [
+     27.3,
+     15.1
+    ],
+    [
+     28.2,
+     13.9
+    ],
+    [
+     29.2,
+     12.0
+    ],
+    [
+     30.2,
+     11.2
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 15",
+   "cold": "5.9 to 7.1 and 15.6 to 18.1",
+   "warm": false,
+   "leap": 18.4,
+   "curve": [
+    [
+     0.3,
+     4.7
+    ],
+    [
+     1.4,
+     6.0
+    ],
+    [
+     2.4,
+     6.8
+    ],
+    [
+     3.7,
+     8.2
+    ],
+    [
+     4.5,
+     8.8
+    ],
+    [
+     4.9,
+     7.8
+    ],
+    [
+     5.4,
+     5.0
+    ],
+    [
+     5.6,
+     2.4
+    ],
+    [
+     6.0,
+     0.5
+    ],
+    [
+     6.7,
+     -0.0
+    ],
+    [
+     7.3,
+     1.4
+    ],
+    [
+     7.9,
+     4.7
+    ],
+    [
+     8.6,
+     7.2
+    ],
+    [
+     9.2,
+     6.2
+    ],
+    [
+     10.0,
+     4.7
+    ],
+    [
+     10.5,
+     5.7
+    ],
+    [
+     11.4,
+     8.3
+    ],
+    [
+     12.2,
+     9.9
+    ],
+    [
+     13.2,
+     10.0
+    ],
+    [
+     13.9,
+     8.3
+    ],
+    [
+     14.5,
+     5.0
+    ],
+    [
+     14.9,
+     2.4
+    ],
+    [
+     15.5,
+     1.1
+    ],
+    [
+     16.2,
+     0.4
+    ],
+    [
+     17.0,
+     0.4
+    ],
+    [
+     17.6,
+     -0.2
+    ],
+    [
+     18.1,
+     0.2
+    ],
+    [
+     18.4,
+     5.0
+    ],
+    [
+     18.8,
+     16.0
+    ],
+    [
+     19.2,
+     22.5
+    ],
+    [
+     19.8,
+     28.2
+    ],
+    [
+     20.3,
+     25.8
+    ],
+    [
+     21.0,
+     23.0
+    ],
+    [
+     21.7,
+     20.4
+    ],
+    [
+     22.7,
+     18.6
+    ],
+    [
+     23.9,
+     16.8
+    ],
+    [
+     25.2,
+     16.8
+    ],
+    [
+     26.2,
+     17.3
+    ],
+    [
+     27.0,
+     17.5
+    ],
+    [
+     28.0,
+     16.8
+    ],
+    [
+     29.5,
+     16.0
+    ],
+    [
+     31.0,
+     14.7
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 16",
+   "cold": "15.3 to 18.2",
+   "warm": false,
+   "leap": 18.8,
+   "curve": [
+    [
+     0.4,
+     5.1
+    ],
+    [
+     1.8,
+     6.0
+    ],
+    [
+     2.6,
+     6.7
+    ],
+    [
+     3.7,
+     8.1
+    ],
+    [
+     4.7,
+     8.8
+    ],
+    [
+     5.5,
+     8.3
+    ],
+    [
+     6.9,
+     7.6
+    ],
+    [
+     8.2,
+     7.1
+    ],
+    [
+     9.3,
+     6.3
+    ],
+    [
+     10.6,
+     6.4
+    ],
+    [
+     11.9,
+     5.8
+    ],
+    [
+     12.9,
+     6.0
+    ],
+    [
+     13.6,
+     7.2
+    ],
+    [
+     14.1,
+     9.3
+    ],
+    [
+     14.7,
+     9.1
+    ],
+    [
+     14.8,
+     5.6
+    ],
+    [
+     15.0,
+     2.9
+    ],
+    [
+     15.2,
+     1.0
+    ],
+    [
+     15.9,
+     0.5
+    ],
+    [
+     17.0,
+     0.5
+    ],
+    [
+     17.8,
+     -0.1
+    ],
+    [
+     18.3,
+     1.3
+    ],
+    [
+     18.6,
+     3.5
+    ],
+    [
+     18.8,
+     5.0
+    ],
+    [
+     19.3,
+     13.7
+    ],
+    [
+     19.7,
+     24.3
+    ],
+    [
+     20.2,
+     28.6
+    ],
+    [
+     21.0,
+     26.5
+    ],
+    [
+     21.8,
+     24.9
+    ],
+    [
+     22.6,
+     22.5
+    ],
+    [
+     23.4,
+     19.5
+    ],
+    [
+     24.4,
+     17.7
+    ],
+    [
+     26.1,
+     16.9
+    ],
+    [
+     27.1,
+     16.6
+    ],
+    [
+     27.9,
+     15.0
+    ],
+    [
+     29.0,
+     13.7
+    ],
+    [
+     30.6,
+     13.2
+    ]
+   ]
+  },
+  {
+   "name": "Apollo 17",
+   "cold": "16.9 to 18.3",
+   "warm": false,
+   "leap": 19.4,
+   "curve": [
+    [
+     0.3,
+     5.0
+    ],
+    [
+     1.0,
+     5.8
+    ],
+    [
+     2.3,
+     7.0
+    ],
+    [
+     3.0,
+     8.1
+    ],
+    [
+     3.8,
+     8.8
+    ],
+    [
+     4.8,
+     9.0
+    ],
+    [
+     5.8,
+     8.4
+    ],
+    [
+     6.8,
+     7.6
+    ],
+    [
+     7.2,
+     6.3
+    ],
+    [
+     7.6,
+     5.1
+    ],
+    [
+     7.9,
+     3.9
+    ],
+    [
+     8.2,
+     2.5
+    ],
+    [
+     8.9,
+     1.5
+    ],
+    [
+     9.9,
+     1.3
+    ],
+    [
+     11.1,
+     1.6
+    ],
+    [
+     12.6,
+     2.2
+    ],
+    [
+     14.3,
+     2.6
+    ],
+    [
+     15.5,
+     2.5
+    ],
+    [
+     16.4,
+     2.1
+    ],
+    [
+     16.9,
+     1.0
+    ],
+    [
+     17.6,
+     0.7
+    ],
+    [
+     18.4,
+     1.0
+    ],
+    [
+     18.9,
+     2.3
+    ],
+    [
+     19.1,
+     3.9
+    ],
+    [
+     19.4,
+     5.0
+    ],
+    [
+     19.9,
+     10.3
+    ],
+    [
+     20.4,
+     14.6
+    ],
+    [
+     21.0,
+     16.4
+    ],
+    [
+     21.9,
+     17.3
+    ],
+    [
+     23.1,
+     18.1
+    ],
+    [
+     24.5,
+     18.2
+    ],
+    [
+     25.7,
+     17.6
+    ],
+    [
+     26.4,
+     16.4
+    ],
+    [
+     27.8,
+     15.6
+    ],
+    [
+     29.4,
+     14.6
+    ]
+   ]
+  },
+  {
+   "name": "Skylab",
+   "cold": "15.2 to 16.9",
+   "warm": false,
+   "leap": 17.8,
+   "curve": [
+    [
+     0.1,
+     5.3
+    ],
+    [
+     0.8,
+     4.5
+    ],
+    [
+     1.9,
+     3.9
+    ],
+    [
+     2.5,
+     6.0
+    ],
+    [
+     3.0,
+     7.4
+    ],
+    [
+     3.8,
+     9.1
+    ],
+    [
+     4.9,
+     9.7
+    ],
+    [
+     5.7,
+     8.8
+    ],
+    [
+     6.2,
+     7.2
+    ],
+    [
+     7.0,
+     6.3
+    ],
+    [
+     7.9,
+     6.9
+    ],
+    [
+     9.5,
+     6.5
+    ],
+    [
+     10.3,
+     6.9
+    ],
+    [
+     11.7,
+     7.2
+    ],
+    [
+     12.8,
+     6.9
+    ],
+    [
+     13.4,
+     5.5
+    ],
+    [
+     13.9,
+     3.5
+    ],
+    [
+     14.5,
+     2.3
+    ],
+    [
+     15.2,
+     1.0
+    ],
+    [
+     16.2,
+     0.2
+    ],
+    [
+     16.8,
+     0.6
+    ],
+    [
+     17.4,
+     2.7
+    ],
+    [
+     17.8,
+     5.0
+    ],
+    [
+     18.3,
+     11.3
+    ],
+    [
+     18.7,
+     15.3
+    ],
+    [
+     19.2,
+     21.8
+    ],
+    [
+     19.7,
+     26.0
+    ],
+    [
+     20.1,
+     27.7
+    ],
+    [
+     20.8,
+     27.4
+    ],
+    [
+     21.2,
+     25.1
+    ],
+    [
+     22.1,
+     21.8
+    ],
+    [
+     22.9,
+     19.8
+    ],
+    [
+     24.6,
+     19.8
+    ],
+    [
+     25.4,
+     17.8
+    ],
+    [
+     26.9,
+     15.3
+    ],
+    [
+     28.5,
+     13.6
+    ]
+   ]
+  }
+ ],
+ "predictions": [
+  {
+   "quantity": "Sound power of five F-1s on the stand",
+   "ours": 213.86459328361144,
+   "published": 213.0,
+   "unit": "dB",
+   "error_pct": null,
+   "how": "Measured by NASA, 18 June 1965, NTRS 19660014564. Our sum uses a general rocket-noise curve from 1971, which may include Saturn data",
+   "kind": "measured",
+   "error_text": "+0.9 dB"
+  },
+  {
+   "quantity": "The same sound above 63 Hz",
+   "ours": null,
+   "published": null,
+   "unit": "",
+   "error_pct": null,
+   "how": "Our worst octave. The real flame deflector was flooded with water",
+   "kind": "measured",
+   "error_text": "+12 dB"
+  },
+  {
+   "quantity": "First sideways note of the chamber",
+   "ours": 727.4132002197375,
+   "published": 500.0,
+   "unit": "Hz",
+   "error_pct": 45.48264004394751,
+   "how": "Test logs reviewed by Oefelein and Yang, 1993: about 500 with the kind of copper walls that flew. With no walls, which is what our sum assumes, 538: still 35 % off. We do not know why",
+   "kind": "measured",
+   "error_text": null
+  },
+  {
+   "quantity": "Apollo 15 thrust, mean of five engines, at sea level",
+   "ours": 1492112.2015722708,
+   "published": 1511600.0,
+   "unit": "lbf",
+   "error_pct": -1.2892166199873767,
+   "how": "Flight evaluation report, AS-510. Our nozzle has no friction, which would take off about 1 % more",
+   "kind": "measured",
+   "error_text": null
+  },
+  {
+   "quantity": "Apollo 15 acceleration at outboard cutoff",
+   "ours": 38.25790256042447,
+   "published": 38.97,
+   "unit": "m/s\u00b2",
+   "error_pct": -1.8272964833860095,
+   "how": "Same report, using its vehicle mass",
+   "kind": "measured",
+   "error_text": null
+  },
+  {
+   "quantity": "Heat at the throat of a small NASA kerosene engine, four firings",
+   "ours": null,
+   "published": null,
+   "unit": "",
+   "error_pct": null,
+   "how": "NASA TP-2862, with no soot in our sum. Soot there may be hiding an error",
+   "kind": "measured",
+   "error_text": "-9 to +30 %"
+  },
+  {
+   "quantity": "Heat at the throat of a NASA hot-air nozzle",
+   "ours": 5388,
+   "published": 3189,
+   "unit": "W/m\u00b2K",
+   "error_pct": 68.95578551269989,
+   "how": "NASA TN D-3221. The method the industry used is known to read high here",
+   "kind": "measured",
+   "error_text": null
+  },
+  {
+   "quantity": "Wall pressure in that nozzle, 17 upper taps",
+   "ours": null,
+   "published": null,
+   "unit": "",
+   "error_pct": null,
+   "how": "Average gap. The last 3 taps, almost in vacuum, are worse: up to 16 % off",
+   "kind": "measured",
+   "error_text": "1.4 %"
+  },
+  {
+   "quantity": "Pressure lost in the cooling tubes",
+   "ours": 332.21528581347263,
+   "published": 242,
+   "unit": "psi",
+   "error_pct": 37.279043724575466,
+   "how": "R-3896-1 p207. A printed rating, not a test",
+   "kind": "printed",
+   "error_text": null
+  },
+  {
+   "quantity": "Liquid that fills the cooling tubes",
+   "ours": 85.18548065994186,
+   "published": 105,
+   "unit": "gal",
+   "error_pct": -18.870970800055375,
+   "how": "R-3896-1 p207. Ours counts round tubes, the bottom ring and the top ring; with deeper tubes the same sum gives about 130",
+   "kind": "printed",
+   "error_text": null
+  },
+  {
+   "quantity": "Oxygen used before 90 % thrust",
+   "ours": 705.3943220443458,
+   "published": 620,
+   "unit": "gal",
+   "error_pct": 13.773277749088031,
+   "how": "R-3896-1 p210",
+   "kind": "printed",
+   "error_text": null
+  },
+  {
+   "quantity": "Fuel used before 90 % thrust",
+   "ours": 248.9102541970793,
+   "published": 128,
+   "unit": "gal",
+   "error_pct": 94.4611360914682,
+   "how": "R-3896-1 p213. Our fuel side starts far too eagerly",
+   "kind": "printed",
+   "error_text": null
+  },
+  {
+   "quantity": "Shaft speed 3.5 s after cut-off",
+   "ours": 838.8401990322533,
+   "published": null,
+   "unit": "rpm",
+   "error_pct": null,
+   "how": "R-3896-1 p30 says it has stopped",
+   "kind": "printed",
+   "error_text": "a miss"
+  }
+ ],
+ "calibrations": [
+  {
+   "what": "The full-thrust balance",
+   "set_to": "Every printed pressure and flow at one rating. It must agree there, so that agreement proves nothing."
+  },
+  {
+   "what": "Gas generator warm-up, 0.81 s",
+   "set_to": "The printed 5.2 seconds to full speed."
+  },
+  {
+   "what": "Soot on the tube wall, 2.26 times the published formula",
+   "set_to": "The printed 975 \u00b0F at the throat. Without soot our wall would be far hotter."
+  },
+  {
+   "what": "Pump curves and turbine speed ratio",
+   "set_to": "Rocketdyne and NASA charts."
+  }
+ ],
+ "sections": [
+  {
+   "title": "The start",
+   "text": "The model marches pumps, pipes, gas generator and chamber through time, with the rotor weight from our own drawing. Valve times are our round assumptions, in the order NASA histories give. The ride runs from this table.",
+   "rows": [
+    {
+     "quantity": "Start to 99 % speed (fitted)",
+     "ours": 5.1888000000000005,
+     "published": 5.2,
+     "unit": "s",
+     "error_pct": -0.21538461538460618,
+     "how": "R-3896-1 p30"
+    },
+    {
+     "quantity": "Small burner to igniter",
+     "ours": 1.3376000000000001,
+     "published": null,
+     "unit": "s",
+     "error_pct": null,
+     "how": "NASA history says two or three seconds. Ours is too quick"
+    }
+   ]
+  },
+  {
+   "title": "The nozzle and the plume",
+   "text": "Two methods, written separately, push equilibrium combustion gas through the published nozzle at the published pressure. Friction is left out. At the printed pressure the ideal gas passes about 8 % less propellant than the real engine did, which means the real fire was that much short of ideal.",
+   "rows": [
+    {
+     "quantity": "Vacuum thrust, one-dimensional, core only",
+     "ours": 1727662.0100375968,
+     "published": 1748200,
+     "unit": "lbf",
+     "error_pct": -1.174807800160349,
+     "how": "no turbine exhaust, no losses"
+    },
+    {
+     "quantity": "Vacuum thrust, characteristics, 40 lines",
+     "ours": 1708979.0328362193,
+     "published": 1748200,
+     "unit": "lbf",
+     "error_pct": -2.2435057295378535,
+     "how": "published: NTRS 20140011656"
+    },
+    {
+     "quantity": "Vacuum thrust, characteristics, 80 lines",
+     "ours": 1709306.2789753452,
+     "published": 1748200,
+     "unit": "lbf",
+     "error_pct": -2.2247866962964657,
+     "how": "published: NTRS 20140011656"
+    },
+    {
+     "quantity": "Vacuum thrust, characteristics, 160 lines",
+     "ours": 1709218.908006447,
+     "published": 1748200,
+     "unit": "lbf",
+     "error_pct": -2.229784463651363,
+     "how": "published: NTRS 20140011656"
+    },
+    {
+     "quantity": "Vacuum thrust, finite volume, 80 \u00d7 26",
+     "ours": 1716696.0950871212,
+     "published": 1748200,
+     "unit": "lbf",
+     "error_pct": -1.8020767024870543,
+     "how": "same contour, own grid and method"
+    },
+    {
+     "quantity": "Vacuum thrust, finite volume, 120 \u00d7 39",
+     "ours": 1717930.6610500405,
+     "published": 1748200,
+     "unit": "lbf",
+     "error_pct": -1.731457439077877,
+     "how": "same contour, own grid and method"
+    },
+    {
+     "quantity": "Vacuum thrust, finite volume, 180 \u00d7 58",
+     "ours": 1718171.943135645,
+     "published": 1748200,
+     "unit": "lbf",
+     "error_pct": -1.7176556952496869,
+     "how": "same contour, own grid and method"
+    },
+    {
+     "quantity": "Sea-level thrust, finest finite volume",
+     "ours": 1492112.2015722708,
+     "published": 1522000,
+     "unit": "lbf",
+     "error_pct": -1.9637186877614399,
+     "how": "R-3896-1, p207"
+    },
+    {
+     "quantity": "Mean exit pressure, finest finite volume",
+     "ours": 7.726069000341965,
+     "published": 9.6,
+     "unit": "psia",
+     "error_pct": -19.520114579771185,
+     "how": "R-3896-1, p30. At the wall itself ours is close to 9.6"
+    }
+   ]
+  },
+  {
+   "title": "Cooling",
+   "text": "Seventy percent of the kerosene runs down and up tubes 0.46 mm thick. The published throat wall temperature is an input: we scaled the soot layer until we met it. Take the soot away in our model and the wall passes the melting range. ",
+   "rows": [
+    {
+     "quantity": "Throat wall (fitted)",
+     "ours": 975,
+     "published": 975,
+     "unit": "\u00b0F",
+     "error_pct": 0.0,
+     "how": "R-3896-1 p207"
+    },
+    {
+     "quantity": "Heat into the tubes, low",
+     "ours": 33.87694693144063,
+     "published": null,
+     "unit": "MW",
+     "error_pct": null,
+     "how": "soot does the work"
+    },
+    {
+     "quantity": "Heat into the tubes, high",
+     "ours": 51.00381379701897,
+     "published": null,
+     "unit": "MW",
+     "error_pct": null,
+     "how": "cool gas film does the work"
+    }
+   ]
+  },
+  {
+   "title": "Stress, three ways",
+   "text": "At the throat the tube crown is hot outside and cold inside. An elastic sum gives 1241 MPa, over the 792 MPa the metal yields at: a factor of 0.64. So the tubes stretch once, by about 0.27 %, on the first start. The wheel profile and metal temperatures are assumed. All three methods share the same loads and shapes, so agreement checks the arithmetic, not the inputs.",
+   "rows": [
+    {
+     "quantity": "Tube crown, elastic, by hand",
+     "ours": 1240.9260786682182,
+     "published": null,
+     "unit": "MPa",
+     "error_pct": null,
+     "how": ""
+    },
+    {
+     "quantity": "Tube crown, elastic, CalculiX",
+     "ours": 1242.5824652691438,
+     "published": null,
+     "unit": "MPa",
+     "error_pct": null,
+     "how": "+0.1 % from hand"
+    },
+    {
+     "quantity": "Tube crown, elastic, FEniCSx",
+     "ours": 1242.547972258606,
+     "published": null,
+     "unit": "MPa",
+     "error_pct": null,
+     "how": "+0.1 % from hand"
+    },
+    {
+     "quantity": "First turbine disc, bore, by hand",
+     "ours": 711.4643240422305,
+     "published": null,
+     "unit": "MPa",
+     "error_pct": null,
+     "how": ""
+    },
+    {
+     "quantity": "First turbine disc, bore, CalculiX",
+     "ours": 708.284,
+     "published": null,
+     "unit": "MPa",
+     "error_pct": null,
+     "how": "-0.4 % from hand"
+    },
+    {
+     "quantity": "First turbine disc, bore, FEniCSx",
+     "ours": 708.21269271785,
+     "published": null,
+     "unit": "MPa",
+     "error_pct": null,
+     "how": "-0.5 % from hand"
+    }
+   ]
+  }
+ ],
+ "faults": [
+  "Our start is too eager: by the time ours makes 90 % thrust it has used 14 % more oxygen and nearly twice the fuel the manual gives.",
+  "In the real engine, flowing oxygen alone spun the pump to 700 to 1,000 rpm before the gas generator lit. Ours reaches about 107 by then, and would level off at 305.",
+  "After shut-down our pump is still turning at 839 rpm when the real one had stopped.",
+  "Our engine matches at full thrust because we set it there. It answers changes only roughly the way Rocketdyne's own model does.",
+  "The wall temperature at the throat is fitted, not predicted.",
+  "Our cooling tubes lose 37 % more pressure than the real ones. Theirs were probably deeper than round.",
+  "At the printed pressure, our ideal gas passes 8 % less propellant than the real engine did, and we leave friction out of the thrust.",
+  "While the engine is building up, the flame blends three still pictures of the jet, at 15, 40 and 75 % pressure. Where the jet leaves the wall at low pressure comes from a NASA rule of thumb, not from a measurement on this engine. At 75 % our sums give two answers, one with a flat shock and one without; the picture shows the one without. At full pressure finer cells found a flat shock 13 m down, 0.3 m in radius, that the picture leaves out.",
+  "The stand, the lamps, the frost pattern and the churning in the flame are drawn, not calculated.",
+  "The insides of the pump wheels, the valve and the small slots at the top of the wall are our shapes. We found no public drawing of the ones that flew.",
+  "We follow a drop that stays whole until it burns. A real one breaks into spray.",
+  "The valve times are our round assumptions.",
+  "The spinning blades can look slow or backwards on a screen because of how often it refreshes.",
+  "Our turbine cools the gas 8 % more than the published figures say.",
+  "NASA's own history gives different counts of injector holes from the ones we used.",
+  "Our sum for the chamber's own note gives 727 cycles a second. The test logs say about 500. The page plays the published note, and we cannot explain the gap.",
+  "We cannot say how deep the cooling tubes were at the throat. Two printed numbers lean different ways, but a loss of pressure that nobody measured could explain it.",
+  "Our what-if for a worn turbine loses a third more thrust than the maker says."
+ ],
+ "sources": [
+  {
+   "name": "Rocketdyne R-3896-1, engine data, 1967 to 1972",
+   "url": "https://archive.org/details/r-3896-1-technical-manual-engine-data-f-1-rocket-engine-31-mar-1967",
+   "used": "Ratings, pressures, sizes, and the sensitivity table."
+  },
+  {
+   "name": "NASA SP-4206, Stages to Saturn",
+   "url": "https://www.nasa.gov/wp-content/uploads/2023/06/stages-to-saturn-sp-4206.pdf",
+   "used": "The start, the tubes, the history."
+  },
+  {
+   "name": "Robert Biggs, F-1 history",
+   "url": "https://archive.org/details/NASA_NTRS_Archive_20100027316",
+   "used": "How the start felt and what went wrong."
+  },
+  {
+   "name": "NASA SP-8110, turbines",
+   "url": "https://archive.org/details/NASA_NTRS_Archive_19740026132",
+   "used": "Blade counts, alloys, efficiency."
+  },
+  {
+   "name": "NASA SP-8087, cooled chambers",
+   "url": "https://archive.org/details/NASA_NTRS_Archive_19730022965",
+   "used": "Tube wall."
+  },
+  {
+   "name": "heroicrelics.org",
+   "url": "http://heroicrelics.org/info/f-1/f-1-thrust-chamber.html",
+   "used": "Photographs, drawings, careful reading."
+  },
+  {
+   "name": "enginehistory.org",
+   "url": "https://enginehistory.org/Rockets/RPE08.11/RPE08.12.shtml",
+   "used": "Part by part description."
+  }
+ ]
+}

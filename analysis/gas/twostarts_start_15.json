@@ -1,0 +1,18 @@
+{
+ "eased": {
+  "axis_shocks_from_exit_m": [
+   -1.9
+  ],
+  "strongest_m": -1.9,
+  "M_axis_min": 0.25,
+  "residual": 0.0030337492306499662
+ },
+ "abrupt": {
+  "axis_shocks_from_exit_m": [
+   -1.9
+  ],
+  "strongest_m": -1.9,
+  "M_axis_min": 0.07,
+  "residual": 0.004388457049286524
+ }
+}

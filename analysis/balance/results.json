@@ -1,0 +1,1391 @@
+{
+ "nominal": {
+  "thrust": 1522000.0,
+  "isp": 265.2492157546183,
+  "mr_engine": 2.2676537585421412,
+  "mdot_fuel": 1756.0,
+  "mdot_lox": 3982.0,
+  "pc_inj": 1125.0,
+  "gg_fuel": 118.0,
+  "gg_lox": 49.0,
+  "rpm": 5492.0,
+  "t_gg": 1453.0,
+  "pf": 1870.0,
+  "po": 1601.9999999999998,
+  "bhp": 53146.0,
+  "p_gg": 980.0,
+  "p_turb_exit": 58.0,
+  "mf_tc": 1636.0,
+  "mo_tc": 3933.0,
+  "cstar": 5451.0,
+  "cstar_actual": 5451.0,
+  "p_gimbal_supply": 1870.0,
+  "p_exhaust_nozzle": 58.0,
+  "eta_t": 0.6417477876868143
+ },
+ "manual": [
+  {
+   "quantity": "Nozzle stagnation pressure",
+   "ours": 981.395866911468,
+   "published": 982,
+   "unit": "psia",
+   "error_pct": -0.061520681113236275,
+   "how": "flow x c* / (g At)"
+  },
+  {
+   "quantity": "Sea-level thrust",
+   "ours": 1522026.1,
+   "published": 1522000,
+   "unit": "lbf",
+   "error_pct": 0.0017148488830498465,
+   "how": "total flow x Isp"
+  },
+  {
+   "quantity": "Sea-level thrust from vacuum",
+   "ours": 1522140.2496,
+   "published": 1522000,
+   "unit": "lbf",
+   "error_pct": 0.009214822601832928,
+   "how": "vacuum thrust less 14.7 psi on the exit area"
+  },
+  {
+   "quantity": "Fuel pump power",
+   "ours": 22826.025490023156,
+   "published": 22814,
+   "unit": "hp",
+   "error_pct": 0.05271101088435426,
+   "how": "torque x speed"
+  },
+  {
+   "quantity": "LOX pump power",
+   "ours": 30347.561123801,
+   "published": 30332,
+   "unit": "hp",
+   "error_pct": 0.05130266319728349,
+   "how": "torque x speed"
+  },
+  {
+   "quantity": "Turbine power vs both pumps",
+   "ours": 53146,
+   "published": 53146,
+   "unit": "hp",
+   "error_pct": 0.0,
+   "how": "sum of pumps"
+  },
+  {
+   "quantity": "Fuel pump discharge from head curve",
+   "ours": 1834.1225475801364,
+   "published": 1870,
+   "unit": "psia",
+   "error_pct": -1.9185803433082183,
+   "how": "fig 3-18 scaled to 5,492 rpm"
+  },
+  {
+   "quantity": "LOX pump discharge from head curve",
+   "ours": 1596.9294917348036,
+   "published": 1602,
+   "unit": "psia",
+   "error_pct": -0.31651112766519773,
+   "how": "fig 3-16 scaled to 5,492 rpm"
+  },
+  {
+   "quantity": "Fuel ladder: manifold to chamber",
+   "ours": 1128,
+   "published": 1125,
+   "unit": "psia",
+   "error_pct": 0.2666666666666595,
+   "how": "manifold less jacket and injector drops; the 194 psi before it is orifice plus duct"
+  },
+  {
+   "quantity": "LOX ladder: pump to chamber",
+   "ours": 1142,
+   "published": 1125,
+   "unit": "psia",
+   "error_pct": 1.5111111111111075,
+   "how": "discharge less valve, dome, injector drops (ducts not subtracted)"
+  },
+  {
+   "quantity": "Turbine pressure ratio",
+   "ours": 16.29310344827586,
+   "published": 16.3,
+   "unit": "-",
+   "error_pct": -0.04231013327693489,
+   "how": "R-3896-1 inlet total over exit static, against SP-8110 Table I"
+  }
+ ],
+ "hand": [
+  {
+   "quantity": "Temperature drop through the turbine",
+   "ours": 340.7994931671696,
+   "published": 315,
+   "unit": "F",
+   "error_pct": 8.190315291164962,
+   "how": "power/(flow cp), cp=0.66 assumed"
+  },
+  {
+   "quantity": "Turbine velocity ratio U/C0",
+   "ours": 0.19963174111479914,
+   "published": 0.2,
+   "unit": "-",
+   "error_pct": -0.18412944260043362,
+   "how": "blade speed over ideal gas speed; printed in NASA SP-8110 Table I"
+  },
+  {
+   "quantity": "Turbine efficiency",
+   "ours": 0.6417477876868143,
+   "published": 0.605,
+   "unit": "-",
+   "error_pct": 6.074014493688318,
+   "how": "power over ideal power; gas cp and gamma assumed; printed in NASA SP-8110 Table I (for 1,550 F inlet)"
+  },
+  {
+   "quantity": "Gas generator temperature at mixture 0.415",
+   "ours": 1422.1819827903303,
+   "published": 1453,
+   "unit": "F",
+   "error_pct": -2.120992237417052,
+   "how": "NASA SP-125 Table 6-4; not used, our balance starts from the published temperature"
+  }
+ ],
+ "influence": [
+  {
+   "input": "p_atm",
+   "output": "thrust",
+   "ours": -0.1486202365308804,
+   "rocketdyne": -0.1464,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "isp",
+   "ours": -0.14862023653087564,
+   "rocketdyne": -0.1464,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "mr_engine",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "mdot_fuel",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "mdot_lox",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "pc_inj",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "cstar_actual",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "p_gimbal_supply",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "gg_fuel",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "gg_lox",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "rpm",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "p_turb_exit",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "p_atm",
+   "output": "p_exhaust_nozzle",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": false
+  },
+  {
+   "input": "p_atm",
+   "output": "t_gg",
+   "ours": 0.0,
+   "rocketdyne": 0.0,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "thrust",
+   "ours": 0.028178256536321777,
+   "rocketdyne": -0.9062,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "isp",
+   "ours": 0.0631897591399245,
+   "rocketdyne": -0.1391,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "mr_engine",
+   "ours": -1.4863399979975382,
+   "rocketdyne": -1.5206,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "mdot_fuel",
+   "ours": 0.9964305961127728,
+   "rocketdyne": 0.2885,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "mdot_lox",
+   "ours": -0.48986182184094507,
+   "rocketdyne": -1.2321,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "pc_inj",
+   "ours": 0.023747104439058198,
+   "rocketdyne": -0.6926,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "cstar_actual",
+   "ours": 0.07480462005228364,
+   "rocketdyne": 0.0989,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "p_gimbal_supply",
+   "ours": 0.41717230344351813,
+   "rocketdyne": -0.5947,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "gg_fuel",
+   "ours": 0.8857002724861028,
+   "rocketdyne": 0.4077,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "gg_lox",
+   "ours": -0.42997642175822126,
+   "rocketdyne": -0.8182,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "rpm",
+   "ours": -0.22631657417537743,
+   "rocketdyne": -0.7865,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "p_turb_exit",
+   "ours": 0.09547520515738729,
+   "rocketdyne": -0.6503,
+   "evidence": true
+  },
+  {
+   "input": "rho_fuel",
+   "output": "p_exhaust_nozzle",
+   "ours": 0.09547520515738729,
+   "rocketdyne": -0.4888,
+   "evidence": false
+  },
+  {
+   "input": "rho_fuel",
+   "output": "t_gg",
+   "ours": -1.06413463522706,
+   "rocketdyne": -2.8035,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "thrust",
+   "ours": 1.0885691850328372,
+   "rocketdyne": 2.0994,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "isp",
+   "ours": 0.08217637352448501,
+   "rocketdyne": 0.3076,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "mr_engine",
+   "ours": 1.4737911725685942,
+   "rocketdyne": 1.5094,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "mdot_fuel",
+   "ours": -0.01637068265209504,
+   "rocketdyne": 0.744,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "mdot_lox",
+   "ours": 1.4574183809147037,
+   "rocketdyne": 2.2534,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "pc_inj",
+   "ours": 0.94848033078508,
+   "rocketdyne": 1.7325,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "cstar_actual",
+   "ours": -0.07412122721023669,
+   "rocketdyne": -0.084,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "p_gimbal_supply",
+   "ours": 0.5511432350197947,
+   "rocketdyne": 1.645,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "gg_fuel",
+   "ours": 0.09510691282151253,
+   "rocketdyne": 0.6122,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "gg_lox",
+   "ours": 1.4001215448186977,
+   "rocketdyne": 1.8232,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "rpm",
+   "ours": 0.21900680934009414,
+   "rocketdyne": 0.8233,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "p_turb_exit",
+   "ours": 0.8789262954045639,
+   "rocketdyne": 1.6968,
+   "evidence": true
+  },
+  {
+   "input": "rho_lox",
+   "output": "p_exhaust_nozzle",
+   "ours": 0.8789262954045639,
+   "rocketdyne": 1.5281,
+   "evidence": false
+  },
+  {
+   "input": "rho_lox",
+   "output": "t_gg",
+   "ours": 1.0554850426120495,
+   "rocketdyne": 2.9285,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "thrust",
+   "ours": 0.0030980073808938384,
+   "rocketdyne": -0.0083,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "isp",
+   "ours": 0.0011690997414700991,
+   "rocketdyne": -0.0013,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "mr_engine",
+   "ours": -0.01867829166300354,
+   "rocketdyne": -0.0201,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "mdot_fuel",
+   "ours": 0.0148910820516147,
+   "rocketdyne": 0.0069,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "mdot_lox",
+   "ours": -0.0037872094578787477,
+   "rocketdyne": -0.0131,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "pc_inj",
+   "ours": 0.0026914899157014184,
+   "rocketdyne": -0.0059,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "cstar_actual",
+   "ours": 0.000943635240808154,
+   "rocketdyne": 0.0014,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "p_gimbal_supply",
+   "ours": 0.013633027409982033,
+   "rocketdyne": 0.0017,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "gg_fuel",
+   "ours": 0.012555548230162744,
+   "rocketdyne": 0.0073,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "gg_lox",
+   "ours": -0.0030058233904398726,
+   "rocketdyne": -0.0079,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "rpm",
+   "ours": -0.0010524358472573164,
+   "rocketdyne": -0.008,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "p_turb_exit",
+   "ours": 0.003209066733760849,
+   "rocketdyne": -0.0059,
+   "evidence": true
+  },
+  {
+   "input": "pin_fuel",
+   "output": "p_exhaust_nozzle",
+   "ours": 0.003209066733760849,
+   "rocketdyne": -0.0039,
+   "evidence": false
+  },
+  {
+   "input": "pin_fuel",
+   "output": "t_gg",
+   "ours": -0.012585895359698743,
+   "rocketdyne": -0.0345,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "thrust",
+   "ours": 0.029699376024475317,
+   "rocketdyne": 0.0545,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "isp",
+   "ours": 0.0025553394243470256,
+   "rocketdyne": 0.008,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "mr_engine",
+   "ours": 0.032347203660361805,
+   "rocketdyne": 0.0337,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "mdot_fuel",
+   "ours": 0.004696046947620642,
+   "rocketdyne": 0.0232,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "mdot_lox",
+   "ours": 0.03704325063753655,
+   "rocketdyne": 0.0569,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "pc_inj",
+   "ours": 0.02588658833291346,
+   "rocketdyne": 0.0454,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "cstar_actual",
+   "ours": -0.0016287572126471037,
+   "rocketdyne": -0.0018,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "p_gimbal_supply",
+   "ours": 0.019164905587394532,
+   "rocketdyne": 0.0459,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "gg_fuel",
+   "ours": 0.007391718710952053,
+   "rocketdyne": 0.0207,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "gg_lox",
+   "ours": 0.03361838063392381,
+   "rocketdyne": 0.0455,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "rpm",
+   "ours": 0.008732251081264469,
+   "rocketdyne": 0.0234,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "p_turb_exit",
+   "ours": 0.023143994001199923,
+   "rocketdyne": 0.0429,
+   "evidence": true
+  },
+  {
+   "input": "pin_lox",
+   "output": "p_exhaust_nozzle",
+   "ours": 0.023143994001199923,
+   "rocketdyne": 0.0393,
+   "evidence": false
+  },
+  {
+   "input": "pin_lox",
+   "output": "t_gg",
+   "ours": 0.021211884790742822,
+   "rocketdyne": 0.0612,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "thrust",
+   "ours": 1.0116988594074852,
+   "rocketdyne": 1.1781,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "isp",
+   "ours": 1.115439848636027,
+   "rocketdyne": 1.1544,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "mr_engine",
+   "ours": -0.08537423426181036,
+   "rocketdyne": -0.0571,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "mdot_fuel",
+   "ours": -0.04449420918936893,
+   "rocketdyne": 0.0633,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "mdot_lox",
+   "ours": -0.1298684649253124,
+   "rocketdyne": 0.0062,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "pc_inj",
+   "ours": 0.8864956766028222,
+   "rocketdyne": 1.0285,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "cstar_actual",
+   "ours": 1.0033559664320961,
+   "rocketdyne": 1.0167,
+   "evidence": false
+  },
+  {
+   "input": "cstar",
+   "output": "p_gimbal_supply",
+   "ours": 0.47797922438699086,
+   "rocketdyne": 0.6604,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "gg_fuel",
+   "ours": 0.30080428055240044,
+   "rocketdyne": 0.3862,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "gg_lox",
+   "ours": 0.40885925725591543,
+   "rocketdyne": 0.5027,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "rpm",
+   "ours": 0.18350811143778736,
+   "rocketdyne": 0.2837,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "p_turb_exit",
+   "ours": 0.3657043203166445,
+   "rocketdyne": 0.4931,
+   "evidence": true
+  },
+  {
+   "input": "cstar",
+   "output": "p_exhaust_nozzle",
+   "ours": 0.3657043203166445,
+   "rocketdyne": 0.4739,
+   "evidence": false
+  },
+  {
+   "input": "cstar",
+   "output": "t_gg",
+   "ours": 0.0873944343259184,
+   "rocketdyne": 0.3329,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "thrust",
+   "ours": -0.014671810299559508,
+   "rocketdyne": -0.0264,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "isp",
+   "ours": -0.00681731286905786,
+   "rocketdyne": -0.0053,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "mr_engine",
+   "ours": 0.07656733697824547,
+   "rocketdyne": 0.069,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "mdot_fuel",
+   "ours": -0.06098994763975541,
+   "rocketdyne": -0.0689,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "mdot_lox",
+   "ours": 0.015577409562148615,
+   "rocketdyne": 0.0001,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "pc_inj",
+   "ours": -0.013030307493297894,
+   "rocketdyne": -0.0278,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "cstar_actual",
+   "ours": -0.0042029416657876255,
+   "rocketdyne": -0.0058,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "p_gimbal_supply",
+   "ours": 0.04156424844050612,
+   "rocketdyne": 0.0149,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "gg_fuel",
+   "ours": 0.03791936569737879,
+   "rocketdyne": 0.0215,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "gg_lox",
+   "ours": -0.007836527073733026,
+   "rocketdyne": -0.0124,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "rpm",
+   "ours": 0.0038426588794219173,
+   "rocketdyne": -0.0076,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "p_turb_exit",
+   "ours": 0.010437429834087786,
+   "rocketdyne": -0.0081,
+   "evidence": true
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "p_exhaust_nozzle",
+   "ours": 0.010437429834087786,
+   "rocketdyne": -0.0037,
+   "evidence": false
+  },
+  {
+   "input": "r_fuel_orifice",
+   "output": "t_gg",
+   "ours": -0.037006959144044775,
+   "rocketdyne": -0.076,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "thrust",
+   "ours": -0.11014467770222736,
+   "rocketdyne": -0.2549,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "isp",
+   "ours": -0.01465155654395081,
+   "rocketdyne": -0.0368,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "mr_engine",
+   "ours": -0.0070689667332909925,
+   "rocketdyne": -0.0085,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "mdot_fuel",
+   "ours": -0.09058744721969997,
+   "rocketdyne": -0.2121,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "mdot_lox",
+   "ours": -0.097656422340384,
+   "rocketdyne": -0.2206,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "pc_inj",
+   "ours": -0.09514220596595098,
+   "rocketdyne": -0.2219,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "cstar_actual",
+   "ours": 0.00010703153742842476,
+   "rocketdyne": -0.0029,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "p_gimbal_supply",
+   "ours": -0.13192708559851885,
+   "rocketdyne": -0.3047,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "gg_fuel",
+   "ours": -0.04845202258829222,
+   "rocketdyne": -0.1348,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "gg_lox",
+   "ours": -0.24038955168415893,
+   "rocketdyne": -0.3093,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "rpm",
+   "ours": -0.07246758559609888,
+   "rocketdyne": -0.1672,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "p_turb_exit",
+   "ours": -0.16373369593219964,
+   "rocketdyne": -0.2904,
+   "evidence": true
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "p_exhaust_nozzle",
+   "ours": -0.16373369593219964,
+   "rocketdyne": -0.2657,
+   "evidence": false
+  },
+  {
+   "input": "r_gg_lox_orifice",
+   "output": "t_gg",
+   "ours": -0.15523721523182765,
+   "rocketdyne": -0.429,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "thrust",
+   "ours": 0.16520674001591026,
+   "rocketdyne": 0.1254,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "isp",
+   "ours": 0.014867053983195041,
+   "rocketdyne": 0.0083,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "mr_engine",
+   "ours": -0.0032874216152220985,
+   "rocketdyne": -0.0076,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "mdot_fuel",
+   "ours": 0.15262134952227974,
+   "rocketdyne": 0.1224,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "mdot_lox",
+   "ours": 0.14933392317748048,
+   "rocketdyne": 0.1148,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "pc_inj",
+   "ours": 0.1394470893597625,
+   "rocketdyne": 0.1088,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "cstar_actual",
+   "ours": -0.0006234958558250983,
+   "rocketdyne": 0.001,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "p_gimbal_supply",
+   "ours": 0.18848051125799084,
+   "rocketdyne": 0.1466,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "gg_fuel",
+   "ours": 0.4513272596687024,
+   "rocketdyne": 0.3911,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "gg_lox",
+   "ours": 0.5987981966545362,
+   "rocketdyne": 0.5187,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "rpm",
+   "ours": 0.10845370744450689,
+   "rocketdyne": 0.0841,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "p_turb_exit",
+   "ours": 0.5399013016747941,
+   "rocketdyne": 0.5112,
+   "evidence": true
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "p_exhaust_nozzle",
+   "ours": 0.5399013016747941,
+   "rocketdyne": 0.4995,
+   "evidence": false
+  },
+  {
+   "input": "a_turb_nozzle",
+   "output": "t_gg",
+   "ours": 0.11927638733610835,
+   "rocketdyne": 0.2032,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "thrust",
+   "ours": 0.9320696897918704,
+   "rocketdyne": 1.2273,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "isp",
+   "ours": 0.12019405198975318,
+   "rocketdyne": 0.1749,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "mr_engine",
+   "ours": 0.03795020583115672,
+   "rocketdyne": 0.0232,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "mdot_fuel",
+   "ours": 0.7855438236223551,
+   "rocketdyne": 1.0362,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "mdot_lox",
+   "ours": 0.8234930749656243,
+   "rocketdyne": 1.0595,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "pc_inj",
+   "ours": 0.8120213168416134,
+   "rocketdyne": 1.0675,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "cstar_actual",
+   "ours": -0.0017717507590105177,
+   "rocketdyne": 0.013,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "p_gimbal_supply",
+   "ours": 1.1169925095781459,
+   "rocketdyne": 1.4607,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "gg_fuel",
+   "ours": 0.7541881126158501,
+   "rocketdyne": 0.9808,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "gg_lox",
+   "ours": 0.7664662711730107,
+   "rocketdyne": 0.9709,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "rpm",
+   "ours": 0.6175044107775934,
+   "rocketdyne": 0.8051,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "p_turb_exit",
+   "ours": 0.7615626282964834,
+   "rocketdyne": 0.8618,
+   "evidence": true
+  },
+  {
+   "input": "eta_turb",
+   "output": "p_exhaust_nozzle",
+   "ours": 0.7615626282964834,
+   "rocketdyne": 0.8543,
+   "evidence": false
+  },
+  {
+   "input": "eta_turb",
+   "output": "t_gg",
+   "ours": 0.009930707677076829,
+   "rocketdyne": 0.1301,
+   "evidence": true
+  }
+ ],
+ "stats": {
+  "n": 129,
+  "n_big": 53,
+  "within10": 4.0,
+  "within20": 10.0,
+  "within50": 31.0,
+  "signs": 48.0,
+  "rms_abs": 0.5786546483846883,
+  "r": 0.874077178700456,
+  "by_output": {
+   "thrust": {
+    "n": 10,
+    "n_big": 5,
+    "within10": 0.0,
+    "within20": 1.0,
+    "within50": 3.0,
+    "signs": 4.0,
+    "rms_abs": 0.6372826753905437,
+    "r": 0.935370640056178
+   },
+   "isp": {
+    "n": 10,
+    "n_big": 2,
+    "within10": 1.0,
+    "within20": 1.0,
+    "within50": 1.0,
+    "signs": 2.0,
+    "rms_abs": 0.1617617148272053,
+    "r": null
+   },
+   "mr_engine": {
+    "n": 10,
+    "n_big": 2,
+    "within10": 2.0,
+    "within20": 2.0,
+    "within50": 2.0,
+    "signs": 2.0,
+    "rms_abs": 0.03494092391629282,
+    "r": null
+   },
+   "mdot_fuel": {
+    "n": 10,
+    "n_big": 4,
+    "within10": 0.0,
+    "within20": 0.0,
+    "within50": 1.0,
+    "signs": 3.0,
+    "rms_abs": 0.5378018043826287,
+    "r": 0.3656567709426992
+   },
+   "mdot_lox": {
+    "n": 10,
+    "n_big": 4,
+    "within10": 0.0,
+    "within20": 0.0,
+    "within50": 2.0,
+    "signs": 4.0,
+    "rms_abs": 0.5602050167105009,
+    "r": 0.9949905191449079
+   },
+   "pc_inj": {
+    "n": 10,
+    "n_big": 5,
+    "within10": 0.0,
+    "within20": 1.0,
+    "within50": 3.0,
+    "signs": 4.0,
+    "rms_abs": 0.4958512154899506,
+    "r": 0.9461470529841276
+   },
+   "cstar_actual": {
+    "n": 9,
+    "n_big": 0,
+    "within10": 0,
+    "within20": 0,
+    "within50": 0,
+    "signs": 0,
+    "rms_abs": NaN,
+    "r": null
+   },
+   "p_gimbal_supply": {
+    "n": 10,
+    "n_big": 5,
+    "within10": 0.0,
+    "within20": 0.0,
+    "within50": 2.0,
+    "signs": 4.0,
+    "rms_abs": 0.6930614459147434,
+    "r": 0.6978980520114199
+   },
+   "gg_fuel": {
+    "n": 10,
+    "n_big": 5,
+    "within10": 0.0,
+    "within20": 1.0,
+    "within50": 3.0,
+    "signs": 5.0,
+    "rms_abs": 0.33410843165521836,
+    "r": 0.2109427039981236
+   },
+   "gg_lox": {
+    "n": 10,
+    "n_big": 6,
+    "within10": 0.0,
+    "within20": 2.0,
+    "within50": 6.0,
+    "signs": 6.0,
+    "rms_abs": 0.25543313913713805,
+    "r": 0.9918473319816494
+   },
+   "rpm": {
+    "n": 10,
+    "n_big": 4,
+    "within10": 0.0,
+    "within20": 0.0,
+    "within50": 2.0,
+    "signs": 4.0,
+    "rms_abs": 0.4255015424401845,
+    "r": 0.8764768662323948
+   },
+   "p_turb_exit": {
+    "n": 10,
+    "n_big": 6,
+    "within10": 1.0,
+    "within20": 2.0,
+    "within50": 5.0,
+    "signs": 5.0,
+    "rms_abs": 0.45975416628314214,
+    "r": 0.9074327953905647
+   },
+   "p_exhaust_nozzle": {
+    "n": 0,
+    "n_big": 0,
+    "within10": 0,
+    "within20": 0,
+    "within50": 0,
+    "signs": 0,
+    "rms_abs": NaN,
+    "r": null
+   },
+   "t_gg": {
+    "n": 10,
+    "n_big": 5,
+    "within10": 0.0,
+    "within20": 0.0,
+    "within50": 1.0,
+    "signs": 5.0,
+    "rms_abs": 1.1554946231492578,
+    "r": 0.9990467819013581
+   }
+  },
+  "compare": {
+   "old_slopes_nine_rows": {
+    "n": 90,
+    "n_big": 37,
+    "within10": 22.0,
+    "within20": 26.0,
+    "within50": 37.0,
+    "signs": 37.0,
+    "rms_abs": 0.11427352950450062,
+    "r": 0.9941691616998485
+   },
+   "new_slopes_nine_rows": {
+    "n": 90,
+    "n_big": 37,
+    "within10": 3.0,
+    "within20": 8.0,
+    "within50": 23.0,
+    "signs": 34.0,
+    "rms_abs": 0.44723868683174334,
+    "r": 0.8934619902652103
+   },
+   "measured_slope_nine_rows": {
+    "n": 90,
+    "n_big": 37,
+    "within10": 3.0,
+    "within20": 9.0,
+    "within50": 24.0,
+    "signs": 37.0,
+    "rms_abs": 0.3962210672565349,
+    "r": 0.9243896148348889
+   },
+   "measured_slope_all_rows": {
+    "n": 129,
+    "n_big": 53,
+    "within10": 4.0,
+    "within20": 11.0,
+    "within50": 32.0,
+    "signs": 52.0,
+    "rms_abs": 0.5066999718602836,
+    "r": 0.9181752611125399
+   },
+   "diagnostic_gas_properties_nine_rows": {
+    "n": 90,
+    "n_big": 37,
+    "within10": 3.0,
+    "within20": 11.0,
+    "within50": 32.0,
+    "signs": 37.0,
+    "rms_abs": 0.24538538133801577,
+    "r": 0.9795706755178766
+   },
+   "diagnostic_gas_properties_all_rows": {
+    "n": 129,
+    "n_big": 53,
+    "within10": 4.0,
+    "within20": 16.0,
+    "within50": 43.0,
+    "signs": 53.0,
+    "rms_abs": 0.4341799819257703,
+    "r": 0.9377810624623328
+   },
+   "diagnostic_measured_slope_and_properties_all_rows": {
+    "n": 129,
+    "n_big": 53,
+    "within10": 7.0,
+    "within20": 18.0,
+    "within50": 47.0,
+    "signs": 53.0,
+    "rms_abs": 0.3755589231964641,
+    "r": 0.9550855897062454
+   },
+   "old_slopes_all_rows": {
+    "n": 129,
+    "n_big": 53,
+    "within10": 28.0,
+    "within20": 35.0,
+    "within50": 51.0,
+    "signs": 53.0,
+    "rms_abs": 0.14753686358665186,
+    "r": 0.9916917778024043
+   }
+  },
+  "table": "Rocketdyne prediction, R-3896-1 fig 3-43 p245, engines F-2066 on. It prints 1,556 F at the turbine manifold; the operating page prints 1,453 F for the same engines"
+ },
+ "slopes": {
+  "DTDMR": 2830.0087722643916,
+  "DTDMR_points": 8,
+  "T_at_F1_mixture_F": 1422.1819827903303,
+  "T_published_F": 1453,
+  "DTDMR_measured_crosscheck": 3478.6096256684496,
+  "gas_slopes": {
+   "cp": 0.17844272583820756,
+   "gamma": 0.23986422060338117,
+   "R": 1.8477365780063555
+  },
+  "CSLOPE": -0.04999475122299889,
+  "CSLOPE_half_step": -0.05032286726730592,
+  "CSLOPE_double_step": -0.04771835418145525,
+  "CSLOPE_frozen": -0.0733303292848695,
+  "source_gg": "NASA SP-125 Table 6-4, linear fit within 0.075 of the F-1 mixture 0.415",
+  "source_cstar": "shifting equilibrium at 982 psia, O/F 2.40"
+ },
+ "eff": {
+  "lox": 0.7408372852431498,
+  "fuel": 0.7288856807974131,
+  "turbine": 0.6417477876868143,
+  "u_over_c0": 0.19963174111479914
+ }
+}

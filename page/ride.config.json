@@ -1,0 +1,83 @@
+{
+  "about": "Everything to change first. Edit, save, run ./remix.sh. Guide: remix/README.md",
+  "traveller": "kerosene",
+  "travellers": {
+    "kerosene": {
+      "name": "one drop of kerosene",
+      "colour": "#ffb545",
+      "fluid": "kerosene",
+      "paths": [
+        "fuel-1",
+        "tube-down",
+        "tube-up"
+      ],
+      "then": "fire"
+    },
+    "oxygen": {
+      "name": "one drop of liquid oxygen",
+      "colour": "#9fdcff",
+      "fluid": "oxygen",
+      "paths": [
+        "lox-1"
+      ],
+      "then": "fire",
+      "words": {
+        "inlet": "You are a drop of oxygen, 183 degrees below zero.",
+        "impeller": "The wheel takes you in the middle and throws you out at the rim.",
+        "volute": "Round the snail shell, squeezed hard.",
+        "duct": "Across the top of the engine.",
+        "valve": "This valve opened first.",
+        "dome": "The dome. Below you, the injector.",
+        "fire": "You meet the kerosene."
+      }
+    },
+    "turbine-gas": {
+      "name": "a breath of turbine gas",
+      "colour": "#ff6a2a",
+      "fluid": "gas",
+      "paths": [
+        "hot-gas",
+        "exhaust-wrap-left"
+      ],
+      "then": "film",
+      "slowdown": {
+        "liquid": 900,
+        "fire": 1800
+      },
+      "words": {
+        "gas generator": "You are smoke: kerosene burnt with too little oxygen.",
+        "turbine": "You push two wheels, and they drive both pumps.",
+        "exhaust duct": "Your work is done. You are 175 degrees cooler.",
+        "collar": "Round the bell, looking for a way out.",
+        "fire": "You slide along the wall and keep it from burning.",
+        "nozzle": "You slide along the wall and keep it from burning.",
+        "plume": "The dark sleeve at the top of the flame is you."
+      }
+    }
+  },
+  "slowdown": {
+    "liquid": 24,
+    "pump": 72,
+    "fire": 1800,
+    "throat": 9000
+  },
+  "words": {},
+  "light": {
+    "behind": {
+      "colour": "#cfe4ff",
+      "strength": 1
+    },
+    "side": {
+      "colour": "#bfd6f2",
+      "strength": 1
+    },
+    "bulb": {
+      "colour": "#ffa04a",
+      "strength": 1
+    }
+  },
+  "sound": {
+    "on_by_default": false,
+    "volume": 0.6
+  }
+}

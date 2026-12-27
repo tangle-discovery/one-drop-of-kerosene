@@ -1,0 +1,57 @@
+(stopped after 70 s of work: 3204 of 3241 placements looked at)
+INSIDE  box-lid in lines/armoured-hose-braid: 1 times, worst 35,459 mm3
+INSIDE  tape-wrap in lines/braided-sleeve: 1 times, worst 9,691 mm3
+INSIDE  plug-boot in pump/fuel-volute-casting: 2 times, worst 5,924 mm3
+INSIDE  sensor-boss in pump/fuel-inlet-casting: 1 times, worst 5,682 mm3
+INSIDE  sensor-boss in ducts/plate-pad: 2 times, worst 4,698 mm3
+INSIDE  sensor-boss in ducts/indicator-housing: 2 times, worst 4,183 mm3
+INSIDE  sensor-boss in pump/blank-cover: 1 times, worst 4,119 mm3
+INSIDE  accelerometer-bracket in pump/waist-ring-line: 1 times, worst 3,946 mm3
+INSIDE  plug-shell in pump/fuel-volute-casting: 1 times, worst 3,745 mm3
+INSIDE  pickup-body in pump/fuel-inlet-casting: 1 times, worst 3,689 mm3
+INSIDE  box-body in lines/armoured-hose-braid: 1 times, worst 3,581 mm3
+INSIDE  sensor-boss in ducts/lox-actuator-cap: 4 times, worst 3,545 mm3
+INSIDE  sensor-boss in ducts/plug-shell: 1 times, worst 3,483 mm3
+INSIDE  sensor-boss in ducts/fuel-valve-body: 2 times, worst 3,342 mm3
+INSIDE  plug-shell in panel/frame-rail: 7 times, worst 3,298 mm3
+INSIDE  sensor-boss in ducts/fuel-actuator-cap: 4 times, worst 3,177 mm3
+INSIDE  receptacle-flange in panel/frame-rail: 8 times, worst 2,966 mm3
+INSIDE  fan-bracket-arm in lines/sheet-bracket: 1 times, worst 2,909 mm3
+INSIDE  plug-boot in lines/pipe: 1 times, worst 2,792 mm3
+INSIDE  plug-boot in pump/fuel-inlet-casting: 1 times, worst 2,672 mm3
+INSIDE  plug-boot in ducts/hanging-cylinder-drain: 2 times, worst 2,616 mm3
+INSIDE  plug-boot in panel/frame-rail: 12 times, worst 2,609 mm3
+INSIDE  standoff-bracket in ducts/lox-run-flange: 2 times, worst 2,440 mm3
+INSIDE  braided-sleeve in lines/pipe: 1 times, worst 2,326 mm3
+INSIDE  data-plate in lines/armoured-hose-braid: 1 times, worst 2,265 mm3
+INSIDE  accelerometer-pad in pump/fuel-volute-casting: 1 times, worst 2,188 mm3
+INSIDE  loom-wire in lines/line-tube: 44 times, worst 2,122 mm3
+INSIDE  transducer-hex in pump/tap-line: 1 times, worst 2,083 mm3
+INSIDE  sensor-boss in pump/line-block-upper: 1 times, worst 1,980 mm3
+INSIDE  standoff-bracket in lines/port-block: 4 times, worst 1,977 mm3
+INSIDE  tape-wrap in lines/pipe: 2 times, worst 1,839 mm3
+INSIDE  standoff-bracket in pump/line-bracket: 2 times, worst 1,810 mm3
+INSIDE  standoff-bracket in ducts/lox-valve-body: 8 times, worst 1,794 mm3
+INSIDE  box-post in lines/check-valve-body: 2 times, worst 1,704 mm3
+INSIDE  clamp-cushion in ducts/fuel-duct-straight: 1 times, worst 1,688 mm3
+INSIDE  standoff-bracket in lines/sheet-bracket: 4 times, worst 1,681 mm3
+INSIDE  pickup-locknut in pump/fuel-inlet-casting: 1 times, worst 1,680 mm3
+INSIDE  box-post in lines/line-tube: 6 times, worst 1,665 mm3
+INSIDE  sensor-boss in pump/line-block-lower: 1 times, worst 1,659 mm3
+INSIDE  transducer-hex in ducts/plug-shell: 1 times, worst 1,651 mm3
+FLOATS  standoff-bracket: 38
+FLOATS  loom-wire: 17
+FLOATS  clamp-band: 4
+FLOATS  stripe-sleeve: 4
+FLOATS  clamp-nut: 3
+FLOATS  clamp-screw: 2
+FLOATS  tape-wrap: 2
+FLOATS  terminal-strip: 2
+FLOATS  label-sleeve: 1
+FLOATS  lacing-tie: 1
+FLOATS  receptacle-screw: 1
+FLOATS  clamp-cushion: 1
+FLOATS  box-latch: 1
+FLOATS  gland-nut: 1
+FLOATS  receptacle-shell: 1
+wiring: 6198 pieces (3241 looked at), 275 kinds of clash, 79 floating

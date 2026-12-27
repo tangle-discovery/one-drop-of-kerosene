@@ -1,0 +1,18 @@
+INSIDE  strut-foot in lines/line-tube: 1 times, worst 18,164 mm3
+INSIDE  foot-weld in chamber/weld-band-face-upper: 8 times, worst 16,243 mm3
+INSIDE  foot-weld in chamber/weld-band-face-lower: 6 times, worst 16,224 mm3
+INSIDE  strut-foot in lines/sheet-bracket: 1 times, worst 8,018 mm3
+INSIDE  strut-tube in lines/hose-braid: 2 times, worst 6,866 mm3
+INSIDE  strut-eye-end in lines/hose-braid: 1 times, worst 4,334 mm3
+INSIDE  strut-foil in lines/hose-braid: 1 times, worst 1,807 mm3
+INSIDE  pin-castle-nut in lines/sheet-bracket: 1 times, worst 1,447 mm3
+INSIDE  foot-bolt in chamber/weld-band-face-upper: 6 times, worst 455 mm3
+INSIDE  foot-bolt in chamber/weld-band-face-lower: 4 times, worst 455 mm3
+INSIDE  strut-weld in lines/hose-braid: 1 times, worst 308 mm3
+INSIDE  foot-bolt in lines/sheet-bracket: 1 times, worst 183 mm3
+FLOATS  actuator-wire: 14
+FLOATS  foot-pin: 3
+FLOATS  rod-end-nut: 2
+FLOATS  servo-manifold: 2
+FLOATS  hose-braid: 2
+mounts: 2137 pieces (1486 looked at), 12 kinds of clash, 23 floating

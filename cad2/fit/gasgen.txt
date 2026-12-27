@@ -1,0 +1,22 @@
+INSIDE  line-prop in lines/line-tube: 1 times, worst 2,828 mm3
+INSIDE  line-sleeve in pump/pressure-pickup: 1 times, worst 2,814 mm3
+INSIDE  narrow-line-pipe in lines/port-block: 1 times, worst 2,135 mm3
+INSIDE  outlet-union in lines/hose-braid: 1 times, worst 2,081 mm3
+INSIDE  wide-line-pipe in pump/pressure-pickup: 1 times, worst 2,030 mm3
+INSIDE  wide-line-pipe in pump/pickup-lead: 1 times, worst 1,337 mm3
+INSIDE  fitting-union in lines/hose-braid: 1 times, worst 1,269 mm3
+INSIDE  quilt-end-binding in lines/hose-braid: 1 times, worst 1,154 mm3
+INSIDE  wide-line-pipe in pump/lead-boot: 1 times, worst 748 mm3
+INSIDE  line-sleeve in pump/pickup-lead: 1 times, worst 704 mm3
+INSIDE  line-sleeve in pump/lead-boot: 1 times, worst 667 mm3
+INSIDE  narrow-line-pipe in lines/block-plug: 1 times, worst 587 mm3
+INSIDE  small-tube in lines/hose-braid: 1 times, worst 526 mm3
+INSIDE  prop-foot in chamber/manifold-girth-bead: 1 times, worst 479 mm3
+INSIDE  cover-bolt in lines/clamp-block-lower: 1 times, worst 296 mm3
+INSIDE  prop-foot-bolt in chamber/manifold-girth-bead: 1 times, worst 94 mm3
+INSIDE  fitting-nut in lines/hose-braid: 1 times, worst 88 mm3
+INSIDE  wide-line-pipe in pump/plug-ring: 1 times, worst 75 mm3
+FLOATS  small-tube: 5
+FLOATS  liner-ring: 1
+FLOATS  dome-gasket: 1
+gasgen: 1474 pieces (1308 looked at), 18 kinds of clash, 7 floating

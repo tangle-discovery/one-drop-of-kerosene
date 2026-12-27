@@ -1,0 +1,6 @@
+// Builds page/demo.html, the looks bench (git-ignored). node stage_demo.build.mjs
+import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url'; import esbuild from 'esbuild';
+const here = path.dirname(fileURLToPath(import.meta.url)), J = p => JSON.parse(fs.readFileSync(path.join(here, '..', p), 'utf8').replace(/\bNaN\b/g, 'null'));
+const D = { start: J('analysis/balance/start.json'), gas: J('analysis/gas/web.json'), thermal: J('analysis/thermal/web.json'), ids: Object.keys(J('cad/out/parts.json')) };
+const o = await esbuild.build({ entryPoints: [path.join(here, 'src/stage_demo.js')], bundle: true, minify: true, write: false, format: 'iife', target: 'es2021', legalComments: 'none' });
+fs.writeFileSync(path.join(here, 'demo.html'), `<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width"><style>html,body{margin:0;height:100%;background:#000}canvas{width:100vw;height:100vh;display:block}</style><canvas></canvas><script type="application/json" id=data>${JSON.stringify(D).replace(/</g, '\\u003c')}</script><script type="text/plain" id=glb>${fs.readFileSync(path.join(here, '../cad/out/f1_web.glb')).toString('base64')}</script><script>${o.outputFiles[0].text.replace(/<\/script/g, '<\\/script')}</script>`); console.log('demo.html, stage code', (o.outputFiles[0].text.length / 1e6).toFixed(2), 'MB');

@@ -1,0 +1,87 @@
+{
+ "table": {
+  "fig 3-39, F-2029 to 2065, rho_fuel": {
+   "change_in_mixture": -0.005136903309555407,
+   "slope_if_percent_of_F": 8554.500124278817,
+   "slope_if_percent_of_absolute": 11075.171324360384
+  },
+  "fig 3-39, F-2029 to 2065, rho_lox": {
+   "change_in_mixture": 0.005076527936297278,
+   "slope_if_percent_of_F": 9026.53163244931,
+   "slope_if_percent_of_absolute": 11686.291757762112
+  },
+  "fig 3-43, F-2066 on, rho_fuel": {
+   "change_in_mixture": -0.005097436668079694,
+   "slope_if_percent_of_F": 8557.724762558639,
+   "slope_if_percent_of_absolute": 11085.828452536358
+  },
+  "fig 3-43, F-2066 on, rho_lox": {
+   "change_in_mixture": 0.005035480712166172,
+   "slope_if_percent_of_F": 9049.277041197864,
+   "slope_if_percent_of_absolute": 11722.59399333631
+  }
+ },
+ "pressure_row": {
+  "fig 3-39, F-2029 to 2065, rho_fuel": {
+   "turbine_work_change_pct": -2.0643766560661363,
+   "exit_RT_change_pct": -1.0764443080598973,
+   "slope": {
+    "gas_constant_fixed": 4853.396674146297,
+    "gas_constant_follows_mixture_SP125": 1703.6155617162028
+   }
+  },
+  "fig 3-39, F-2029 to 2065, rho_lox": {
+   "turbine_work_change_pct": 3.1310999023355217,
+   "exit_RT_change_pct": 1.122369603944741,
+   "slope": {
+    "gas_constant_fixed": 5097.218033829684,
+    "gas_constant_follows_mixture_SP125": 1947.4369213995906
+   }
+  },
+  "fig 3-43, F-2066 on, rho_fuel": {
+   "turbine_work_change_pct": -1.9959989527017692,
+   "exit_RT_change_pct": -1.0729273571065003,
+   "slope": {
+    "gas_constant_fixed": 4842.530193093222,
+    "gas_constant_follows_mixture_SP125": 1700.1400269751528
+   }
+  },
+  "fig 3-43, F-2066 on, rho_lox": {
+   "turbine_work_change_pct": 3.103165879261632,
+   "exit_RT_change_pct": 1.1204793616575346,
+   "slope": {
+    "gas_constant_fixed": 5120.041232983904,
+    "gas_constant_follows_mixture_SP125": 1977.651066865835
+   }
+  }
+ },
+ "nominal_points": {
+  "F-2017 to 2027 against F-2029 to 2065": {
+   "slope": 2999.9999999999973,
+   "range_from_rounding": [
+    2199.999999999998,
+    4333.333333333329
+   ]
+  },
+  "F-2017 to 2027 against F-2066 on": {
+   "slope": 2399.9999999999977,
+   "range_from_rounding": [
+    1833.3333333333317,
+    3249.9999999999973
+   ]
+  },
+  "mixture from printed flows": {
+   "mixtures": [
+    0.42091836734693877,
+    0.4161849710982659,
+    0.41518987341772157
+   ],
+   "slope_1_2": 2535.177570093468,
+   "slope_1_3": 2094.7914317925784
+  }
+ },
+ "outside": {
+  "SP125": 2830.0087722643916,
+  "measured_Aerojet": 3478.6096256684496
+ }
+}

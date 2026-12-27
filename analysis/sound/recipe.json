@@ -1,0 +1,166 @@
+{
+ "about": "Written by analysis/sound/sound.py. hz values are computed, except the chamber note, which is published; every level, width and envelope is drawn (chosen by ear and for safety).",
+ "full": {
+  "rpm": 5492,
+  "thrust_MN": 6.740700202753445,
+  "pc_bar": 77.27409785214982
+ },
+ "jet": {
+  "st": [
+   0.002,
+   0.003,
+   0.005,
+   0.007,
+   0.01,
+   0.015,
+   0.02,
+   0.03,
+   0.05,
+   0.07,
+   0.1,
+   0.15,
+   0.2,
+   0.3,
+   0.5,
+   0.7,
+   1,
+   1.5,
+   2,
+   3,
+   5
+  ],
+  "db": [
+   -0.5,
+   2.9,
+   6.5,
+   8.5,
+   10,
+   10.9,
+   11.1,
+   10.6,
+   9.1,
+   7.5,
+   5.5,
+   3,
+   0.7,
+   -2.3,
+   -7,
+   -10,
+   -13.3,
+   -17,
+   -19.4,
+   -22.7,
+   -27
+  ],
+  "U": 2735.8946014196545,
+  "d": 3.554682582079335,
+  "hz_peak": 15.393186526484595,
+  "power_W": 48695555.45114348,
+  "source": "SP-8072 fig 5 and p7-8"
+ },
+ "tones": [
+  {
+   "id": "shaft",
+   "per_turn": 1,
+   "what": "shaft, once a turn",
+   "source": "rpm: R-3896-1 p207",
+   "kind": "computed",
+   "hz_at_rated": 91.53333333333333,
+   "out": 0.2,
+   "liquid": 0.5
+  },
+  {
+   "id": "inducers",
+   "per_turn": 3,
+   "what": "both inducers, 3 blades",
+   "source": "3 is ASSUMED: SP-8052 sec. 2.1.14 calls three the preferred number; our CAD uses it",
+   "kind": "computed from an assumed count",
+   "hz_at_rated": 274.6,
+   "out": 0.16,
+   "liquid": 0.5
+  },
+  {
+   "id": "impellers",
+   "per_turn": 6,
+   "what": "both impellers, 6 vanes",
+   "source": "SP-8109 (NTRS 19740020848), table of pumps and fig 18",
+   "kind": "computed",
+   "hz_at_rated": 549.2,
+   "out": 0.35,
+   "liquid": 1.0
+  },
+  {
+   "id": "splitters",
+   "per_turn": 12,
+   "what": "fuel impeller, 6 vanes and 6 splitters",
+   "source": "SP-8109 fig 18 (an experimental F-1 impeller); in our CAD",
+   "kind": "computed",
+   "hz_at_rated": 1098.4,
+   "out": 0.15,
+   "liquid": 0.3
+  },
+  {
+   "id": "turbine-2",
+   "per_turn": 109,
+   "what": "second turbine wheel, 109 blades",
+   "source": "SP-8110 Table IV p31",
+   "kind": "computed",
+   "hz_at_rated": 9977.133333333333,
+   "out": 0.05,
+   "liquid": 0.0
+  },
+  {
+   "id": "turbine-1",
+   "per_turn": 119,
+   "what": "first turbine wheel, 119 blades",
+   "source": "SP-8110 Table IV p31",
+   "kind": "computed",
+   "hz_at_rated": 10892.466666666667,
+   "out": 0.07,
+   "liquid": 0.0
+  }
+ ],
+ "mode": {
+  "hz": 500.0,
+  "kind": "published",
+  "source": "Oefelein and Yang 1993, printed 667 and 671",
+  "computed_hz": 727.4132002197375,
+  "q": 9,
+  "sound_speed": 1229.4996458042492,
+  "diameter": 0.9905999999999999,
+  "what": "chamber, first sideways (tangential) mode"
+ },
+ "cutoff_t": 9.0,
+ "level": {
+  "jet": 0.15,
+  "crackle": 0.035,
+  "mode": 0.018,
+  "tones": 0.05,
+  "rush": 0.06,
+  "event": 0.16,
+  "air_in_liquid": 0.35,
+  "frozen": 0.22
+ },
+ "lowpass": {
+  "outside": 16000,
+  "fire": 16000,
+  "liquid_air": 300,
+  "liquid_metal": 1400
+ },
+ "highpass": 28,
+ "crackle": {
+  "per_s": 70,
+  "rise_ms": 0.15,
+  "fall_ms": [
+   0.4,
+   2.5
+  ]
+ },
+ "rush": {
+  "st": 0.2,
+  "min_hz": 90,
+  "max_hz": 1800
+ },
+ "ceiling": 0.5,
+ "soft_start_s": 1.5
+}

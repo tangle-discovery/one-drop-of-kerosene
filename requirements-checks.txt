@@ -1,0 +1,8 @@
+# more, for ./check.sh and for redrawing the sound picture (python 3.10 to 3.13)
+-r requirements.txt
+matplotlib>=3.8
+cantera>=3.0
+numba>=0.60
+pillow
+playwright
+# The CAD (cad/f1.py) also needs build123d. The stress runs also need CalculiX, Gmsh and FEniCSx, which are easiest from conda-forge.

@@ -1,0 +1,18 @@
+{
+ "DTDMR": 2830.0087722643916,
+ "DTDMR_points": 8,
+ "T_at_F1_mixture_F": 1422.1819827903303,
+ "T_published_F": 1453,
+ "DTDMR_measured_crosscheck": 3478.6096256684496,
+ "gas_slopes": {
+  "cp": 0.17844272583820756,
+  "gamma": 0.23986422060338117,
+  "R": 1.8477365780063555
+ },
+ "CSLOPE": -0.04999475122299889,
+ "CSLOPE_half_step": -0.05032286726730592,
+ "CSLOPE_double_step": -0.04771835418145525,
+ "CSLOPE_frozen": -0.0733303292848695,
+ "source_gg": "NASA SP-125 Table 6-4, linear fit within 0.075 of the F-1 mixture 0.415",
+ "source_cstar": "shifting equilibrium at 982 psia, O/F 2.40"
+}

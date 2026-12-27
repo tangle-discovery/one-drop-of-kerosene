@@ -1,0 +1,11 @@
+# F-1 sea-level thrust per engine, lbf/1000, reduced to standard inlet conditions at liftoff+35 to 38 s.
+# Read by eye off Figure 1, p7 of "Saturn V Flight Evaluation Trend Report AS-501 thru AS-508" (ibiblio.org/apollo/Documents), +/-1. AS-505 engine 1: report notes a temporary minimum.
+flight,e1,e2,e3,e4,e5
+501,1514,1504,1523,1504,1513
+502,1519,1505,1521,1509,1513
+503,1518,1505,1526,1508,1504
+504,1513,1507,1514,1518,1524
+505,1486,1515,1522,1499,1514
+506,1515,1500,1512,1525,1500
+507,1508,1525,1508,1522,1531
+508,1520,1501,1516,1513,1510

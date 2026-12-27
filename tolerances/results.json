@@ -1,0 +1,179 @@
+{
+ "clearance": {
+  "nominal_in": 0.03,
+  "growth": {
+   "rotor_growth_in": 0.11720206847086616,
+   "of_which_spin": 0.01010445542780683,
+   "casing_growth_in": 0.12644862707750348,
+   "net_opening_in": 0.009246558606637326,
+   "cold_clearance_in": 0.020753441393362673,
+   "blade_growth_in": 0.029866635399999994,
+   "disc_thermal_in": 0.07723097764305933
+  },
+  "contributors": [
+   {
+    "name": "casing bore radius, machined",
+    "half_width": 0.005,
+    "inches": 0.005
+   },
+   {
+    "name": "rotor tip radius over shrouds, ground",
+    "half_width": 0.004,
+    "inches": 0.004
+   },
+   {
+    "name": "bearing internal play and mount fit",
+    "half_width": 0.003,
+    "inches": 0.003
+   },
+   {
+    "name": "shaft bow and disc runout",
+    "half_width": 0.004,
+    "inches": 0.004
+   },
+   {
+    "name": "casing out-of-round, hot",
+    "half_width": 0.006,
+    "inches": 0.006
+   },
+   {
+    "name": "casing temperature, +/-60 K",
+    "half_width": 60.0,
+    "inches": 0.015547094726935662
+   },
+   {
+    "name": "disc rim temperature, +/-50 K",
+    "half_width": 50.0,
+    "inches": 0.0046747548926008575
+   },
+   {
+    "name": "blade temperature, +/-60 K",
+    "half_width": 60.0,
+    "inches": 0.002539319999999845
+   },
+   {
+    "name": "speed, +/-2 %",
+    "half_width": 0.02,
+    "inches": 0.0004041782171122732
+   }
+  ],
+  "worst_case_in": [
+   -0.015165347836648642,
+   0.07516534783664863
+  ],
+  "rss3_in": [
+   0.0107081106718965,
+   0.049291889328103494
+  ],
+  "mc_mean": 0.029980504320496083,
+  "mc_p0135": 0.010730242603322476,
+  "p_rub": 0.0,
+  "start_transient": [
+   {
+    "casing_heated": 0.0,
+    "disc_heated": 0.0,
+    "clearance_in": -0.01921764943444415
+   },
+   {
+    "casing_heated": 0.2,
+    "disc_heated": 0.05,
+    "clearance_in": 0.002210527098903585
+   },
+   {
+    "casing_heated": 0.5,
+    "disc_heated": 0.2,
+    "clearance_in": 0.028560468575695726
+   },
+   {
+    "casing_heated": 0.8,
+    "disc_heated": 0.5,
+    "clearance_in": 0.04332576340602898
+   },
+   {
+    "casing_heated": 1.0,
+    "disc_heated": 1.0,
+    "clearance_in": 0.029999999999999985
+   }
+  ]
+ },
+ "thrust": {
+  "contributors": [
+   {
+    "name": "main fuel orifice resistance +/-2 % (the table prints no main LOX orifice row)",
+    "half_width_pct": 2.0,
+    "influence": -0.0264,
+    "thrust_pct": 0.0528,
+    "lbf": 803.6160000000001
+   },
+   {
+    "name": "gas generator LOX orifice resistance +/-2 %",
+    "half_width_pct": 2.0,
+    "influence": -0.2549,
+    "thrust_pct": 0.5098,
+    "lbf": 7759.156
+   },
+   {
+    "name": "turbine nozzle area +/-1 %",
+    "half_width_pct": 1.0,
+    "influence": 0.1254,
+    "thrust_pct": 0.1254,
+    "lbf": 1908.5880000000002
+   },
+   {
+    "name": "turbine efficiency +/-1 %",
+    "half_width_pct": 1.0,
+    "influence": 1.2273,
+    "thrust_pct": 1.2273,
+    "lbf": 18679.506
+   },
+   {
+    "name": "c* +/-0.5 %",
+    "half_width_pct": 0.5,
+    "influence": 1.1781,
+    "thrust_pct": 0.58905,
+    "lbf": 8965.341
+   },
+   {
+    "name": "throat radius +/-0.030 in (brazed tubes)",
+    "half_width_pct": 0.34295513003715344,
+    "influence": 0.12435089792057617,
+    "thrust_pct": 0.04264677836658799,
+    "lbf": 649.0839667394692
+   },
+   {
+    "name": "LOX density +/-0.3 % (about 0.8 K)",
+    "half_width_pct": 0.3,
+    "influence": 2.0994,
+    "thrust_pct": 0.62982,
+    "lbf": 9585.860400000001
+   },
+   {
+    "name": "fuel density +/-0.5 %",
+    "half_width_pct": 0.5,
+    "influence": -0.9062,
+    "thrust_pct": 0.4531,
+    "lbf": 6896.182000000001
+   }
+  ],
+  "worst_pct": 3.629916778366588,
+  "worst_lbf": 55247.333366739476,
+  "rss3_pct": 1.6539183240429527,
+  "rss3_lbf": 25172.63689193374,
+  "mc_3s_pct": 1.6524814585807848,
+  "within_1p5": 0.99374,
+  "published_pct": 1.5,
+  "published_lbf": 22830.0,
+  "staging_m_s_3s_one_engine": 6.531584203315793,
+  "staging_m_s_all_five_same": 32.65792101657897,
+  "flight": {
+   "n": 40,
+   "mean": 1512600.0,
+   "sd": 9186.94726228468,
+   "sd_pct": 0.6073613157665398,
+   "min": 1486000.0,
+   "max": 1531000.0,
+   "outside_band": 2,
+   "mean_vs_rating_pct": -0.6176084099868695
+  }
+ }
+}

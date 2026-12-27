@@ -1,0 +1,500 @@
+{
+ "thrust_sl": {
+  "value": 1522000,
+  "unit": "lbf",
+  "kind": "published",
+  "source": "MAN fig 1-5, p30"
+ },
+ "isp_sl": {
+  "value": 265.3,
+  "unit": "s",
+  "kind": "published",
+  "source": "MAN fig 1-5, p30"
+ },
+ "mdot_total": {
+  "value": 5737,
+  "unit": "lb/s",
+  "kind": "published",
+  "source": "MAN fig 1-5, p30"
+ },
+ "mr_engine": {
+  "value": 2.27,
+  "unit": "-",
+  "kind": "published",
+  "source": "MAN fig 1-5, p30"
+ },
+ "mdot_fuel_engine": {
+  "value": 1756,
+  "unit": "lb/s",
+  "kind": "published",
+  "source": "MAN fig 1-5, p30"
+ },
+ "mdot_lox_engine": {
+  "value": 3981,
+  "unit": "lb/s",
+  "kind": "published",
+  "source": "MAN fig 1-5, p30"
+ },
+ "mdot_fuel_tc": {
+  "value": 1636,
+  "unit": "lb/s",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "mdot_lox_tc": {
+  "value": 3933,
+  "unit": "lb/s",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "mr_tc": {
+  "value": 2.4,
+  "unit": "-",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "pc_injector": {
+  "value": 1125,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "pc_stag": {
+  "value": 982,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "area_throat": {
+  "value": 961.4,
+  "unit": "in2",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "eps_exit": {
+  "value": 16.0,
+  "unit": "-",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "eps_tubes": {
+  "value": 10.0,
+  "unit": "-",
+  "kind": "published",
+  "source": "MAN fig 1-7, p34"
+ },
+ "cstar": {
+  "value": 5451,
+  "unit": "ft/s",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "t_chamber": {
+  "value": 5970,
+  "unit": "F",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "t_throat_static": {
+  "value": 5328,
+  "unit": "F",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "t_exit_static": {
+  "value": 1922,
+  "unit": "F",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "t_wall_throat": {
+  "value": 975,
+  "unit": "F",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "p_exit": {
+  "value": 9.6,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 1-5, p30"
+ },
+ "dp_inj_lox": {
+  "value": 312,
+  "unit": "psi",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207 (309 on p34)"
+ },
+ "dp_inj_fuel": {
+  "value": 96,
+  "unit": "psi",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207 (97 on p34)"
+ },
+ "dp_jacket": {
+  "value": 242,
+  "unit": "psi",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207 (244 on p34)"
+ },
+ "dp_dome_lox": {
+  "value": 57,
+  "unit": "psi",
+  "kind": "published",
+  "source": "MAN fig 1-7, p34"
+ },
+ "dp_valve_lox": {
+  "value": 91,
+  "unit": "psi",
+  "kind": "published",
+  "source": "MAN fig 1-7, p34"
+ },
+ "dp_valve_fuel": {
+  "value": 210,
+  "unit": "psi",
+  "kind": "published",
+  "source": "MAN fig 1-7, p34"
+ },
+ "p_fuel_manifold": {
+  "value": 1466,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 1-7, p34"
+ },
+ "lox_flow_gpm": {
+  "value": 25063,
+  "unit": "gpm",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "lox_pin": {
+  "value": 65,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "lox_pout": {
+  "value": 1602,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "lox_bhp": {
+  "value": 30332,
+  "unit": "bhp",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "lox_torque": {
+  "value": 29022,
+  "unit": "ft-lb",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "fuel_flow_gpm": {
+  "value": 15620,
+  "unit": "gpm",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "fuel_pin": {
+  "value": 45,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "fuel_pout": {
+  "value": 1870,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "fuel_bhp": {
+  "value": 22814,
+  "unit": "bhp",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "fuel_torque": {
+  "value": 21829,
+  "unit": "ft-lb",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "rpm": {
+  "value": 5492,
+  "unit": "rpm",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "d_impeller_lox": {
+  "value": 19.5,
+  "unit": "in",
+  "kind": "published",
+  "source": "MAN fig 3-16, p208"
+ },
+ "turb_tin": {
+  "value": 1453,
+  "unit": "F",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "turb_tout": {
+  "value": 1138,
+  "unit": "F",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "turb_pin": {
+  "value": 945,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "turb_pout": {
+  "value": 58,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "turb_mdot": {
+  "value": 167,
+  "unit": "lb/s",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "turb_bhp": {
+  "value": 53146,
+  "unit": "bhp",
+  "kind": "published",
+  "source": "MAN fig 3-13/3-14, p207"
+ },
+ "gg_pc": {
+  "value": 980,
+  "unit": "psia",
+  "kind": "published",
+  "source": "MAN fig 3-19, p209"
+ },
+ "gg_fuel": {
+  "value": 118,
+  "unit": "lb/s",
+  "kind": "published",
+  "source": "MAN p209"
+ },
+ "gg_lox": {
+  "value": 49,
+  "unit": "lb/s",
+  "kind": "published",
+  "source": "MAN p209"
+ },
+ "t_start_to_speed": {
+  "value": 5.2,
+  "unit": "s",
+  "kind": "published",
+  "source": "MAN fig 1-5, p30 (turbopump initiation to rated speed)"
+ },
+ "t_cutoff_to_zero": {
+  "value": 3.5,
+  "unit": "s",
+  "kind": "published",
+  "source": "MAN fig 1-5, p30"
+ },
+ "mass_dry": {
+  "value": 18619,
+  "unit": "lb",
+  "kind": "published",
+  "source": "MAN fig 1-5, p30"
+ },
+ "mass_turbopump": {
+  "value": 3150,
+  "unit": "lb",
+  "kind": "published",
+  "source": "MAN p44"
+ },
+ "turbopump_length": {
+  "value": 5,
+  "unit": "ft",
+  "kind": "published",
+  "source": "MAN p44"
+ },
+ "turbopump_dia": {
+  "value": 4,
+  "unit": "ft",
+  "kind": "published",
+  "source": "MAN p44"
+ },
+ "n_primary": {
+  "value": 178,
+  "unit": "-",
+  "kind": "published",
+  "source": "NASA SP-4206 p120"
+ },
+ "n_secondary": {
+  "value": 356,
+  "unit": "-",
+  "kind": "published",
+  "source": "NASA SP-4206 p120"
+ },
+ "d_primary": {
+  "value": 1.093,
+  "unit": "in",
+  "kind": "published",
+  "source": "enginehistory.org RPE08.12"
+ },
+ "d_secondary": {
+  "value": 1.0,
+  "unit": "in",
+  "kind": "published",
+  "source": "enginehistory.org RPE08.12"
+ },
+ "jacket_fraction": {
+  "value": 0.7,
+  "unit": "-",
+  "kind": "published",
+  "source": "heroicrelics.org thrust chamber page"
+ },
+ "n_blades_1": {
+  "value": 119,
+  "unit": "-",
+  "kind": "published",
+  "source": "NASA SP-8110 Table IV p31 (Mark 10); enginehistory.org has 109 and 119 the other way round"
+ },
+ "n_blades_2": {
+  "value": 109,
+  "unit": "-",
+  "kind": "published",
+  "source": "NASA SP-8110 Table IV p31 (Mark 10)"
+ },
+ "n_nozzle_vanes": {
+  "value": 61,
+  "unit": "-",
+  "kind": "published",
+  "source": "NASA SP-8110 Table IV p31 (Mark 10)"
+ },
+ "n_stator_vanes": {
+  "value": 130,
+  "unit": "-",
+  "kind": "published",
+  "source": "NASA SP-8110 Table IV p31 (Mark 10)"
+ },
+ "d_turb_pitch": {
+  "value": 34.9,
+  "unit": "in",
+  "kind": "published",
+  "source": "NASA SP-8110 Table IV p31 (Mark 10)"
+ },
+ "h_blade_1": {
+  "value": 2.484,
+  "unit": "in",
+  "kind": "published",
+  "source": "NASA SP-8110 Table IV p31 (Mark 10) exit height"
+ },
+ "h_stator": {
+  "value": 3.372,
+  "unit": "in",
+  "kind": "published",
+  "source": "NASA SP-8110 Table IV p31 (Mark 10) exit height"
+ },
+ "h_blade_2": {
+  "value": 4.223,
+  "unit": "in",
+  "kind": "published",
+  "source": "NASA SP-8110 Table IV p31 (Mark 10) exit height"
+ },
+ "w_blade": {
+  "value": 1.5,
+  "unit": "in",
+  "kind": "published",
+  "source": "NASA SP-8110 Table IV p31 (Mark 10)"
+ },
+ "t_tube": {
+  "value": 0.018,
+  "unit": "in",
+  "kind": "published",
+  "source": "NASA SP-8087 Table III p11"
+ },
+ "turb_tip_clearance": {
+  "value": 0.03,
+  "unit": "in",
+  "kind": "published",
+  "source": "NASA SP-8110 Table V"
+ },
+ "d_injector_face": {
+  "value": 39,
+  "unit": "in",
+  "kind": "published",
+  "source": "heroicrelics.org injector page (about 39 in exposed)"
+ },
+ "tc_length": {
+  "value": 11,
+  "unit": "ft",
+  "kind": "published",
+  "source": "heroicrelics.org thrust chamber page (approx.)"
+ },
+ "z_bifurcation": {
+  "value": -24.4,
+  "unit": "in",
+  "kind": "measured",
+  "source": "3:1 plane on the NASA 1993 wall contour, +/-1 in; heroicrelics.org says about 30 in"
+ },
+ "thrust_vac": {
+  "value": 1748200,
+  "unit": "lbf",
+  "kind": "published",
+  "source": "NTRS 20140011656"
+ },
+ "isp_vac": {
+  "value": 304.1,
+  "unit": "s",
+  "kind": "published",
+  "source": "NTRS 20140011656"
+ },
+ "z_gimbal": {
+  "value": 57.9,
+  "unit": "in",
+  "kind": "published",
+  "source": "Rocketdyne F-1 General Configuration drawing, heroicrelics.org f-1-gen-cfg: gimbal centre to throat 57.90"
+ },
+ "z_exit_tubes": {
+  "value": -90,
+  "unit": "in",
+  "kind": "measured",
+  "source": "tube ends; joint plane at -92 from published 150.00 in gimbal-to-joint (R-3896-1 fig 2-22, p148) less 58; +/-3 in"
+ },
+ "z_exit": {
+  "value": -157.6,
+  "unit": "in",
+  "kind": "published",
+  "source": "R-3896-1 fig 2-22 p148: 215.50 gimbal to exit, less 57.90 (General Configuration drawing prints 158.00 throat to exit)"
+ },
+ "z_injector": {
+  "value": 37.5,
+  "unit": "in",
+  "kind": "measured",
+  "source": "sources/geometry.csv; +/-3 in"
+ },
+ "pump_offset": {
+  "value": 50.0,
+  "unit": "in",
+  "kind": "published",
+  "source": "R-3896-1 fig 2-21, p146"
+ },
+ "d_impeller_fuel": {
+  "value": 22.85,
+  "unit": "in",
+  "kind": "published",
+  "source": "R-3896-1 p120"
+ },
+ "rho_lox": {
+  "value": 1140,
+  "unit": "kg/m3",
+  "kind": "computed",
+  "source": "published lb/s over gpm"
+ },
+ "rho_rp1": {
+  "value": 808,
+  "unit": "kg/m3",
+  "kind": "computed",
+  "source": "published lb/s over gpm"
+ }
+}

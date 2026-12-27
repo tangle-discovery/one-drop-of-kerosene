@@ -1,0 +1,51 @@
+INSIDE  weld-band-face-upper in mounts/foot-weld: 7 times, worst 16,243 mm3
+INSIDE  weld-band-face-lower in mounts/foot-weld: 3 times, worst 16,224 mm3
+INSIDE  window-doubler in lines/sheet-bracket: 1 times, worst 1,611 mm3
+INSIDE  weld-band-corner-rib-lower in lines/post-foot: 2 times, worst 1,448 mm3
+INSIDE  window-cover in lines/post-foot: 1 times, worst 1,375 mm3
+INSIDE  sensor-pad in lines/post-foot: 1 times, worst 1,140 mm3
+INSIDE  strap-lug in exhaust/omega-joint: 1 times, worst 988 mm3
+INSIDE  window-cover in lines/sheet-bracket: 1 times, worst 912 mm3
+INSIDE  jacket-long-seam-middle in lines/post-foot: 2 times, worst 696 mm3
+INSIDE  weld-band-corner-strap-upper in lines/sheet-bracket: 4 times, worst 650 mm3
+INSIDE  jacket-stringer in lines/post-foot: 4 times, worst 603 mm3
+INSIDE  strap-turnbuckle in exhaust/inlet-arm: 1 times, worst 558 mm3
+INSIDE  weld-band-corner-rib-lower in lines/stand-off-post: 2 times, worst 512 mm3
+INSIDE  weld-band-corner-strap-lower in lines/stand-off-post: 5 times, worst 503 mm3
+INSIDE  window-cover in lines/bracket-bolt: 1 times, worst 488 mm3
+INSIDE  weld-band-corner-rib-upper in lines/sheet-bracket: 4 times, worst 464 mm3
+INSIDE  window-cover in lines/stand-off-post: 1 times, worst 436 mm3
+INSIDE  weld-band-gusset in lines/bracket-bolt: 3 times, worst 413 mm3
+INSIDE  strap-lug in exhaust/manifold-gore: 4 times, worst 406 mm3
+INSIDE  weld-band-gusset in lines/sheet-bracket: 3 times, worst 362 mm3
+INSIDE  jacket-stringer in lines/stand-off-post: 1 times, worst 327 mm3
+INSIDE  window-cover in lines/foot-bolt: 1 times, worst 305 mm3
+INSIDE  band-turnbuckle-nut in lines/stand-off-post: 1 times, worst 276 mm3
+INSIDE  weld-band-corner-rib-lower in lines/foot-bolt: 4 times, worst 271 mm3
+INSIDE  weld-band-gusset in lines/post-foot: 1 times, worst 255 mm3
+INSIDE  strap-turnbuckle in exhaust/omega-joint: 1 times, worst 236 mm3
+INSIDE  strap-turnbuckle in exhaust/omega-weld: 1 times, worst 199 mm3
+INSIDE  jacket-long-seam-mid-a in lines/sheet-bracket: 1 times, worst 192 mm3
+INSIDE  jacket-stringer in lines/sheet-bracket: 1 times, worst 184 mm3
+INSIDE  window-frame-nutplate in lines/sheet-bracket: 2 times, worst 178 mm3
+INSIDE  strap-lug in exhaust/seal-strip: 1 times, worst 147 mm3
+INSIDE  band-turnbuckle-washer in lines/stand-off-post: 1 times, worst 104 mm3
+INSIDE  jacket-stringer in lines/foot-bolt: 1 times, worst 104 mm3
+INSIDE  strap-turnbuckle in exhaust/arm-omega-bead: 1 times, worst 82 mm3
+INSIDE  window-doubler in lines/post-foot: 1 times, worst 66 mm3
+INSIDE  sensor-boss in lines/post-foot: 1 times, worst 63 mm3
+FLOATS  hat-band-lug: 6
+FLOATS  band-turnbuckle: 5
+FLOATS  jacket-plate-upper: 3
+FLOATS  jacket-plate-middle: 3
+FLOATS  jacket-plate-lower: 3
+FLOATS  tube-sensor-plug: 3
+FLOATS  fuel-inlet-segment: 2
+FLOATS  fuel-manifold-end-segment: 2
+FLOATS  band-stud-nut: 2
+FLOATS  tube-sensor-lockwire: 2
+FLOATS  weld-band-face-lower: 1
+FLOATS  box-clip-washer: 1
+FLOATS  box-clip-bolt: 1
+FLOATS  tube-sensor-washer: 1
+chamber: 5164 pieces (972 looked at), 36 kinds of clash, 35 floating

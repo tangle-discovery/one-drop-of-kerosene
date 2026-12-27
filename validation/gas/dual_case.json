@@ -1,0 +1,670 @@
+{
+ "case": "jet Mach 2.5, pj/pa 4.08, air; measured disc at 4.28 diameters",
+ "crossing_230x88": {
+  "axis_shock": 5.224,
+  "disc_radius": 0.0,
+  "axis_cell": 0.0167,
+  "M_min_behind": 1.57,
+  "residual": 1.6794733929342563e-07,
+  "shock": [
+   {
+    "r": 0.042,
+    "M1": 6.83,
+    "gamma": 1.4,
+    "shock_angle": 35.8,
+    "von_neumann": 27.8,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.058,
+    "M1": 6.81,
+    "gamma": 1.4,
+    "shock_angle": 32.6,
+    "von_neumann": 27.8,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.075,
+    "M1": 6.79,
+    "gamma": 1.4,
+    "shock_angle": 31.1,
+    "von_neumann": 27.9,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.092,
+    "M1": 6.77,
+    "gamma": 1.4,
+    "shock_angle": 29.6,
+    "von_neumann": 27.9,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.108,
+    "M1": 6.75,
+    "gamma": 1.4,
+    "shock_angle": 28.9,
+    "von_neumann": 27.9,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.125,
+    "M1": 6.72,
+    "gamma": 1.4,
+    "shock_angle": 28.3,
+    "von_neumann": 27.9,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.142,
+    "M1": 6.7,
+    "gamma": 1.4,
+    "shock_angle": 27.7,
+    "von_neumann": 28.0,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.158,
+    "M1": 6.67,
+    "gamma": 1.4,
+    "shock_angle": 27.2,
+    "von_neumann": 28.0,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.175,
+    "M1": 6.65,
+    "gamma": 1.4,
+    "shock_angle": 26.7,
+    "von_neumann": 28.0,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.192,
+    "M1": 6.62,
+    "gamma": 1.4,
+    "shock_angle": 26.0,
+    "von_neumann": 28.1,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.208,
+    "M1": 6.59,
+    "gamma": 1.4,
+    "shock_angle": 25.1,
+    "von_neumann": 28.1,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.225,
+    "M1": 6.57,
+    "gamma": 1.4,
+    "shock_angle": 24.7,
+    "von_neumann": 28.1,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.242,
+    "M1": 6.53,
+    "gamma": 1.4,
+    "shock_angle": 24.5,
+    "von_neumann": 28.2,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.258,
+    "M1": 6.5,
+    "gamma": 1.4,
+    "shock_angle": 24.1,
+    "von_neumann": 28.2,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.275,
+    "M1": 6.47,
+    "gamma": 1.4,
+    "shock_angle": 23.9,
+    "von_neumann": 28.3,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.292,
+    "M1": 6.44,
+    "gamma": 1.4,
+    "shock_angle": 23.3,
+    "von_neumann": 28.3,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.308,
+    "M1": 6.41,
+    "gamma": 1.4,
+    "shock_angle": 23.1,
+    "von_neumann": 28.4,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.325,
+    "M1": 6.37,
+    "gamma": 1.4,
+    "shock_angle": 22.9,
+    "von_neumann": 28.4,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.342,
+    "M1": 6.34,
+    "gamma": 1.4,
+    "shock_angle": 22.6,
+    "von_neumann": 28.5,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.358,
+    "M1": 6.3,
+    "gamma": 1.4,
+    "shock_angle": 22.4,
+    "von_neumann": 28.5,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.375,
+    "M1": 6.26,
+    "gamma": 1.4,
+    "shock_angle": 22.0,
+    "von_neumann": 28.6,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.392,
+    "M1": 6.22,
+    "gamma": 1.4,
+    "shock_angle": 21.8,
+    "von_neumann": 28.6,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.408,
+    "M1": 6.17,
+    "gamma": 1.4,
+    "shock_angle": 21.4,
+    "von_neumann": 28.7,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.425,
+    "M1": 6.13,
+    "gamma": 1.4,
+    "shock_angle": 21.3,
+    "von_neumann": 28.8,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.442,
+    "M1": 6.08,
+    "gamma": 1.4,
+    "shock_angle": 21.1,
+    "von_neumann": 28.8,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.458,
+    "M1": 6.03,
+    "gamma": 1.4,
+    "shock_angle": 20.9,
+    "von_neumann": 28.9,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.475,
+    "M1": 5.98,
+    "gamma": 1.4,
+    "shock_angle": 20.8,
+    "von_neumann": 29.0,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.492,
+    "M1": 5.92,
+    "gamma": 1.4,
+    "shock_angle": 20.5,
+    "von_neumann": 29.1,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.509,
+    "M1": 5.85,
+    "gamma": 1.4,
+    "shock_angle": 20.2,
+    "von_neumann": 29.2,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.527,
+    "M1": 5.78,
+    "gamma": 1.4,
+    "shock_angle": 20.0,
+    "von_neumann": 29.3,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.545,
+    "M1": 5.7,
+    "gamma": 1.4,
+    "shock_angle": 19.8,
+    "von_neumann": 29.4,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.563,
+    "M1": 5.61,
+    "gamma": 1.4,
+    "shock_angle": 19.7,
+    "von_neumann": 29.6,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.582,
+    "M1": 5.5,
+    "gamma": 1.4,
+    "shock_angle": 19.6,
+    "von_neumann": 29.8,
+    "detachment": 39.4
+   }
+  ]
+ },
+ "disc_230x88": {
+  "axis_shock": 4.277,
+  "disc_radius": 0.45,
+  "axis_cell": 0.0167,
+  "M_min_behind": 0.01,
+  "residual": 0.023140716327709563,
+  "shock": [
+   {
+    "r": 0.527,
+    "M1": 5.82,
+    "gamma": 1.4,
+    "shock_angle": 20.0,
+    "von_neumann": 29.2,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.545,
+    "M1": 5.74,
+    "gamma": 1.4,
+    "shock_angle": 19.9,
+    "von_neumann": 29.4,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.563,
+    "M1": 5.65,
+    "gamma": 1.4,
+    "shock_angle": 19.7,
+    "von_neumann": 29.5,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.582,
+    "M1": 5.55,
+    "gamma": 1.4,
+    "shock_angle": 19.5,
+    "von_neumann": 29.7,
+    "detachment": 39.4
+   }
+  ]
+ },
+ "crossing_refined_h0.012_307x103_step2500": {
+  "axis_shock": 4.745,
+  "disc_radius": null,
+  "axis_cell": 0.006,
+  "M_min_behind": 0.24,
+  "residual": 0.00038992076624823336,
+  "shock": []
+ },
+ "crossing_refined_h0.012_307x103_step5000": {
+  "axis_shock": 4.34,
+  "disc_radius": null,
+  "axis_cell": 0.006,
+  "M_min_behind": 0.49,
+  "residual": 0.0007466853819498047,
+  "shock": []
+ },
+ "crossing_refined_h0.012_307x103_step7500": {
+  "axis_shock": 4.104,
+  "disc_radius": null,
+  "axis_cell": 0.006,
+  "M_min_behind": 0.1,
+  "residual": 0.0007647575722426303,
+  "shock": []
+ },
+ "crossing_refined_h0.012_307x103_step10000": {
+  "axis_shock": 4.036,
+  "disc_radius": 0.465,
+  "axis_cell": 0.006,
+  "M_min_behind": 0.16,
+  "residual": 0.00047240717166991276,
+  "shock": []
+ },
+ "crossing_refined_h0.005_502x132_step1000": {
+  "axis_shock": 4.113,
+  "disc_radius": null,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.32,
+  "residual": 0.0005906231624499051,
+  "shock": []
+ },
+ "crossing_refined_h0.005_502x132_step2000": {
+  "axis_shock": 4.205,
+  "disc_radius": null,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.4,
+  "residual": 0.00047027002103271193,
+  "shock": []
+ },
+ "crossing_refined_h0.005_502x132_step3000": {
+  "axis_shock": 4.208,
+  "disc_radius": null,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.33,
+  "residual": 0.0002870757652708085,
+  "shock": []
+ },
+ "crossing_refined_h0.005_502x132_step4000": {
+  "axis_shock": 4.22,
+  "disc_radius": null,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.28,
+  "residual": 0.00010308384113724096,
+  "shock": []
+ },
+ "crossing_refined_h0.005_502x132_step5000": {
+  "axis_shock": 4.195,
+  "disc_radius": null,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.2,
+  "residual": 0.00012288594142276796,
+  "shock": []
+ },
+ "crossing_refined_h0.005_502x132_step6000": {
+  "axis_shock": 4.186,
+  "disc_radius": null,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.29,
+  "residual": 6.728152771438827e-05,
+  "shock": []
+ },
+ "crossing_refined_h0.005_502x132_step7000": {
+  "axis_shock": 4.191,
+  "disc_radius": null,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.34,
+  "residual": 3.917840944569057e-05,
+  "shock": []
+ },
+ "note": "disc_radius null: measured with a window that failed on fine grids; the field was not kept, so it could not be measured again",
+ "crossing_refined_h0.005_502x132_step8000": {
+  "axis_shock": 4.208,
+  "disc_radius": 0.4472,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.34,
+  "residual": 4.475230474098647e-05,
+  "shock": [
+   {
+    "r": 0.489,
+    "M1": 5.94,
+    "gamma": 1.4,
+    "shock_angle": 20.3,
+    "von_neumann": 29.0,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.505,
+    "M1": 5.88,
+    "gamma": 1.4,
+    "shock_angle": 20.2,
+    "von_neumann": 29.1,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.522,
+    "M1": 5.82,
+    "gamma": 1.4,
+    "shock_angle": 20.1,
+    "von_neumann": 29.2,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.54,
+    "M1": 5.75,
+    "gamma": 1.4,
+    "shock_angle": 20.0,
+    "von_neumann": 29.4,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.558,
+    "M1": 5.66,
+    "gamma": 1.4,
+    "shock_angle": 19.8,
+    "von_neumann": 29.5,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.576,
+    "M1": 5.56,
+    "gamma": 1.4,
+    "shock_angle": 19.6,
+    "von_neumann": 29.7,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.595,
+    "M1": 5.44,
+    "gamma": 1.4,
+    "shock_angle": 19.5,
+    "von_neumann": 29.9,
+    "detachment": 39.4
+   }
+  ],
+  "settled": false
+ },
+ "crossing_refined_h0.005_502x132_step9000": {
+  "axis_shock": 4.225,
+  "disc_radius": 0.4472,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.35,
+  "residual": 7.993518719162869e-05,
+  "shock": [
+   {
+    "r": 0.489,
+    "M1": 5.94,
+    "gamma": 1.4,
+    "shock_angle": 20.3,
+    "von_neumann": 29.0,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.505,
+    "M1": 5.88,
+    "gamma": 1.4,
+    "shock_angle": 20.3,
+    "von_neumann": 29.1,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.522,
+    "M1": 5.82,
+    "gamma": 1.4,
+    "shock_angle": 20.1,
+    "von_neumann": 29.2,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.54,
+    "M1": 5.75,
+    "gamma": 1.4,
+    "shock_angle": 20.0,
+    "von_neumann": 29.4,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.558,
+    "M1": 5.66,
+    "gamma": 1.4,
+    "shock_angle": 19.8,
+    "von_neumann": 29.5,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.576,
+    "M1": 5.57,
+    "gamma": 1.4,
+    "shock_angle": 19.6,
+    "von_neumann": 29.7,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.595,
+    "M1": 5.44,
+    "gamma": 1.4,
+    "shock_angle": 19.5,
+    "von_neumann": 29.9,
+    "detachment": 39.4
+   }
+  ],
+  "settled": false
+ },
+ "crossing_refined_h0.005_502x132_step10000": {
+  "axis_shock": 4.233,
+  "disc_radius": 0.4472,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.31,
+  "residual": 0.00011344661135566288,
+  "shock": [
+   {
+    "r": 0.489,
+    "M1": 5.94,
+    "gamma": 1.4,
+    "shock_angle": 20.3,
+    "von_neumann": 29.0,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.505,
+    "M1": 5.88,
+    "gamma": 1.4,
+    "shock_angle": 20.3,
+    "von_neumann": 29.1,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.522,
+    "M1": 5.82,
+    "gamma": 1.4,
+    "shock_angle": 20.1,
+    "von_neumann": 29.2,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.54,
+    "M1": 5.75,
+    "gamma": 1.4,
+    "shock_angle": 20.0,
+    "von_neumann": 29.4,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.558,
+    "M1": 5.66,
+    "gamma": 1.4,
+    "shock_angle": 19.8,
+    "von_neumann": 29.5,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.576,
+    "M1": 5.57,
+    "gamma": 1.4,
+    "shock_angle": 19.6,
+    "von_neumann": 29.7,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.595,
+    "M1": 5.44,
+    "gamma": 1.4,
+    "shock_angle": 19.5,
+    "von_neumann": 29.9,
+    "detachment": 39.4
+   }
+  ],
+  "settled": false
+ },
+ "crossing_refined_h0.005_502x132_step11000": {
+  "axis_shock": 4.228,
+  "disc_radius": 0.4472,
+  "axis_cell": 0.0025,
+  "M_min_behind": 0.31,
+  "residual": 6.466861315373465e-05,
+  "shock": [
+   {
+    "r": 0.489,
+    "M1": 5.94,
+    "gamma": 1.4,
+    "shock_angle": 20.3,
+    "von_neumann": 29.0,
+    "detachment": 39.5
+   },
+   {
+    "r": 0.505,
+    "M1": 5.88,
+    "gamma": 1.4,
+    "shock_angle": 20.3,
+    "von_neumann": 29.1,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.522,
+    "M1": 5.82,
+    "gamma": 1.4,
+    "shock_angle": 20.1,
+    "von_neumann": 29.2,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.54,
+    "M1": 5.75,
+    "gamma": 1.4,
+    "shock_angle": 20.0,
+    "von_neumann": 29.4,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.558,
+    "M1": 5.67,
+    "gamma": 1.4,
+    "shock_angle": 19.8,
+    "von_neumann": 29.5,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.576,
+    "M1": 5.57,
+    "gamma": 1.4,
+    "shock_angle": 19.6,
+    "von_neumann": 29.7,
+    "detachment": 39.4
+   },
+   {
+    "r": 0.595,
+    "M1": 5.45,
+    "gamma": 1.4,
+    "shock_angle": 19.5,
+    "von_neumann": 29.9,
+    "detachment": 39.4
+   }
+  ],
+  "settled": true
+ }
+}

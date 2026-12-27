@@ -1,0 +1,186 @@
+{
+ "note": "90 % bands (5th, 50th, 95th percentile) of depth over width at the throat. A negative gap means the bands overlap.",
+ "seed": 5,
+ "cases": {
+  "ranges as committed": {
+   "draws": 2500,
+   "depth_over_width_from_drop": [
+    1.07,
+    1.181,
+    1.315
+   ],
+   "depth_over_width_from_fill": [
+    1.361,
+    1.526,
+    1.703
+   ],
+   "gap": 0.046,
+   "fill_asks_deeper_pct": 99.7
+  },
+  "0 to 10 gal lying elsewhere (was 0 to 3)": {
+   "draws": 2500,
+   "depth_over_width_from_drop": [
+    1.07,
+    1.181,
+    1.315
+   ],
+   "depth_over_width_from_fill": [
+    1.212,
+    1.418,
+    1.646
+   ],
+   "gap": -0.103,
+   "fill_asks_deeper_pct": 95.6
+  },
+  "end losses doubled": {
+   "draws": 2500,
+   "depth_over_width_from_drop": [
+    1.189,
+    1.344,
+    1.565
+   ],
+   "depth_over_width_from_fill": [
+    1.361,
+    1.526,
+    1.703
+   ],
+   "gap": -0.204,
+   "fill_asks_deeper_pct": 89.0
+  },
+  "inlet loss median 1.5, wide spread: feed slot unknown": {
+   "draws": 2500,
+   "depth_over_width_from_drop": [
+    1.109,
+    1.267,
+    1.604
+   ],
+   "depth_over_width_from_fill": [
+    1.361,
+    1.526,
+    1.703
+   ],
+   "gap": -0.243,
+   "fill_asks_deeper_pct": 90.2
+  },
+  "inlet loss anywhere from 0.5 to 6: feed slot unknown": {
+   "draws": 2500,
+   "depth_over_width_from_drop": [
+    1.165,
+    1.429,
+    1.692
+   ],
+   "depth_over_width_from_fill": [
+    1.355,
+    1.526,
+    1.708
+   ],
+   "gap": -0.337,
+   "fill_asks_deeper_pct": 69.4
+  },
+  "printed numbers taken loosely: 100 to 106 gal, 243 +/-12 psi": {
+   "draws": 2500,
+   "depth_over_width_from_drop": [
+    1.065,
+    1.182,
+    1.324
+   ],
+   "depth_over_width_from_fill": [
+    1.32,
+    1.5,
+    1.682
+   ],
+   "gap": -0.004,
+   "fill_asks_deeper_pct": 99.4
+  },
+  "drop 242 to 265 psi: the earlier engines let in": {
+   "draws": 2500,
+   "depth_over_width_from_drop": [
+    1.05,
+    1.158,
+    1.285
+   ],
+   "depth_over_width_from_fill": [
+    1.359,
+    1.529,
+    1.706
+   ],
+   "gap": 0.074,
+   "fill_asks_deeper_pct": 99.9
+  },
+  "manifold ring bores less certain": {
+   "draws": 2500,
+   "depth_over_width_from_drop": [
+    1.07,
+    1.181,
+    1.315
+   ],
+   "depth_over_width_from_fill": [
+    1.297,
+    1.515,
+    1.728
+   ],
+   "gap": -0.018,
+   "fill_asks_deeper_pct": 98.6
+  },
+  "tube wall 0.020 in, as De Carlo prints": {
+   "draws": 1500,
+   "depth_over_width_from_drop": [
+    1.089,
+    1.197,
+    1.332
+   ],
+   "depth_over_width_from_fill": [
+    1.383,
+    1.552,
+    1.728
+   ],
+   "gap": 0.051,
+   "fill_asks_deeper_pct": 99.7
+  },
+  "jacket filled near the top": {
+   "draws": 1500,
+   "depth_over_width_from_drop": [
+    1.073,
+    1.181,
+    1.314
+   ],
+   "depth_over_width_from_fill": [
+    1.344,
+    1.512,
+    1.677
+   ],
+   "gap": 0.03,
+   "fill_asks_deeper_pct": 99.7
+  },
+  "inlet loss median 1.0, spread 0.6": {
+   "draws": 1500,
+   "depth_over_width_from_drop": [
+    1.093,
+    1.215,
+    1.405
+   ],
+   "depth_over_width_from_fill": [
+    1.356,
+    1.525,
+    1.7
+   ],
+   "gap": -0.049,
+   "fill_asks_deeper_pct": 98.5
+  },
+  "a modest mix: 0 to 6 gal elsewhere, inlet 1.0, outlet 1.0, rougher wall": {
+   "draws": 1500,
+   "depth_over_width_from_drop": [
+    1.111,
+    1.265,
+    1.56
+   ],
+   "depth_over_width_from_fill": [
+    1.297,
+    1.484,
+    1.668
+   ],
+   "gap": -0.263,
+   "fill_asks_deeper_pct": 87.7
+  }
+ }
+}

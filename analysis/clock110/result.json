@@ -1,0 +1,764 @@
+{
+ "observed": {
+  "spread_s": 2.799999999999997,
+  "mean_s": 109.35,
+  "sd_s": 1.2767145334803698,
+  "sd_percent": 1.1675487274626153,
+  "clock_scatter_allowed_90pct_s": [
+   0.7905538678953844,
+   3.7366330582016767
+  ]
+ },
+ "results": {
+  "chance": {
+   "exponential, full runs average 151 s": {
+    "four_within_W": 4.5544080267339416e-05,
+    "four_one_in": 21956.75034230783,
+    "fourth_inside_first_three": 0.013882942151925093,
+    "fourth_one_in": 72.0308410894973,
+    "fourth_within_W_of_mean_one_in": 36.03800515813327
+   },
+   "exponential, full runs average 165 s": {
+    "four_within_W": 3.9639406022212736e-05,
+    "four_one_in": 25227.421405851288,
+    "fourth_inside_first_three": 0.013655056012881417,
+    "fourth_one_in": 73.23294749261049,
+    "fourth_within_W_of_mean_one_in": 36.628162383910215
+   },
+   "short and long, full runs average 151 s": {
+    "four_within_W": 3.7345362326345714e-05,
+    "four_one_in": 26777.08656998458,
+    "fourth_inside_first_three": 0.015481466916424935,
+    "fourth_one_in": 64.59336220517051,
+    "fourth_within_W_of_mean_one_in": 32.32969218493987
+   },
+   "short and long, full runs average 165 s": {
+    "four_within_W": 3.31285821785418e-05,
+    "four_one_in": 30185.414957109893,
+    "fourth_inside_first_three": 0.015082709572404651,
+    "fourth_one_in": 66.30108437741197,
+    "fourth_within_W_of_mean_one_in": 33.17572942179509
+   },
+   "many near 110, full runs average 151 s": {
+    "four_within_W": 3.390913799390033e-05,
+    "four_one_in": 29490.575672548293,
+    "fourth_inside_first_three": 0.018642638210564222,
+    "fourth_one_in": 53.64047666994525,
+    "fourth_within_W_of_mean_one_in": 29.059954557405746
+   },
+   "many near 110, full runs average 165 s": {
+    "four_within_W": 2.9511004637652606e-05,
+    "four_one_in": 33885.66442513165,
+    "fourth_inside_first_three": 0.017649884920338033,
+    "fourth_one_in": 56.65759320887673,
+    "fourth_within_W_of_mean_one_in": 30.23020378669229
+   },
+   "only the full runs, 150 s": {
+    "four_within_W": 2.5652867160493092e-05,
+    "four_one_in": 38981.997362854556,
+    "fourth_inside_first_three": 0.018666666666667164,
+    "fourth_one_in": 53.57142857142714,
+    "fourth_within_W_of_mean_one_in": 26.78571428571373
+   },
+   "only the last 100 s of full runs": {
+    "four_within_W": 8.596363999999522e-05,
+    "four_one_in": 11632.825227038496,
+    "fourth_inside_first_three": 0.02799999999999936,
+    "fourth_one_in": 35.71428571428653,
+    "fourth_within_W_of_mean_one_in": 17.857142857143266
+   }
+  },
+  "look_elsewhere": {
+   "4": {
+    "any_four_of_n": 4.8e-05,
+    "one_in": 20833.333333333332,
+    "with_k": [
+     6944.777788437088,
+     694.9278976466262
+    ]
+   },
+   "5": {
+    "any_four_of_n": 0.000222,
+    "one_in": 4504.504504504504,
+    "with_k": [
+     1501.834884173266,
+     150.63403792791405
+    ]
+   }
+  },
+  "fourth_alone": {
+   "mixed": {
+    "as_near_the_mean_of_three_as_it_was": 216.34679781204005,
+    "inside_the_first_three": 72.04088112043976,
+    "within_3_s_of_any": 22.917411275937923
+   },
+   "full runs only": {
+    "as_near_the_mean_of_three_as_it_was": 160.71428571429385,
+    "inside_the_first_three": 53.57142857142842,
+    "within_3_s_of_any": 17.04545454545452
+   }
+  },
+  "adding_up": {
+   "four_one_in": [
+    21667.70122752712,
+    22528.67689670474
+   ],
+   "ratio_to_chance": [
+    0.9746133979807502,
+    1.0133400913989665
+   ],
+   "if_damage_ran_x_times_faster_at_150_s": {
+    "3": [
+     37962.32204062329,
+     23932.23235933658
+    ],
+    "10": [
+     16475.564999090297,
+     8812.18311306531
+    ],
+    "100": [
+     2402.0016640251038,
+     1718.8002991714814
+    ],
+    "1000": [
+     689.3555811310308,
+     562.5777466187113
+    ]
+   }
+  },
+  "begun_by_the_start": {
+   "3 %": 14.486109797282518,
+   "5 %": 61.548923562197444,
+   "7 %": 164.94540300922776,
+   "10 %": 474.7522110861014,
+   "20 %": 3762.738678844183
+  },
+  "heat": {
+   "time_to_10_and_90_percent_s": {
+    "vane, half thickness": [
+     0.02405063842136592,
+     0.24645152996814884
+    ],
+    "wheel hub, half depth": [
+     2.405063842136592,
+     24.645152996814886
+    ],
+    "volute wall": [
+     0.2672293157929548,
+     2.7383503329794325
+    ],
+    "casing, thickest section": [
+     7.225880699041497,
+     74.04499300376386
+    ],
+    "shaft radius at the wheel": [
+     48.36117663628706,
+     420.9469670689904
+    ],
+    "shaft, bearing to wheel": [
+     658.8278939020811,
+     5734.591733453403
+    ],
+    "shaft, turbine to wheel": [
+     32900.400959483486,
+     286372.76763147756
+    ]
+   },
+   "scatter_s": {
+    "p05": 3.6844096928703842,
+    "median": 7.099348651018385,
+    "p95": 14.056011119664316
+   },
+   "chance_within_W": {
+    "p05": 0.0009965585579516305,
+    "median": 0.007569844477048233,
+    "p95": 0.050090453776305034
+   },
+   "share_of_choices_at_least_1_in_10": 0.0038,
+   "share_below_1_in_100": 0.5806,
+   "note": "only when the part, material and threshold happen to give 110 s, and if the vane breaks at once when the temperature is reached",
+   "largest_change_in_W_share_of_whole": 0.011981988589647963
+  },
+  "resonance": {
+   "rpm_per_psi": 1.977192,
+   "our_balance": [
+    {
+     "input": "rho_lox",
+     "output": "rpm",
+     "ours": 0.21900680934009414,
+     "rocketdyne": 0.8233,
+     "evidence": true
+    },
+    {
+     "input": "pin_fuel",
+     "output": "rpm",
+     "ours": -0.0010524358472573164,
+     "rocketdyne": -0.008,
+     "evidence": true
+    },
+    {
+     "input": "pin_lox",
+     "output": "rpm",
+     "ours": 0.008732251081264469,
+     "rocketdyne": 0.0234,
+     "evidence": true
+    },
+    {
+     "input": "r_gg_lox_orifice",
+     "output": "rpm",
+     "ours": -0.07246758559609888,
+     "rocketdyne": -0.1672,
+     "evidence": true
+    }
+   ],
+   "drift_rpm_in_W": {
+    "p05": 0.19464495274329027,
+    "median": 0.9888694310058095,
+    "p95": 2.3249837884144826
+   },
+   "resonance_width_rpm": {
+    "p05": 63.40554266293552,
+    "median": 222.08872328934646,
+    "p95": 769.2108156960061
+   },
+   "seconds_to_cross": {
+    "p05": 130.9588900527064,
+    "median": 703.0566320990602,
+    "p95": 4922.208177695267
+   },
+   "scatter_s": {
+    "p05": 76.12362701564544,
+    "median": 310.9709108246709,
+    "p95": 1772.1825504282795
+   },
+   "chance_within_W": {
+    "p05": 5.009996163410283e-10,
+    "median": 9.269931885774288e-08,
+    "p95": 6.31837673511697e-06
+   },
+   "share_below_1_in_100": 1.0,
+   "share_at_least_1_in_10": 0.0,
+   "if_it_had_no_width": {
+    "share_below_1_in_100": 1.0,
+    "wheels_must_match_to_pct_of_speed": [
+     0.018384868694940187,
+     0.043225647722154883
+    ]
+   }
+  },
+  "liquid_tone": {
+   "scatter of tone and speed 0.003 to 0.03": {
+    "one_in_middle": 14.320400034785706,
+    "share_at_least_1_in_10": 0.45585,
+    "share_below_1_in_100": 0.2958
+   },
+   "scatter of tone and speed 0.01 to 0.05": {
+    "one_in_middle": 165.93078795053535,
+    "share_at_least_1_in_10": 0.2048,
+    "share_below_1_in_100": 0.55625
+   }
+  },
+  "inlet_pressure_threshold": {
+   "chance_within_W": {
+    "p05": 2.141064235015719e-06,
+    "median": 0.0004961575049466491,
+    "p95": 0.10090237082126294
+   },
+   "share_below_1_in_100": 0.80795,
+   "share_at_least_1_in_10": 0.05065
+  },
+  "jolt": {
+   "steady_seconds_between_jolts": 201.79344619852253,
+   "by_range": {
+    "exponent 3-10, first crack 0.003-0.2 of the last": {
+     "load_times_normal_for_1_in_10": {
+      "p05": 1.2300000000000002,
+      "median": 1.8900000000000008,
+      "p95": 2.900000000000001
+     },
+     "load_times_normal_for_even_odds": {
+      "p05": 1.3500000000000003,
+      "median": 2.3000000000000003,
+      "p95": 3.7000000000000015
+     },
+     "share_where_20_pct_extra_is_enough": 0.044,
+     "share_where_5_pct_extra_is_enough": 0.002
+    },
+    "exponent 3-10, first crack 0.003-0.5 of the last": {
+     "load_times_normal_for_1_in_10": {
+      "p05": 1.07,
+      "median": 1.7700000000000007,
+      "p95": 2.8000000000000007
+     },
+     "load_times_normal_for_even_odds": {
+      "p05": 1.11,
+      "median": 2.1,
+      "p95": 3.6000000000000014
+     },
+     "share_where_20_pct_extra_is_enough": 0.164,
+     "share_where_5_pct_extra_is_enough": 0.042
+    },
+    "exponent 3-20, first crack 0.003-0.2 of the last": {
+     "load_times_normal_for_1_in_10": {
+      "p05": 1.2900000000000003,
+      "median": 1.5300000000000005,
+      "p95": 2.6000000000000005
+     },
+     "load_times_normal_for_even_odds": {
+      "p05": 1.3900000000000003,
+      "median": 1.7100000000000006,
+      "p95": 3.300000000000001
+     },
+     "share_where_20_pct_extra_is_enough": 0.021,
+     "share_where_5_pct_extra_is_enough": 0.0
+    },
+    "exponent 3-20, first crack 0.003-0.5 of the last": {
+     "load_times_normal_for_1_in_10": {
+      "p05": 1.1300000000000001,
+      "median": 1.4700000000000004,
+      "p95": 2.5000000000000004
+     },
+     "load_times_normal_for_even_odds": {
+      "p05": 1.1900000000000002,
+      "median": 1.6100000000000005,
+      "p95": 3.100000000000001
+     },
+     "share_where_20_pct_extra_is_enough": 0.0835,
+     "share_where_5_pct_extra_is_enough": 0.012
+    }
+   },
+   "timer": {
+    "assumed_scatter_s": [
+     0.05,
+     0.5
+    ],
+    "chance_spread_as_wide_as_seen": 0.0004435296188174398,
+    "chance_within_W": 0.9995564703811826
+   },
+   "person_with_a_clock": {
+    "assumed_scatter_s": [
+     0.5,
+     2
+    ],
+    "chance_within_W": [
+     0.9995564703811826,
+     0.2448420973459479
+    ]
+   },
+   "caught_if_steady_running_does_only_this_share": {
+    "exponent 6, first crack 0.03 of the last, life 2500 s, load 2.0": {
+     "1": 0.15833333333333333,
+     "0.1": 0.17833333333333334,
+     "0.01": 0.18416666666666667
+    },
+    "exponent 6, first crack 0.03 of the last, life 2500 s, load 1.05": {
+     "1": 0.0016666666666666668,
+     "0.1": 0.0033333333333333335,
+     "0.01": 0.0008333333333333334
+    },
+    "exponent 3, first crack 0.5 of the last, life 5000 s, load 1.05": {
+     "1": 0.9983333333333333,
+     "0.1": 0.9808333333333333,
+     "0.01": 0.9808333333333333
+    }
+   },
+   "check": [
+    {
+     "m": 6,
+     "first_over_last": 0.03,
+     "life_s": 2500,
+     "length_s": 1.5,
+     "load": 2.0,
+     "formula": 0.4358067782177062,
+     "step_by_step": 0.44183333333333336
+    },
+    {
+     "m": 4,
+     "first_over_last": 0.05,
+     "life_s": 3000,
+     "length_s": 2.0,
+     "load": 2.5,
+     "formula": 0.9999832231490682,
+     "step_by_step": 1.0
+    },
+    {
+     "m": 8,
+     "first_over_last": 0.02,
+     "life_s": 5000,
+     "length_s": 1.0,
+     "load": 1.8,
+     "formula": 0.35744419493938634,
+     "step_by_step": 0.3555
+    }
+   ]
+  },
+  "planned_end": {
+   "most_tests_near_110": 224.93531384762818,
+   "share_of_all_cutoffs": 0.1927466271187902,
+   "share_of_long_cutoffs": 0.3531525242160441,
+   "all_four_one_in": [
+    724.5241262134988,
+    64.29108288363894
+   ],
+   "share_of_long_cutoffs_needed_for_1_in_10": 0.5623413251903491,
+   "spring_1963": {
+    "runs": 16,
+    "planned_near_110": 0,
+    "planned_100_s_or_more": 11,
+    "largest_share_of_long_runs_not_excluded_95pct": 0.2384041903808527
+   },
+   "note": "upper limit from printed totals for the whole programme to the end of 1965; the mix in the months of the first three breaks is not known"
+  },
+  "quantity": {
+   "scatter_s": {
+    "p05": 0.5792125045075907,
+    "median": 1.5511918920806385,
+    "p95": 3.100113222047721
+   },
+   "chance_within_W": {
+    "p05": 0.08051502623861274,
+    "median": 0.421971307261761,
+    "p95": 0.9964529754080694
+   },
+   "share_at_least_1_in_10": 0.9103,
+   "share_below_1_in_100": 0.0,
+   "note": "needs the same quantity on each stand, and then a jolt as in 5a"
+  }
+ },
+ "inputs": {
+  "break_times_s": {
+   "value": [
+    110.2,
+    110.5,
+    107.7,
+    109.0
+   ],
+   "kind": "P",
+   "source": "Biggs, NASA SP-2009-4545, slide 14 (printed 112)"
+  },
+  "tests_to_31Mar66": {
+   "value": [
+    1416,
+    103504,
+    489,
+    167
+   ],
+   "kind": "P",
+   "source": "MPR-SAT-V-66-1, Saturn V Quarterly Progress Report, printed 30, https://digitalprojects.uah.edu/items/show/10479: tests, seconds, tests for full duration (length not printed for this total), tests over 160 s"
+  },
+  "tests_Q1_1966": {
+   "value": [
+    249,
+    14045,
+    77
+   ],
+   "kind": "P",
+   "source": "MPR-SAT-V-66-1, Saturn V Quarterly Progress Report, printed 30, https://digitalprojects.uah.edu/items/show/10479: tests, seconds, tests of 150 s or more"
+  },
+  "tests_to_31Dec65": {
+   "value": [
+    1167,
+    89459,
+    412
+   ],
+   "kind": "C",
+   "source": "by subtraction: development tests only; covers all four breaks and stops 17 days after the last"
+  },
+  "test_list_spring_1963": {
+   "value": {
+    "planned_s": [
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     150,
+     10,
+     10,
+     10,
+     15,
+     30
+    ],
+    "longest_actual_s": 151.4,
+    "ended_for_shortage_of_LOX_at_s": 147.2
+   },
+   "kind": "P",
+   "source": "F-1 engine testing, 20 March to 19 April 1963, with the memo of 25 April 1963, https://digitalprojects.uah.edu/items/show/11064, PDF p5 and p6; 16 legible runs on stands 1A, 1B-1 and 1B-2, parts of both pages blanked"
+  },
+  "mean_full_run_s": {
+   "value": [
+    151,
+    165
+   ],
+   "kind": "A",
+   "source": "a third of the full runs passed 160 s; mission length was 150, later 165 s (Biggs)"
+  },
+  "breaks_to_choose_from": {
+   "value": [
+    4,
+    5
+   ],
+   "kind": "P",
+   "source": "4 vane breaks (Biggs); 5 = three explosions put down to fatigue and two early wheel failures (Bostwick, AIAA 68-569, printed 10-11)"
+  },
+  "other_coincidences_as_striking": {
+   "value": [
+    3,
+    30
+   ],
+   "kind": "A",
+   "source": "a guess: same stand, date, wheel age, serial number, thrust, another engine or part"
+  },
+  "fatigue_scatter_dex": {
+   "value": [
+    0.1,
+    0.5
+   ],
+   "kind": "P/A",
+   "source": "NACA TN 3019 printed 13: 3 and 4 % of the mean for steels, aluminium 24S and 75S called comparable; read as of log10(cycles) that is about 0.2; widened both ways for a casting"
+  },
+  "typical_wheel_life_s": {
+   "value": [
+    500,
+    6000
+   ],
+   "kind": "A",
+   "source": "fourth wheel had 5,000 s (Biggs, printed 24); the other three are not known"
+  },
+  "repeatability_of_growth": {
+   "value": [
+    0.05,
+    0.2
+   ],
+   "kind": "A",
+   "source": "wheel-to-wheel scatter of the time a crack takes to grow, as a share of that time"
+  },
+  "diffusivity_m2_s": {
+   "value": {
+    "aluminium": [
+     7.855911702968819e-05,
+     6.073283863477423e-05
+    ],
+    "stainless": [
+     4.445123085621454e-06,
+     4.045620687509763e-06
+    ]
+   },
+   "kind": "P/A",
+   "source": "NIST cryogenic fits for 6061-T6 and 304 at 90 and 290 K, standing in for the cast wheel (TENS-50, SP-8052 ref 57) and the steel shaft; densities are handbook values"
+  },
+  "soak_lengths_m": {
+   "value": {
+    "vane, half thickness": [
+     0.0038099999999999996,
+     "aluminium"
+    ],
+    "wheel hub, half depth": [
+     0.038099999999999995,
+     "aluminium"
+    ],
+    "volute wall": [
+     0.0127,
+     "aluminium"
+    ],
+    "casing, thickest section": [
+     0.06604,
+     "aluminium"
+    ],
+    "shaft radius at the wheel": [
+     0.04064,
+     "stainless"
+    ],
+    "shaft, bearing to wheel": [
+     0.15,
+     "stainless"
+    ],
+    "shaft, turbine to wheel": [
+     1.06,
+     "stainless"
+    ]
+   },
+   "kind": "M",
+   "source": "our own model, cad/f1.py and parts.json, scaled from drawings; no printed thickness"
+  },
+  "part_to_part_length_scatter": {
+   "value": [
+    0.002,
+    0.02
+   ],
+   "kind": "A",
+   "source": "machined to cast"
+  },
+  "diffusivity_scatter": {
+   "value": [
+    0.005,
+    0.05
+   ],
+   "kind": "A",
+   "source": "heat to heat"
+  },
+  "start_and_end_temperature_scatter": {
+   "value": [
+    0.01,
+    0.05
+   ],
+   "kind": "A",
+   "source": "share of the whole temperature step; chill time and test history differ"
+  },
+  "speed_per_inlet_pressure_pct_per_pct": {
+   "value": 0.0234,
+   "kind": "P",
+   "source": "R-3896-1 fig 3-43 (PDF p245), at 65 psia"
+  },
+  "speed_per_lox_density_pct_per_pct": {
+   "value": 0.8233,
+   "kind": "P",
+   "source": "same table"
+  },
+  "inlet_pressure_fall_psi_per_s": {
+   "value": [
+    0.02,
+    0.4
+   ],
+   "kind": "A",
+   "source": "a stand tank held at steady pressure and draining: 0.5 psi for each foot of level"
+  },
+  "lox_density_fall_over_run_pct": {
+   "value": [
+    0.02,
+    0.6
+   ],
+   "kind": "A",
+   "source": "bulk warming of about 0.05 to 1.5 K by the end of a 150 s run"
+  },
+  "thrust_trend_near_110_s_pct_per_s": {
+   "value": 0.0066,
+   "kind": "M",
+   "source": "read off R-3896-1 fig 3-44B (PDF p247), about 100 lb each second; flight engines F-2066 on"
+  },
+  "speed_change_per_thrust_change": {
+   "value": 0.66,
+   "kind": "P",
+   "source": "ratio of the two in the turbine-efficiency column of fig 3-43"
+  },
+  "blade_damping_ratio": {
+   "value": [
+    0.005,
+    0.08
+   ],
+   "kind": "P",
+   "source": "NASA MSFC, Estimating Inducer Blade Damping in Water, NTRS 20200001004, p 8: below 1 % to over 8 %"
+  },
+  "wheel_to_wheel_scatter_speed_and_tone": {
+   "value": [
+    0.003,
+    0.03
+   ],
+   "kind": "A",
+   "source": "engine speed setting plus natural frequency of a cast vane"
+  },
+  "tone_follows_pressure_to_the_power": {
+   "value": [
+    0.5,
+    2
+   ],
+   "kind": "A",
+   "source": "bubbly line or cavity"
+  },
+  "inlet_pressure_psia": {
+   "value": [
+    20,
+    65
+   ],
+   "kind": "P/A",
+   "source": "65 is printed (R-3896-1 p207); lower on a draining stand"
+  },
+  "liquid_tone_scatter": {
+   "value": [
+    [
+     0.003,
+     0.03
+    ],
+    [
+     0.01,
+     0.05
+    ]
+   ],
+   "kind": "A",
+   "source": "share of the tone"
+  },
+  "threshold_pressure_scatter_psi": {
+   "value": [
+    0.5,
+    5
+   ],
+   "kind": "A",
+   "source": "pump to pump and test to test"
+  },
+  "fatigue_exponent": {
+   "value": [
+    [
+     3,
+     10
+    ],
+    [
+     3,
+     20
+    ]
+   ],
+   "kind": "A",
+   "source": "3 to 5 for crack growth; whole life of a casting up to 10, or 20"
+  },
+  "first_crack_over_last": {
+   "value": [
+    [
+     0.003,
+     0.2
+    ],
+    [
+     0.003,
+     0.5
+    ]
+   ],
+   "kind": "A",
+   "source": "casting flaw to critical size; the wider range allows a crack that began half grown"
+  },
+  "jolt_length_s": {
+   "value": [
+    0.5,
+    3
+   ],
+   "kind": "A",
+   "source": "no longer than the spread of the four times"
+  },
+  "timer_scatter_s": {
+   "value": [
+    0.05,
+    0.5
+   ],
+   "kind": "A",
+   "source": "electrical sequencer; 0.5 to 2 s for a person following a clock"
+  },
+  "flow_scatter_run_to_run": {
+   "value": [
+    0.003,
+    0.03
+   ],
+   "kind": "A",
+   "source": "engine and test settings"
+  },
+  "loaded_or_starting_level_scatter": {
+   "value": [
+    0.002,
+    0.02
+   ],
+   "kind": "A",
+   "source": "tank level at start"
+  }
+ }
+}

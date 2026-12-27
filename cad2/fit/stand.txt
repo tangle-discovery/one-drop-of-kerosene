@@ -1,0 +1,18 @@
+FLOATS  deck-slab: 29
+FLOATS  walkway-cross-bar: 9
+FLOATS  cladding-rail: 8
+FLOATS  hanging-cable: 4
+FLOATS  hydrant-wheel: 4
+FLOATS  lamp-guard: 4
+FLOATS  pipe-support-cross: 2
+FLOATS  cap-chain: 2
+FLOATS  fire-hose: 1
+FLOATS  painted-line: 1
+FLOATS  leg-cable: 1
+FLOATS  feed-bellows: 1
+FLOATS  raker-tie: 1
+FLOATS  knee-rail: 1
+FLOATS  kick-plate: 1
+FLOATS  landing-grating: 1
+FLOATS  hook-latch: 1
+stand: 8668 pieces (2101 looked at), 0 kinds of clash, 71 floating

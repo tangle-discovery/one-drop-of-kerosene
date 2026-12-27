@@ -1,0 +1,13 @@
+{
+ "about": "Written and committed before mode.py was run for the first time. Not edited afterwards.",
+ "measured_hz": {"flat, unit 005": 538, "13 compartments of 7.62 cm, unit 076": 460, "double-row cluster, 13 compartments, unit 067": 454, "flat with outer rings shut, unit X038": 700, "flight-rating injector, buzz": 500},
+ "expected": {
+  "chamber radius": "39 in is good to about half an inch: 1 to 2 %. To reach 538 the chamber would have to be 53 in across. Ruled out.",
+  "real shape instead of a plain cylinder": "Up, not down, by 0 to 3 %, because the chamber narrows toward the throat.",
+  "burning only as complete as the printed c* efficiency (94.6 %), evenly everywhere": "Down 5 %, to about 690.",
+  "baffles, uniform hot gas": "Down about 6 % (hand sum, very many compartments). The record shows 14 %. With 13 compartments, less than 6 %.",
+  "gas moving at Mach 0.56": "Not on the list I was given. Down by at most 17 % (factor sqrt(1 - M^2)), to about 600. Our 727 assumes still gas.",
+  "unburned spray near the injector, one burning length fitted to 538": "It can reach 538, because a heavy mist can slow sound to any degree. With that same length I expect the baffled chamber near 460, because the note then lives close to the injector where the baffles are. I expect the shut outer rings to raise the note, but not all the way to 700.",
+  "verdict I expect": "No single uniform cause is enough. Spray is possible, not shown."
+ }
+}

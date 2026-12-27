@@ -1,0 +1,4 @@
+INSIDE  rim-loom-wire in panel/strut-clevis: 2 times, worst 340 mm3
+FLOATS  rim-control-tube: 6
+FLOATS  face-centre-plug: 1
+dome: 1258 pieces (776 looked at), 1 kinds of clash, 7 floating

@@ -1,0 +1,126 @@
+{
+ "ours": 727.4132002197375,
+ "sound_speed": 1229.4996458042492,
+ "radius": 0.49529999999999996,
+ "mach": 0.5654999999999999,
+ "check": {
+  "plain_cylinder_solved": 727.4073923690673,
+  "in_three_dimensions": 726.5998530867065,
+  "baffled": 708.6161030701716,
+  "baffled_finer": 710.7784647881159
+ },
+ "one_at_a_time": {
+  "chamber half an inch wider": {
+   "hz": 718.2054381916396,
+   "change_pct": -1.2658227848101222
+  },
+  "real shape": {
+   "hz": 739.4682739946409,
+   "change_pct": 1.6572525452193787
+  },
+  "burning 94.6 % complete, evenly": {
+   "hz": 688.1328874078716,
+   "change_pct": -5.400000000000005
+  },
+  "13 baffle compartments, 7.62 cm": {
+   "hz": 708.6161030701716,
+   "change_pct": -2.5841017380338616
+  },
+  "the same, longer (15.24 cm)": {
+   "hz": 663.4350207301796,
+   "change_pct": -8.795300864794765
+  },
+  "gas moving at Mach 0.57, lowest possible": {
+   "hz": 599.9327965952386,
+   "change_pct": -17.525170506390243
+  }
+ },
+ "uniform_sound_speed_needed_for_538": 909.3467223895145,
+ "width_needed_in": 52.730696670204026,
+ "spray": [
+  {
+   "burned_share_at_face": 0.02,
+   "length_fitted_m": 0.5297154808224708,
+   "flat": 537.9987062052858,
+   "baffled": 529.3429939707464,
+   "outer_rings_shut": 584.6640057978656,
+   "all_burned": 727.4132002197375
+  },
+  {
+   "burned_share_at_face": 0.05,
+   "length_fitted_m": 0.5702629543229562,
+   "flat": 538.0061313159897,
+   "baffled": 527.8707702832749,
+   "outer_rings_shut": 584.1131144008253,
+   "all_burned": 727.4132002197375
+  },
+  {
+   "burned_share_at_face": 0.15,
+   "length_fitted_m": 0.7346925373018974,
+   "flat": 537.998112001975,
+   "baffled": 523.8733096792362,
+   "outer_rings_shut": 580.8094153160472,
+   "all_burned": 727.4132002197375
+  }
+ ],
+ "spray_length_scan": [
+  {
+   "length_m": 0.02,
+   "flat": 723.7393632917606,
+   "baffled": 707.5066643458393,
+   "outer_rings_shut": 724.2920692569315
+  },
+  {
+   "length_m": 0.05,
+   "flat": 717.6709026908152,
+   "baffled": 704.949115828492,
+   "outer_rings_shut": 719.1991401716062
+  },
+  {
+   "length_m": 0.1,
+   "flat": 705.6473922141021,
+   "baffled": 697.013759744005,
+   "outer_rings_shut": 709.3534971805356
+  },
+  {
+   "length_m": 0.2,
+   "flat": 674.7339141520637,
+   "baffled": 666.5867759222754,
+   "outer_rings_shut": 685.2996246542405
+  },
+  {
+   "length_m": 0.35,
+   "flat": 616.8459280206819,
+   "baffled": 607.4788054634307,
+   "outer_rings_shut": 642.6893628436827
+  },
+  {
+   "length_m": 0.6,
+   "flat": 529.12294940573,
+   "baffled": 519.0387774126024,
+   "outer_rings_shut": 577.2827314798179
+  }
+ ],
+ "every_downward_effect_at_its_largest": {
+  "flat": 560.3524201920186,
+  "baffled": 545.8723435627219
+ },
+ "baffles_if_the_wave_filled_only_the_first_part": [
+  {
+   "length_m": 0.6,
+   "change_pct": -3.7994760311191533
+  },
+  {
+   "length_m": 0.4,
+   "change_pct": -5.483893672700679
+  },
+  {
+   "length_m": 0.3,
+   "change_pct": -7.2055267686021
+  }
+ ],
+ "baffle_change_measured_pct": {
+  "table": -14.498141263940523,
+  "text": -18.518518518518523
+ }
+}

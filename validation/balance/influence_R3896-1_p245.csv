@@ -1,0 +1,19 @@
+# Rocketdyne R-3896-1 fig 3-43 (p245 of the archive.org PDF): % change of each output for +1 % of one input. Engines F-2066 and subsequent: the engines this model is of.
+# The caption says "Engine Influence Coefficients (Predicted)", Change No. 12, 12 May 1972: this is Rocketdyne's own model, not test data.
+# Its base point is ours in thrust (1,522,000 lb) and speed (5,492.2 rpm); it prints 1,556 F for the turbine manifold where the operating page prints 1,453 F.
+# Read by eye from the scan. Two minus signs have not printed (thrust column 10, fuel flow column 9); restored because the rows beside them require it.
+output,p_atm,rho_fuel,t_fuel,rho_lox,pin_fuel,pin_lox,cstar,accel,r_fuel_orifice,r_gg_lox_orifice,a_turb_nozzle,eta_turb
+thrust,-0.1464,-0.9062,0.0184,2.0994,-0.0083,0.0545,1.1781,0.0013,-0.0264,-0.2549,0.1254,1.2273
+isp,-0.1464,-0.1391,0.0027,0.3076,-0.0013,0.0080,1.1544,0.0002,-0.0053,-0.0368,0.0083,0.1749
+mr_engine,0,-1.5206,-0.0064,1.5094,-0.0201,0.0337,-0.0571,0.0007,0.0690,-0.0085,-0.0076,0.0232
+mdot_fuel,0,0.2885,0.0201,0.7440,0.0069,0.0232,0.0633,0.0007,-0.0689,-0.2121,0.1224,1.0362
+mdot_lox,0,-1.2321,0.0137,2.2534,-0.0131,0.0569,0.0062,0.0013,0.0001,-0.2206,0.1148,1.0595
+pc_inj,0,-0.6926,0.0164,1.7325,-0.0059,0.0454,1.0285,0.0011,-0.0278,-0.2219,0.1088,1.0675
+cstar_actual,0,0.0989,0.0007,-0.0840,0.0014,-0.0018,1.0167,0,-0.0058,-0.0029,0.0010,0.0130
+p_gimbal_supply,0,-0.5947,0.0259,1.6450,0.0017,0.0459,0.6604,0.0012,0.0149,-0.3047,0.1466,1.4607
+gg_fuel,0,0.4077,0.0159,0.6122,0.0073,0.0207,0.3862,0.0007,0.0215,-0.1348,0.3911,0.9808
+gg_lox,0,-0.8182,0.0060,1.8232,-0.0079,0.0455,0.5027,0.0013,-0.0124,-0.3093,0.5187,0.9709
+rpm,0,-0.7865,0.0111,0.8233,-0.0080,0.0234,0.2837,0.0007,-0.0076,-0.1672,0.0841,0.8051
+p_turb_exit,0,-0.6503,0.0209,1.6968,-0.0059,0.0429,0.4931,0.0012,-0.0081,-0.2904,0.5112,0.8618
+p_exhaust_nozzle,0,-0.4888,0.0191,1.5281,-0.0039,0.0393,0.4739,0.0012,-0.0037,-0.2657,0.4995,0.8543
+t_gg,0,-2.8035,0.0323,2.9285,-0.0345,0.0612,0.3329,0.0015,-0.0760,-0.4290,0.2032,0.1301

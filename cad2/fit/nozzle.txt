@@ -1,0 +1,6 @@
+INSIDE  hoop-channel in lines/stand-off-post: 2 times, worst 1,010 mm3
+INSIDE  hoop-channel in lines/post-foot: 1 times, worst 243 mm3
+INSIDE  hoop-channel in lines/pipe-clamp-band: 1 times, worst 82 mm3
+FLOATS  sense-tube: 8
+FLOATS  joint-gasket: 1
+nozzle: 21078 pieces (2442 looked at), 3 kinds of clash, 9 floating

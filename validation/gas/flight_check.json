@@ -1,0 +1,20 @@
+{
+ "fv_shifting_180x58": {
+  "sl_thrust_klbf": 1492.1122015722708,
+  "flight_mean_klbf": 1511.6,
+  "flight_sd_klbf": 10.737783756436894,
+  "err_thrust_pct": -1.2892166199873767,
+  "accel_pred": 38.25790256042447,
+  "accel_measured": 38.97,
+  "err_accel_pct": -1.8272964833860095
+ },
+ "moc_160": {
+  "sl_thrust_klbf": 1483.1591664430728,
+  "flight_mean_klbf": 1511.6,
+  "flight_sd_klbf": 10.737783756436894,
+  "err_thrust_pct": -1.8815052630938855,
+  "accel_pred": 38.05854862093002,
+  "accel_measured": 38.97,
+  "err_accel_pct": -2.3388539365408745
+ }
+}

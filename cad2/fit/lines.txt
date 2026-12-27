@@ -1,0 +1,45 @@
+(stopped after 70 s of work: 2227 of 4020 placements looked at)
+INSIDE  valve-top-stub in ducts/lox-valve-body: 4 times, worst 28,158 mm3
+INSIDE  branch-collar in ducts/lox-duct-straight: 2 times, worst 12,062 mm3
+INSIDE  pipe-weld in ducts/lox-duct-straight: 4 times, worst 2,162 mm3
+INSIDE  branch-collar in ducts/lox-tape-wrap: 2 times, worst 1,996 mm3
+INSIDE  block-plug in chamber/weld-band-face-upper: 2 times, worst 1,035 mm3
+INSIDE  line-tube in ducts/short-link: 1 times, worst 950 mm3
+INSIDE  hose-collar in pump/tap-block: 1 times, worst 945 mm3
+INSIDE  branch-collar in ducts/duct-band-half: 2 times, worst 858 mm3
+INSIDE  quick-disconnect-half in chamber/corner-strap-bolt: 1 times, worst 628 mm3
+INSIDE  pipe-flange in hx/stub-cap: 1 times, worst 557 mm3
+INSIDE  branch-collar in ducts/band-cushion: 1 times, worst 547 mm3
+INSIDE  hose-collar in pump/tap-line: 2 times, worst 504 mm3
+INSIDE  pipe-weld in ducts/duct-band-half: 3 times, worst 465 mm3
+INSIDE  pipe-tie-strap in gasgen/small-tube: 1 times, worst 328 mm3
+INSIDE  pipe-weld in ducts/lox-tape-wrap: 4 times, worst 246 mm3
+INSIDE  hose-collar in pump/tap-fitting-nut: 1 times, worst 245 mm3
+INSIDE  hose-collar in pump/tap-fitting-union: 1 times, worst 242 mm3
+INSIDE  pipe-clamp-screw in gasgen/small-tube: 1 times, worst 196 mm3
+INSIDE  port-adapter in pump/tap-block: 1 times, worst 176 mm3
+INSIDE  block-plug in gasgen/wide-line-pipe: 1 times, worst 166 mm3
+INSIDE  port-adapter in pump/fuel-volute-casting: 1 times, worst 147 mm3
+INSIDE  block-plug in chamber/weld-band-deck-upper: 2 times, worst 144 mm3
+INSIDE  block-plug in mounts/foot-weld: 1 times, worst 139 mm3
+INSIDE  pipe-clamp-nut in gasgen/small-tube: 1 times, worst 111 mm3
+INSIDE  hose-collar in pump/tap-fitting-sleeve: 1 times, worst 98 mm3
+INSIDE  clamp-block-nut in chamber/weld-band-corner-strap-lower: 1 times, worst 94 mm3
+INSIDE  block-plug in ducts/link-rod-end: 1 times, worst 83 mm3
+INSIDE  clamp-block-nut in chamber/weld-band-face-lower: 4 times, worst 77 mm3
+INSIDE  quick-disconnect-label in chamber/weld-band-corner-strap-upper: 1 times, worst 70 mm3
+INSIDE  strap-bolt in gasgen/small-tube: 1 times, worst 68 mm3
+FLOATS  line-tube: 59
+FLOATS  dust-cap-chain: 21
+FLOATS  pipe-flange-nut: 7
+FLOATS  pipe: 6
+FLOATS  hose-braid: 6
+FLOATS  clamp-block-screw: 5
+FLOATS  pipe-flange-washer: 4
+FLOATS  port-block: 3
+FLOATS  pipe-flange-bolt: 2
+FLOATS  clamp-block-nut: 2
+FLOATS  pipe-clamp-screw: 1
+FLOATS  pipe-clamp-nut: 1
+FLOATS  dust-cap: 1
+lines: 6948 pieces (4020 looked at), 30 kinds of clash, 118 floating

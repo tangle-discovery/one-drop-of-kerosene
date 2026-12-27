@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+*.frd
+.check/
+.venv/
+page/demo.html
+remix/out/
+renders/cut/
+analysis/sound/*.wav
+cad/out/brep/
+cad/out/f1.glb
+cad/out/f1.step
+cad/out/*.log
+cad2/out/
+analysis/thermal/n_dodecane_9MPa_nist.txt

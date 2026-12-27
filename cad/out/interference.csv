@@ -1,0 +1,20 @@
+part_a,part_b,overlap_mm3,boolean_failures,where_in,depth_mm,solids,note
+primary-tubes,jacket,69366.6,0,"[20.3, -7.5, -7.0]",1.9,20,"exact cut on 2 tubes, times 178"
+primary-tubes,heat-exchanger,2654.0,0,"[29.3, -0.1, -20.1]",1.55,2,"exact cut, 7 tubes of 178"
+fuel-inlet-elbow-1,fuel-volute,0.0,0,"[43.4, -17.3, 25.8]",6.97,2,false alarm: exact cut and surface test find no shared metal
+# tested,110 of 125 neighbouring pairs,,,,,,stopped by hand; the rest are named below
+# not tested,injector,primary-tubes,,,,,
+# not tested,injector-rings-lox,injector-rings-fuel,,,,,
+# not tested,injector-rings-lox,primary-tubes,,,,,
+# not tested,injector-rings-fuel,primary-tubes,,,,,
+# not tested,primary-tubes,hatbands,,,,,
+# not tested,primary-tubes,turbine-manifold,,,,,
+# not tested,primary-tubes,turbine-stator,,,,,
+# not tested,primary-tubes,turbine-wheel-2,,,,,
+# not tested,secondary-tubes,hatbands,,,,,
+# not tested,secondary-tubes,exhaust-manifold,,,,,
+# not tested,hatbands,exhaust-manifold,,,,,
+# not tested,hatbands,heat-exchanger,,,,,
+# not tested,exhaust-manifold,nozzle-extension,,,,,
+# not tested,fuel-volute,bearing-1-2,,,,,
+# not tested,fuel-volute,bearing-3,,,,,

@@ -1,0 +1,29 @@
+INSIDE  upper-strut-foot in chamber/hat-band-segment: 2 times, worst 2,224 mm3
+INSIDE  lower-strut-foot in chamber/hat-band-segment: 2 times, worst 2,129 mm3
+INSIDE  upper-strut-foot in chamber/hat-band-lug: 1 times, worst 1,469 mm3
+INSIDE  upper-strut-body in blankets/blanket-outer-foil: 1 times, worst 1,385 mm3
+INSIDE  upper-strut-body in blankets/blanket-felt: 1 times, worst 1,292 mm3
+INSIDE  tie-strap-pad in chamber/hat-band-segment: 2 times, worst 822 mm3
+INSIDE  band-lug in blankets/blanket-outer-foil: 2 times, worst 375 mm3
+INSIDE  joint-washer in turbine/casing-flange-ring: 5 times, worst 364 mm3
+INSIDE  upper-strut-rod-end in blankets/blanket-outer-foil: 1 times, worst 349 mm3
+INSIDE  band-lug in blankets/blanket-felt: 2 times, worst 328 mm3
+INSIDE  upper-strut-rod-end in blankets/blanket-felt: 1 times, worst 302 mm3
+INSIDE  band-lug in blankets/lacing-button: 1 times, worst 247 mm3
+INSIDE  band-lug in blankets/blanket-inner-foil: 2 times, worst 218 mm3
+INSIDE  band-lug-bolt in blankets/blanket-outer-foil: 2 times, worst 195 mm3
+INSIDE  upper-strut-rod-end in blankets/blanket-inner-foil: 1 times, worst 177 mm3
+INSIDE  lower-strut-foot-bolt in chamber/hat-band-segment: 4 times, worst 174 mm3
+INSIDE  band-lug-nut in blankets/blanket-outer-foil: 2 times, worst 154 mm3
+INSIDE  upper-strut-foot-bolt in chamber/hat-band-segment: 2 times, worst 150 mm3
+INSIDE  upper-strut-lug in chamber/hat-band-segment: 1 times, worst 134 mm3
+INSIDE  band-lug-bolt in blankets/lacing-button: 1 times, worst 63 mm3
+FLOATS  helium-coil: 4
+FLOATS  oxygen-coil: 3
+FLOATS  flange-gasket: 1
+FLOATS  spider-hub: 1
+FLOATS  arm-bolt: 1
+FLOATS  vane-tie-bar: 1
+FLOATS  lower-strut-clevis: 1
+FLOATS  tie-strap: 1
+hx: 4827 pieces (1510 looked at), 20 kinds of clash, 13 floating

@@ -1,0 +1,316 @@
+{
+ "photograph": "1DB21-8/12/65/C1A",
+ "px_per_inch": 44.1,
+ "set_in_one_ring": {
+  "ring": "third from outside, compartment right of top",
+  "radius_px": 3.5,
+  "threshold": 0.328,
+  "gap": 0.413,
+  "pair_px": 15.2,
+  "least_dark_px": 40.5
+ },
+ "rings": [
+  {
+   "radius_in": 1.05,
+   "seen": 18,
+   "visible": 1.0,
+   "filled": 18.0
+  },
+  {
+   "radius_in": 1.63,
+   "seen": 18,
+   "visible": 1.0,
+   "filled": 18.0
+  },
+  {
+   "radius_in": 2.2,
+   "seen": 20,
+   "visible": 1.0,
+   "filled": 20.0
+  },
+  {
+   "radius_in": 2.79,
+   "seen": 18,
+   "visible": 1.0,
+   "filled": 18.0
+  },
+  {
+   "radius_in": 3.98,
+   "seen": 25,
+   "visible": 0.765,
+   "filled": 32.7
+  },
+  {
+   "radius_in": 4.55,
+   "seen": 44,
+   "visible": 0.801,
+   "filled": 55.0
+  },
+  {
+   "radius_in": 5.15,
+   "seen": 49,
+   "visible": 0.805,
+   "filled": 60.8
+  },
+  {
+   "radius_in": 5.73,
+   "seen": 51,
+   "visible": 0.835,
+   "filled": 61.1
+  },
+  {
+   "radius_in": 6.32,
+   "seen": 64,
+   "visible": 0.85,
+   "filled": 75.3
+  },
+  {
+   "radius_in": 6.9,
+   "seen": 64,
+   "visible": 0.871,
+   "filled": 73.5
+  },
+  {
+   "radius_in": 7.48,
+   "seen": 72,
+   "visible": 0.881,
+   "filled": 81.8
+  },
+  {
+   "radius_in": 8.07,
+   "seen": 80,
+   "visible": 0.887,
+   "filled": 90.2
+  },
+  {
+   "radius_in": 8.66,
+   "seen": 89,
+   "visible": 0.894,
+   "filled": 99.5
+  },
+  {
+   "radius_in": 9.25,
+   "seen": 88,
+   "visible": 0.904,
+   "filled": 97.3
+  },
+  {
+   "radius_in": 9.82,
+   "seen": 72,
+   "visible": 0.906,
+   "filled": 79.5
+  },
+  {
+   "radius_in": 10.45,
+   "seen": 31,
+   "visible": 0.558,
+   "filled": 55.5
+  },
+  {
+   "radius_in": 12.16,
+   "seen": 80,
+   "visible": 0.859,
+   "filled": 93.2
+  },
+  {
+   "radius_in": 12.75,
+   "seen": 112,
+   "visible": 0.865,
+   "filled": 129.5
+  },
+  {
+   "radius_in": 13.32,
+   "seen": 128,
+   "visible": 0.866,
+   "filled": 147.8
+  },
+  {
+   "radius_in": 13.94,
+   "seen": 133,
+   "visible": 0.867,
+   "filled": 153.4
+  },
+  {
+   "radius_in": 14.5,
+   "seen": 145,
+   "visible": 0.874,
+   "filled": 166.0
+  },
+  {
+   "radius_in": 15.11,
+   "seen": 144,
+   "visible": 0.885,
+   "filled": 162.6
+  },
+  {
+   "radius_in": 15.66,
+   "seen": 144,
+   "visible": 0.889,
+   "filled": 162.0
+  },
+  {
+   "radius_in": 16.27,
+   "seen": 162,
+   "visible": 0.864,
+   "filled": 187.4
+  },
+  {
+   "radius_in": 16.82,
+   "seen": 160,
+   "visible": 0.885,
+   "filled": 180.7
+  },
+  {
+   "radius_in": 17.43,
+   "seen": 160,
+   "visible": 0.897,
+   "filled": 178.4
+  },
+  {
+   "radius_in": 17.99,
+   "seen": 176,
+   "visible": 0.906,
+   "filled": 194.3
+  },
+  {
+   "radius_in": 18.62,
+   "seen": 175,
+   "visible": 0.896,
+   "filled": 195.4
+  },
+  {
+   "radius_in": 19.15,
+   "seen": 193,
+   "visible": 0.905,
+   "filled": 213.3
+  },
+  {
+   "radius_in": 19.68,
+   "seen": 191,
+   "visible": 0.907,
+   "filled": 210.6
+  }
+ ],
+ "seen": 2906,
+ "filled_along_rings": 3311,
+ "eye_check": {
+  "marks": 201,
+  "false": 4,
+  "missed": 1
+ },
+ "corrected": 2863,
+ "corrected_two_sigma": 65,
+ "off_ring_marks": 56,
+ "shake": {
+  "threshold x0.50": 2950,
+  "threshold x0.75": 2934,
+  "threshold x0.90": 2916,
+  "threshold x1.10": 2888,
+  "threshold x1.25": 2872,
+  "threshold x1.50": 2774,
+  "least area x0.5": 2915,
+  "least area x1.5": 2862,
+  "spacing x0.75": 2969,
+  "spacing x1.25": 2891,
+  "template x0.75": 3024,
+  "template x1.25": 2874,
+  "centre off by 3 px, x": 2905,
+  "centre off by 3 px, y": 2904
+ },
+ "planted": {
+  "0.050 in": {
+   "marked at all": 0.0,
+   "passes as a hole": 0.0,
+   "found by the small template": 0.0
+  },
+  "0.075 in": {
+   "marked at all": 0.0,
+   "passes as a hole": 0.0,
+   "found by the small template": 0.81
+  },
+  "0.100 in": {
+   "marked at all": 0.0,
+   "passes as a hole": 0.0,
+   "found by the small template": 0.99
+  },
+  "0.150 in": {
+   "marked at all": 0.95,
+   "passes as a hole": 0.07
+  },
+  "0.200 in": {
+   "marked at all": 1.0,
+   "passes as a hole": 1.0
+  },
+  "0.250 in": {
+   "marked at all": 1.0,
+   "passes as a hole": 1.0
+  }
+ },
+ "small_marks_on_lands": 9,
+ "spots_found_by_small_template": 87,
+ "ring_length_in": 1994,
+ "mean_spacing_if_6300_in": 0.32,
+ "patches": [
+  {
+   "x": 1269,
+   "y": 710,
+   "marks": 7
+  },
+  {
+   "x": 1018,
+   "y": 1199,
+   "marks": 11
+  },
+  {
+   "x": 917,
+   "y": 1370,
+   "marks": 6
+  },
+  {
+   "x": 1393,
+   "y": 1330,
+   "marks": 11
+  },
+  {
+   "x": 1376,
+   "y": 208,
+   "marks": 19
+  },
+  {
+   "x": 809,
+   "y": 842,
+   "marks": 24
+  },
+  {
+   "x": 840,
+   "y": 1141,
+   "marks": 27
+  },
+  {
+   "x": 311,
+   "y": 1017,
+   "marks": 23
+  },
+  {
+   "x": 1394,
+   "y": 590,
+   "marks": 24
+  },
+  {
+   "x": 1024,
+   "y": 1268,
+   "marks": 4
+  },
+  {
+   "x": 1533,
+   "y": 618,
+   "marks": 27
+  },
+  {
+   "x": 1470,
+   "y": 278,
+   "marks": 18
+  }
+ ],
+ "cpu_s": 9.5
+}

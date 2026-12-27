@@ -1,0 +1,13 @@
+INSIDE  pressure-pickup in gasgen/line-sleeve: 1 times, worst 2,814 mm3
+INSIDE  pressure-pickup in gasgen/wide-line-pipe: 1 times, worst 2,030 mm3
+INSIDE  pickup-lead in gasgen/wide-line-pipe: 1 times, worst 1,337 mm3
+INSIDE  lead-boot in panel/coupling-tube: 1 times, worst 763 mm3
+INSIDE  lead-boot in gasgen/wide-line-pipe: 1 times, worst 748 mm3
+INSIDE  pickup-lead in gasgen/line-sleeve: 1 times, worst 704 mm3
+INSIDE  lead-boot in gasgen/line-sleeve: 1 times, worst 667 mm3
+INSIDE  pickup-lead in panel/coupling-tube: 1 times, worst 539 mm3
+INSIDE  plug-saddle in panel/coupling-tube: 1 times, worst 75 mm3
+INSIDE  plug-ring in gasgen/wide-line-pipe: 1 times, worst 75 mm3
+FLOATS  plug-boss: 5
+FLOATS  loom-clip: 1
+pump: 2760 pieces (2152 looked at), 10 kinds of clash, 6 floating

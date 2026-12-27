@@ -1,0 +1,31 @@
+INSIDE  blanket-outer-foil in exhaust/lifting-lug: 2 times, worst 1,682 mm3
+INSIDE  blanket-felt in exhaust/lifting-lug: 2 times, worst 1,453 mm3
+INSIDE  edge-binding in chamber/secondary-tube: 1 times, worst 1,036 mm3
+INSIDE  blanket-inner-foil in exhaust/lifting-lug: 2 times, worst 1,008 mm3
+INSIDE  standoff-stud in hx/round-weld: 3 times, worst 374 mm3
+INSIDE  standoff-stud in turbine/thermocouple-hose-braid: 1 times, worst 253 mm3
+INSIDE  standoff-stud in turbine/casing-skirt: 2 times, worst 216 mm3
+INSIDE  standoff-stud in chamber/hat-band-segment: 5 times, worst 185 mm3
+INSIDE  standoff-stud in turbine/casing-flange-ring: 8 times, worst 184 mm3
+INSIDE  anchor-eye in chamber/hat-band-segment: 1 times, worst 95 mm3
+FLOATS  lacing-wire: 11
+FLOATS  quilting-thread: 6
+FLOATS  loose-strap-tail: 4
+FLOATS  crinkled-foil-ring: 4
+FLOATS  overlap-flap: 3
+FLOATS  flap-post: 3
+FLOATS  buckle-tongue: 2
+FLOATS  cut-out-binding: 1
+FLOATS  peeled-foil: 1
+FLOATS  plate-rivet: 1
+FLOATS  standoff-stud: 1
+FLOATS  retaining-washer: 1
+FLOATS  snap-cap: 1
+FLOATS  lacing-hook: 1
+FLOATS  hook-rivet: 1
+FLOATS  anchor-eye: 1
+FLOATS  strap-rivet: 1
+FLOATS  buckle-frame: 1
+FLOATS  buckle-bar: 1
+FLOATS  corner-grommet: 1
+blankets: 2186 pieces (680 looked at), 10 kinds of clash, 46 floating

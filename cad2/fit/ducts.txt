@@ -1,0 +1,37 @@
+INSIDE  lox-duct-straight in lines/branch-collar: 2 times, worst 12,062 mm3
+INSIDE  lox-duct-straight in lines/pipe-weld: 4 times, worst 2,162 mm3
+INSIDE  duct-band-half in lines/pipe: 2 times, worst 2,092 mm3
+INSIDE  lox-tape-wrap in lines/branch-collar: 2 times, worst 1,996 mm3
+INSIDE  fuel-gimbal-yoke in lines/post-foot: 2 times, worst 1,292 mm3
+INSIDE  short-link in lines/line-tube: 2 times, worst 1,027 mm3
+INSIDE  band-cushion in lines/pipe: 2 times, worst 1,015 mm3
+INSIDE  duct-band-half in lines/branch-collar: 2 times, worst 858 mm3
+INSIDE  link-band-half in lines/sheet-bracket: 1 times, worst 773 mm3
+INSIDE  lox-duct-elbow in lines/post-foot: 1 times, worst 765 mm3
+INSIDE  lox-joint-shell in lines/post-foot: 3 times, worst 759 mm3
+INSIDE  band-nut in lines/pipe: 1 times, worst 607 mm3
+INSIDE  band-cushion in lines/sheet-bracket: 1 times, worst 555 mm3
+INSIDE  band-cushion in lines/branch-collar: 1 times, worst 547 mm3
+INSIDE  duct-band-half in lines/pipe-weld: 3 times, worst 465 mm3
+INSIDE  lox-bellows in lines/post-foot: 4 times, worst 371 mm3
+INSIDE  shell-edge-cushion in lines/post-foot: 1 times, worst 359 mm3
+INSIDE  stencil-mark in lines/post-foot: 5 times, worst 335 mm3
+INSIDE  fuel-tape-wrap in lines/post-foot: 2 times, worst 247 mm3
+INSIDE  lox-tape-wrap in lines/pipe-weld: 4 times, worst 246 mm3
+INSIDE  band-bolt in lines/pipe: 1 times, worst 181 mm3
+INSIDE  band-cushion in lines/post-foot: 4 times, worst 171 mm3
+INSIDE  lox-joint-shell in lines/stand-off-post: 2 times, worst 155 mm3
+INSIDE  lox-duct-elbow in lines/foot-bolt: 1 times, worst 119 mm3
+INSIDE  lox-bellows-shell in lines/stand-off-post: 4 times, worst 118 mm3
+INSIDE  lox-bellows in lines/stand-off-post: 4 times, worst 107 mm3
+INSIDE  fuel-duct-elbow in lines/post-foot: 2 times, worst 107 mm3
+INSIDE  tape-end-band in gasgen/line-weld: 1 times, worst 106 mm3
+INSIDE  stencil-mark in lines/stand-off-post: 2 times, worst 89 mm3
+INSIDE  duct-band-half in lines/fitting-nut: 1 times, worst 89 mm3
+INSIDE  fuel-tape-wrap in lines/stand-off-post: 2 times, worst 88 mm3
+INSIDE  duct-band-half in lines/post-foot: 1 times, worst 87 mm3
+INSIDE  link-rod-end in lines/block-plug: 1 times, worst 83 mm3
+INSIDE  lox-duct-elbow in lines/stand-off-post: 1 times, worst 79 mm3
+INSIDE  lox-bellows in lines/foot-bolt: 4 times, worst 69 mm3
+FLOATS  lifting-eye: 2
+ducts: 3950 pieces (2353 looked at), 35 kinds of clash, 2 floating

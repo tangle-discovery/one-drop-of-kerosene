@@ -1,0 +1,72 @@
+id,volume_m3,density_kg_m3,mass_kg,kind,note
+gimbal,0.020139,7850,158.09,"computed from solid; density handbook, walls partly assumed",alloy steel
+lox-dome,0.100158,7930,794.25,"computed from solid; density handbook, walls partly assumed",steel or nickel alloy (inferred from its weight)
+injector,0.058210,7930,461.60,"computed from solid; density handbook, walls partly assumed",stainless steel
+injector-rings-lox,0.002361,8940,21.10,"computed from solid; density handbook, walls partly assumed",copper
+injector-rings-fuel,0.002298,8940,20.54,"computed from solid; density handbook, walls partly assumed",copper
+baffles,0.008949,8940,80.01,"computed from solid; density handbook, walls partly assumed",copper
+fuel-manifold,0.038718,8250,319.43,"computed from solid; density handbook, walls partly assumed",Inconel X-750
+primary-tubes,0.008177,8250,67.46,"computed from solid; density handbook, walls partly assumed",Inconel X-750
+secondary-tubes,0.017759,8250,146.51,"computed from solid; density handbook, walls partly assumed",Inconel X-750
+jacket,0.080373,8250,663.08,"computed from solid; density handbook, walls partly assumed",Inconel X-750
+hatbands,0.020569,8250,169.69,"computed from solid; density handbook, walls partly assumed",Inconel X-750
+return-manifold,0.010409,8250,85.87,"computed from solid; density handbook, walls partly assumed",Inconel X-750
+exhaust-manifold,0.045955,8890,408.54,"computed from solid; density handbook, walls partly assumed",Hastelloy C
+nozzle-extension,0.077909,8890,692.61,"computed from solid; density handbook, walls partly assumed",Hastelloy C
+lox-valve-1,0.023490,2780,65.30,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+lox-valve-2,0.023489,2780,65.30,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+fuel-valve-1,0.007528,2780,20.93,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+fuel-valve-2,0.007528,2780,20.93,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+lox-duct-1,0.013802,2780,38.37,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+lox-duct-2,0.009769,2780,27.16,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+fuel-duct-1,0.013290,2780,36.95,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+fuel-duct-2,0.010412,2780,28.95,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+lox-inlet,0.002948,2780,8.20,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+fuel-inlet-elbow-1,0.011535,2780,32.07,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+fuel-inlet-elbow-2,0.011535,2780,32.07,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+lox-inducer,0.001411,8440,11.91,"computed from solid; density handbook, walls partly assumed",K-Monel
+lox-impeller,0.008151,2780,22.66,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+lox-volute,0.038518,2780,107.08,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+fuel-inducer,0.001727,2780,4.80,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+fuel-impeller,0.013111,2780,36.45,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+fuel-volute,0.079645,2780,221.41,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+shaft,0.011195,7850,87.88,"computed from solid; density handbook, walls partly assumed",alloy steel
+bearing-1-2,0.000678,7850,5.32,"computed from solid; density handbook, walls partly assumed",bearing steel
+bearing-3,0.000455,7850,3.58,"computed from solid; density handbook, walls partly assumed",bearing steel
+turbine-manifold,0.048566,8250,400.67,"computed from solid; density handbook, walls partly assumed",Rene 41
+turbine-wheel-1,0.019206,8250,158.45,"computed from solid; density handbook, walls partly assumed",Rene 41
+turbine-stator,0.002293,8250,18.91,"computed from solid; density handbook, walls partly assumed",Rene 41
+turbine-wheel-2,0.017253,8250,142.34,"computed from solid; density handbook, walls partly assumed",Rene 41
+gas-generator,0.009622,8890,85.54,"computed from solid; density handbook, walls partly assumed",Hastelloy C
+gg-valve,0.004962,2780,13.79,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+gg-lines,0.003021,7930,23.96,"computed from solid; density handbook, walls partly assumed",stainless steel
+heat-exchanger,0.033296,8890,296.01,"computed from solid; density handbook, walls partly assumed",Hastelloy C
+hypergol-manifold,0.003669,7930,29.10,"computed from solid; density handbook, walls partly assumed",stainless steel
+control-valve,0.006850,2780,19.04,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+outrigger-pump,0.016322,7850,128.12,"computed from solid; density handbook, walls partly assumed",alloy steel
+outrigger-gimbal,0.020999,7850,164.84,"computed from solid; density handbook, walls partly assumed",alloy steel
+interface-panel,0.023827,2780,66.24,"computed from solid; density handbook, walls partly assumed",aluminium alloy
+total-modelled,0.992089,,6513.1,computed,14359 lb of the published 18619 lb dry
+published-dry,,,8445.4,published,"R-3896-1; includes insulation, controls, wiring and other items not modelled"
+rotor-inertia,,,29.49,computed,"kg m2, not a mass: polar moment of shaft, inducers, impellers, turbine wheels"
+jacket-fill-tubes,0.2683,,,computed,"70.9 US gal, the 178 + 356 round tubes"
+jacket-fill-return,0.0062,,,computed,"1.6 US gal, return manifold"
+jacket-fill-inlet-ring,0.0526,,,computed,"13.9 US gal, inlet manifold ring, bore scaled from photographs"
+jacket-fill,0.3271,,,computed,"86.4 US gal, all three, beside the published 103 to 105 gal prefill: -18 % of 105"
+comparison-note,,,,,"not independent for: LOX dome (material inferred from its weight), nozzle extension, heat exchanger, hatbands, LOX and fuel lines, inlet elbows, struts: their wall thickness was chosen with the published weight in view"
+comparison-total,,,6470.1,published comparison,"groups with a published weight: model 14264 lb, published 15669 lb, -9 %"
+compare: gimbal,,,158.1,published comparison,"model 349 lb, published 426 lb, -18 %"
+compare: LOX dome,,,794.3,published comparison,"model 1751 lb, published 1573 lb, +11 %"
+compare: injector,,,583.3,published comparison,"model 1286 lb, published 1171 lb, +10 %"
+compare: thrust chamber body with exhaust manifold and pump mounts,,,2153.5,published comparison,"model 4748 lb, published 5237 lb, -9 %"
+compare: nozzle extension,,,692.6,published comparison,"model 1527 lb, published 1621 lb, -6 %"
+compare: LOX valves,,,130.6,published comparison,"model 288 lb, published 336 lb, -14 %"
+compare: LOX lines,,,65.5,published comparison,"model 144 lb, published 166 lb, -13 %"
+compare: fuel valves,,,41.9,published comparison,"model 92 lb, published 180 lb, -49 %"
+compare: fuel lines,,,65.9,published comparison,"model 145 lb, published 153 lb, -5 %"
+compare: fuel inlet elbows,,,64.1,published comparison,"model 141 lb, published 162 lb, -13 %"
+compare: turbopump,,,1229.7,published comparison,"model 2711 lb, published 3150 lb, -14 %"
+compare: gas generator with ball valve,,,99.3,published comparison,"model 219 lb, published 218 lb, +0 %"
+compare: heat exchanger,,,296.0,published comparison,"model 653 lb, published 823 lb, -21 %"
+compare: hypergol manifold,,,29.1,published comparison,"model 64 lb, published 40 lb, +60 %"
+compare: interface panel,,,66.2,published comparison,"model 146 lb, published 413 lb, -65 %"

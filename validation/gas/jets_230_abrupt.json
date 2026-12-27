@@ -1,0 +1,67 @@
+[
+ {
+  "M": 1.0,
+  "pr": 15.96,
+  "measured": 3.68,
+  "kind": "disc",
+  "grid": "230x88",
+  "mean": 3.805,
+  "lo": 3.785,
+  "hi": 3.838,
+  "first_half": 3.818,
+  "second_half": 3.792,
+  "start": "abrupt"
+ },
+ {
+  "M": 1.0,
+  "pr": 5.8,
+  "measured": 2.2,
+  "kind": "disc",
+  "grid": "230x88",
+  "mean": 2.201,
+  "lo": 2.201,
+  "hi": 2.201,
+  "first_half": 2.201,
+  "second_half": 2.201,
+  "start": "abrupt"
+ },
+ {
+  "M": 2.5,
+  "pr": 4.08,
+  "measured": 4.28,
+  "kind": "disc",
+  "grid": "230x88",
+  "mean": 4.243,
+  "lo": 4.176,
+  "hi": 4.311,
+  "first_half": 4.193,
+  "second_half": 4.294,
+  "start": "abrupt"
+ },
+ {
+  "M": 2.5,
+  "pr": 1.43,
+  "measured": 2.18,
+  "kind": "cross",
+  "grid": "230x88",
+  "mean": 2.052,
+  "lo": 2.052,
+  "hi": 2.052,
+  "first_half": 2.052,
+  "second_half": 2.052,
+  "start": "abrupt"
+ },
+ {
+  "M": 2.5,
+  "pr": 0.56,
+  "measured": 0.61,
+  "kind": "disc",
+  "grid": "230x88",
+  "mean": 0.72,
+  "lo": 0.72,
+  "hi": 0.72,
+  "first_half": 0.72,
+  "second_half": 0.72,
+  "start": "abrupt"
+ }
+]

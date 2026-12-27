@@ -1,0 +1,37 @@
+{
+ "draws": 1500,
+ "wall_0.018": {
+  "drop": {
+   "p05": 1.08,
+   "median": 1.19,
+   "p95": 1.32,
+   "below_round": 0.002,
+   "above_ceiling": 0.0
+  },
+  "fill": {
+   "p05": 1.36,
+   "median": 1.53,
+   "p95": 1.7,
+   "below_round": 0.0,
+   "above_ceiling": 0.0
+  },
+  "fill_deeper": 0.9966666666666667
+ },
+ "wall_0.020": {
+  "drop": {
+   "p05": 1.09,
+   "median": 1.2,
+   "p95": 1.33,
+   "below_round": 0.0013333333333333333,
+   "above_ceiling": 0.0
+  },
+  "fill": {
+   "p05": 1.38,
+   "median": 1.55,
+   "p95": 1.73,
+   "below_round": 0.0,
+   "above_ceiling": 0.0
+  },
+  "fill_deeper": 0.9966666666666667
+ }
+}
